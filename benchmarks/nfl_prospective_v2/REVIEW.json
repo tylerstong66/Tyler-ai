@@ -120,7 +120,7 @@
     "completion_note": "NFL completion must be corroborated with the successful workflow run.",
     "errors": [],
     "excluded": [],
-    "latest_manifest": "benchmarks/nfl_prospective_v2/captures/20261128T114524980349Z/manifest.json",
+    "latest_manifest": "benchmarks/nfl_prospective_v2/captures/20261128T200319677835Z/manifest.json",
     "newer_saved_collection_failure": null,
     "optional_availability_errors": []
   },
@@ -249,13 +249,13 @@
     }
   },
   "first_100_checkpoint": {
-    "additional_forecasts_needed": 1,
-    "pending_selected": 0,
+    "additional_forecasts_needed": 0,
+    "pending_selected": 1,
     "promotion_allowed": false,
-    "selected_forecasts": 99,
+    "selected_forecasts": 100,
     "selection_rule": "First 100 by recorded_at in UTC, then game_id; never by outcome, price or settlement order.",
     "settled_selected": 99,
-    "status": "collecting_forecasts",
+    "status": "awaiting_selected_results",
     "target": 100,
     "version": "first-100-enrolled-v1"
   },
@@ -608,7 +608,7 @@
     }
   },
   "input_integrity": "verified",
-  "input_sha256": "6df5439073eaba9f22e1e960f36ed38e866ab88ae42ada73e68a1902055a1e9a",
+  "input_sha256": "1864b7831b3781752cffcd74e725b4b54e3354712b373adc79468165ffc9ab85",
   "latest_result_verified_at": "2026-11-28T02:41:32.377726+00:00",
   "limitation": "Experimental descriptive results. NFL uncertainty uses season/week blocks; NHL/MLB use Eastern game-date blocks. Blocks can still be dependent. Intervals require at least five blocks and are unavailable below that; five blocks or 100 settled games does not establish a betting edge. Repeated monitoring intervals are not sequential significance tests. No model promotion, forecast changes, wagers, or profits are inferred.",
   "paired_differences": {
@@ -841,9 +841,9 @@
       }
     }
   },
-  "pending": 0,
+  "pending": 1,
   "probability_policy": "Saved pregame probabilities only; NFL binary metrics condition on no tie.",
-  "recorded": 99,
+  "recorded": 100,
   "report_version": "prospective-review-v2",
   "review_due": false,
   "review_milestone": 100,

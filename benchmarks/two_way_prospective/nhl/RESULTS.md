@@ -1,6 +1,6 @@
 # Tyler NHL prospective paper test
 
-Recorded: **342** · Settled: **329** · Pending: **13**
+Recorded: **343** · Settled: **329** · Pending: **14**
 
 **NO BET — actual wagers $0.**
 
@@ -356,6 +356,7 @@ Frozen team-Elo logistic model versus fixed Elo and timestamped market odds. No 
 | SJS at COL | Nov 28 09:00 PM | COL | 58.0% |
 | ANA at LAK | Nov 28 09:00 PM | LAK | 50.8% |
 | EDM at SEA | Nov 28 10:00 PM | EDM | 51.8% |
+| MIN at CHI | Nov 29 02:00 PM | MIN | 55.1% |
 
 All eligible regular-season and playoff games are enrolled before start, including games without odds (unpriced games are excluded only from paired market metrics). First review after 100 settled games; enrollment continues. Unknown starters/lineups stay unknown. Delays or source conflicts can leave coverage gaps. These are experimental forecasts, not betting recommendations.
 

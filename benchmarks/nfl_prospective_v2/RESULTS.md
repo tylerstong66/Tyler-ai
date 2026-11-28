@@ -1,6 +1,6 @@
 # Tyler NFL prospective paper test
 
-Recorded: **99/100** · Settled: **99** · Pending: **0**
+Recorded: **100/100** · Settled: **99** · Pending: **1**
 
 **NO BET — actual wagers $0.**
 
@@ -113,6 +113,7 @@ Frozen experimental v2 compared with frozen v1 and market odds observed before k
 | PHI at DAL | Nov 26 04:30 PM | DAL | 68.2% | Nov 25 06:37 PM |
 | KC at BUF | Nov 26 08:20 PM | BUF | 65.7% | Nov 26 03:18 AM |
 | DEN at PIT | Nov 27 03:00 PM | DEN | 53.9% | Nov 26 09:10 PM |
+| ATL at MIN | Nov 29 01:00 PM | MIN | 64.6% | Nov 28 03:03 PM |
 
 Probabilities include a small tie allowance. These picks are experimental model outputs, not wagering recommendations. Source timing and scheduling delays can leave coverage gaps; missed games are logged rather than backfilled after kickoff.
 

@@ -279,9 +279,9 @@
       "uncertainty_status": "available_descriptive"
     }
   },
-  "as_of_utc": "2026-11-28T11:45:32.615521+00:00",
+  "as_of_utc": "2026-11-28T20:03:27.354308+00:00",
   "candidate": "ridge_recipe",
-  "enrolled": 305,
+  "enrolled": 306,
   "first_100_enrolled": {
     "preserved_checkpoint": {
       "checkpoint_sha256": "28eb5d6562aa3072ef84202cb1b6fd279174a01e8d8fe267e123b07cff9fca0d",
@@ -296,7 +296,7 @@
     "status": "ready_for_human_review",
     "target": 100
   },
-  "input_digest": "df502ada4676033f36edb12d209620b8d1fe949805e28b3e4d400dbd66df5d02",
+  "input_digest": "c2feb5396c86261c7d62ed38e1ee46cd153c713e5ad14e253f88fff5554745db",
   "limitation": "Research only; all results are descriptive. No candidate selection, model promotion, bets, odds backfills or claims of an edge.",
   "newly_enrolled": 1,
   "paired_challenger_minus_baseline": {
@@ -385,7 +385,7 @@
       "uncertainty_status": "available_descriptive"
     }
   },
-  "pending": 13,
+  "pending": 14,
   "promotion_allowed": false,
   "recent_verified_game_casebook": {
     "NO_BET": true,
@@ -2269,10 +2269,10 @@
   "scored": 292,
   "selection_warning": "2025 retrospective model selection was not blind; only post-activation NHL shadow games are prospective.",
   "source_enrollment_coverage": {
-    "eligible_saved_primary_forecasts_since_activation": 305,
+    "eligible_saved_primary_forecasts_since_activation": 306,
     "missed_started_source_forecasts": [],
     "note": "Only hash-verified saved primary forecasts; no upstream schedule completeness claim or retrospective repair.",
-    "shadow_enrolled": 305,
+    "shadow_enrolled": 306,
     "unseen_official_schedule_not_measured": true
   },
   "source_report": "benchmarks/two_way_challenger_v1/nhl_report.json",
@@ -2553,14 +2553,35 @@
         "shadow_forecast_sha256": "80cadd3d45a43304393197d0324b79d285f58e4c1ab68579133e70b6b295a53e",
         "source_forecast_sha256": "2b1075ec6150c5ff3f4d2c93a3b830237907147801377312a286994231b1ef80",
         "source_generated_at_utc": "2026-11-28T11:45:29.114340+00:00"
+      },
+      {
+        "archived_forecast_recorded_at_utc": "2026-11-28T20:03:27.354308+00:00",
+        "away": "MIN",
+        "event_id": "401892823",
+        "game_id": "2026020428",
+        "home": "CHI",
+        "home_win_probabilities": {
+          "challenger": 0.4537959245292522,
+          "fixed_elo": 0.36718579901535864,
+          "original_model": 0.4492390610075495,
+          "saved_market": 0.31460674157303364
+        },
+        "live_market_quote": false,
+        "result_eligible_to_score_now": false,
+        "saved_market_observed_at_utc": "2026-11-28T20:03:24.223828+00:00",
+        "saved_market_provider": "Draft Kings",
+        "scheduled_start_utc": "2026-11-29T19:00:00+00:00",
+        "shadow_forecast_sha256": "98df42667f6ce70977c6fb90a3225fad84b387704cea7e9b1709a3571943be7a",
+        "source_forecast_sha256": "a5dfdc986f8414e75a89e0320953e151b4eb2450c42d743c71db6a2cfb3fb06f",
+        "source_generated_at_utc": "2026-11-28T20:03:24.330331+00:00"
       }
     ],
     "probability_convention": "probability of home team winning including overtime or shootout",
     "quote_warning": "Market probability is a saved pregame quote from the original forecast, NOT current odds or a verified closing line.",
     "scope": "earliest_future_frozen_nhl_challenger_games",
     "selection": "scheduled_start_utc ascending, then game_id; never based on result or model confidence",
-    "shown": 13,
-    "total_future_enrolled": 13
+    "shown": 14,
+    "total_future_enrolled": 14
   },
   "version": "nhl-forward-challenger-shadow-v1"
 }

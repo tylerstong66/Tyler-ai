@@ -1,0 +1,96 @@
+{
+  "NO_BET": true,
+  "actual_wagers": 0,
+  "availability": {
+    "coverage": "unknown",
+    "injury_effect_enabled": false,
+    "observations": []
+  },
+  "away": "ATL",
+  "cutoff": "2026-11-28T20:03:22.868798+00:00",
+  "efficiency_prior_games": [
+    16,
+    16
+  ],
+  "event_id": "401873084",
+  "features": [
+    1.0,
+    0.5445623346469415,
+    1.0,
+    -1.0436507936507937,
+    0.1875,
+    -0.051263415840897934,
+    0.1431128634850407
+  ],
+  "game_id": "2026_12_ATL_MIN",
+  "generated_at": "2026-11-28T20:03:22.868798+00:00",
+  "home": "MIN",
+  "kickoff": "2026-11-29T18:00:00+00:00",
+  "latest_result_available_at": "2026-11-28T20:00:00+00:00",
+  "market": {
+    "away_moneyline": 252,
+    "conditional_home_probability": 0.7268851585398347,
+    "home_moneyline": -310,
+    "provider": "Draft Kings",
+    "quote_kind": "observed_current_quote_not_verified_closing_line"
+  },
+  "market_observed_at": "2026-11-28T20:03:21.466675+00:00",
+  "prior_results_used": 4531,
+  "recorded_at": "2026-11-28T20:03:22.944835+00:00",
+  "season": 2026,
+  "sha256": "7187054d3c148a9b132205e6f64a7440ea4df08ca2de58497b0ea2fb39c1cdbc",
+  "source_snapshots": [
+    {
+      "commit": "92cae67d662632b728e6ba37b0a01f2071f759d4",
+      "path": "benchmarks/nfl_prospective_v2/snapshots/7b4a228618de7377e7b57e087aecc06d3eaf825083b6c32b9c6fd0f7ac84c870.csv",
+      "response_sha256": "c5fb3bd5ba9492db6480506cd9a5ba1e5180f7c34799dfa8499df330b78ccdbe",
+      "retrieved_at": "2026-11-28T20:03:20.205783+00:00",
+      "sha256": "7b4a228618de7377e7b57e087aecc06d3eaf825083b6c32b9c6fd0f7ac84c870",
+      "source_url": "https://raw.githubusercontent.com/nflverse/nfldata/92cae67d662632b728e6ba37b0a01f2071f759d4/data/games.csv"
+    },
+    {
+      "path": "benchmarks/nfl_prospective_v2/snapshots/f27f6ae1d97cd606b34f25e653b3e1f590c61b8c4b3a7b4e120fe51e82467064.csv",
+      "release_digest": "sha256:f27f6ae1d97cd606b34f25e653b3e1f590c61b8c4b3a7b4e120fe51e82467064",
+      "response_sha256": "f27f6ae1d97cd606b34f25e653b3e1f590c61b8c4b3a7b4e120fe51e82467064",
+      "retrieved_at": "2026-11-28T20:03:21.108119+00:00",
+      "sha256": "f27f6ae1d97cd606b34f25e653b3e1f590c61b8c4b3a7b4e120fe51e82467064",
+      "source_url": "https://github.com/nflverse/nflverse-data/releases/download/stats_team/stats_team_week_2025.csv",
+      "updated_at": "2026-11-28T19:21:13Z"
+    },
+    {
+      "path": "benchmarks/nfl_prospective_v2/snapshots/f02248f5ffff32faa10ddcab077083c22a5d910693954a20df50c5e02dc2c2f4.csv",
+      "release_digest": "sha256:f02248f5ffff32faa10ddcab077083c22a5d910693954a20df50c5e02dc2c2f4",
+      "response_sha256": "f02248f5ffff32faa10ddcab077083c22a5d910693954a20df50c5e02dc2c2f4",
+      "retrieved_at": "2026-11-28T20:03:21.301889+00:00",
+      "sha256": "f02248f5ffff32faa10ddcab077083c22a5d910693954a20df50c5e02dc2c2f4",
+      "source_url": "https://github.com/nflverse/nflverse-data/releases/download/stats_team/stats_team_week_2026.csv",
+      "updated_at": "2026-11-28T19:21:29Z"
+    },
+    {
+      "path": "benchmarks/nfl_prospective_v2/snapshots/29409c8876fa1fddf0a8399f6500a0f29a4410bacca5f8b630eb8ce1a6138235.json",
+      "response_sha256": "85d79df694fd28558c15ce619240c2ca0679bb801988fa3183e8574feaf3785c",
+      "retrieved_at": "2026-11-28T20:03:21.466675+00:00",
+      "sha256": "29409c8876fa1fddf0a8399f6500a0f29a4410bacca5f8b630eb8ce1a6138235",
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261129"
+    },
+    {
+      "path": "benchmarks/nfl_prospective_v2/snapshots/332519e7360c023349c43b6798960ed1c64fa7e83f2dcdaae7950df939c3b560.json",
+      "retrieved_at": "2026-11-28T20:03:22.866996+00:00",
+      "sha256": "332519e7360c023349c43b6798960ed1c64fa7e83f2dcdaae7950df939c3b560",
+      "source_url": "https://www.nfl.com/news/nfl-week-12-injury-report-player-statuses-for-all-15-games"
+    }
+  ],
+  "v1": {
+    "away": 0.31522289930187114,
+    "home": 0.6811312673647956,
+    "tie": 0.0036458333333333334
+  },
+  "v1_model_sha256": "4366a2eb5958142f1e9166ca435ecde111c90ad4c1df3cdb21d61a9dcfbecf2a",
+  "v2": {
+    "away": 0.3499276101384036,
+    "home": 0.6464265565282631,
+    "tie": 0.0036458333333333334
+  },
+  "v2_model_sha256": "546cf523ec2fbed38b61595b029119ef0bc699b6d6bbd303a1d979d79ab73a69",
+  "week": 12
+}
