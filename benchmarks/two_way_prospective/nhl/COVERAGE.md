@@ -2,15 +2,15 @@
 
 **NO BET — actual wagers $0.**
 
-Evidence through **2026-11-29T01:16:19.787803+00:00**; cohort began 2026-10-11T15:58:51.144676+00:00.
+Evidence through **2026-11-29T10:24:25.686588+00:00**; cohort began 2026-10-11T15:58:51.144676+00:00.
 
 | Coverage | Games |
 |---|---:|
-| Recorded / settled / pending | 344 / 330 / 14 |
-| Started games in retained official schedules / enrolled | 341 / 339 |
+| Recorded / settled / pending | 344 / 342 / 2 |
+| Started games in retained official schedules / enrolled | 344 / 342 |
 | Observed missing started games | 2 |
 | Enrollment-time priced forecasts | 344 / 344 |
-| Settled with enrollment prices / decisive market-paired | 330 / 330 |
+| Settled with enrollment prices / decisive market-paired | 342 / 342 |
 | Separate later quotes recorded prospectively | 0 |
 
 ## Missing enrollment-time prices
@@ -23,13 +23,10 @@ Later archived pairs explain timing gaps; they are not retrospectively inserted 
 
 ## Next 24-hour pregame readiness
 
-As of retained evidence: 2026-11-29T01:16:19.787803+00:00. Ready: 5 / 5 observed games. Status: ready_as_of_snapshot.
+As of retained evidence: 2026-11-29T10:24:25.686588+00:00. Ready: 2 / 2 observed games. Status: ready_as_of_snapshot.
 
 | Game | Matchup | Enrollment priced | Separate follow-up | Latest pair | Issues |
 |---|---|---|---|---|---|
-| 2026020425 | SJS at COL | True | False | True | None |
-| 2026020426 | ANA at LAK | True | False | True | None |
-| 2026020427 | EDM at SEA | True | False | True | None |
 | 2026020428 | MIN at CHI | True | False | True | None |
 | 2026020429 | VAN at BOS | True | False | True | None |
 
@@ -388,7 +385,7 @@ Latest audited capture only; source changes after retrieval are unknown. This do
 
 ## Capture freshness
 
-Audited capture manifests: 217. Latest: `20261129T011619315637Z`.
+Audited capture manifests: 218. Latest: `20261129T102424595238Z`.
 
 | From (UTC) | To (UTC) | Hours between audited captures |
 |---|---|---:|
