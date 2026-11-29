@@ -117,8 +117,8 @@ Fixed five bins; the upper endpoint belongs to the next bin, except 100%. Wilson
 
 ## Collection evidence
 
-Latest saved manifest: benchmarks/nfl_prospective_v2/captures/20261129T102421265461Z/manifest.json.
-Manifest completion field: True. Errors: []. Exclusions: [].
+Latest saved manifest: benchmarks/nfl_prospective_v2/captures/20261129T191406355201Z/manifest.json.
+Manifest completion field: True. Errors: []. Exclusions: [{"game_id": "2026_12_BAL_HOU", "reason": "already_started"}, {"game_id": "2026_12_NO_CIN", "reason": "already_started"}, {"game_id": "2026_12_NYG_IND", "reason": "already_started"}, {"game_id": "2026_12_NYJ_MIA", "reason": "already_started"}, {"game_id": "2026_12_TEN_JAX", "reason": "already_started"}].
 Optional availability errors: [].
 Newer saved collection failure: null.
 NFL completion must be corroborated with the successful workflow run.
