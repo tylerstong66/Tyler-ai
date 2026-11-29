@@ -2,7 +2,7 @@
 
 **NO BET — actual wagers $0.**
 
-Evidence through **2026-11-28T20:03:22.866996+00:00**; cohort began 2026-10-11T15:19:59+00:00.
+Evidence through **2026-11-29T01:16:19.152238+00:00**; cohort began 2026-10-11T15:19:59+00:00.
 
 | Coverage | Games |
 |---|---:|
@@ -25,16 +25,19 @@ Later archived pairs explain timing gaps; they are not retrospectively inserted 
 
 ## Next 24-hour pregame readiness
 
-As of retained evidence: 2026-11-28T20:03:22.866996+00:00. Ready: 1 / 6 observed games. Status: attention.
+As of retained evidence: 2026-11-29T01:16:19.152238+00:00. Ready: 1 / 9 observed games. Status: attention.
 
 | Game | Matchup | Enrollment priced | Separate follow-up | Latest pair | Issues |
 |---|---|---|---|---|---|
 | 2026_12_ATL_MIN | ATL at MIN | True | False | True | None |
 | 2026_12_BAL_HOU | BAL at HOU | False | False | True | forecast_not_enrolled |
+| 2026_12_NE_LAC | NE at LAC | False | False | True | forecast_not_enrolled |
 | 2026_12_NO_CIN | NO at CIN | False | False | True | forecast_not_enrolled |
 | 2026_12_NYG_IND | NYG at IND | False | False | True | forecast_not_enrolled |
 | 2026_12_NYJ_MIA | NYJ at MIA | False | False | True | forecast_not_enrolled |
+| 2026_12_SEA_SF | SEA at SF | False | False | True | forecast_not_enrolled |
 | 2026_12_TEN_JAX | TEN at JAX | False | False | True | forecast_not_enrolled |
+| 2026_12_WAS_ARI | WAS at ARI | False | False | True | forecast_not_enrolled |
 
 Latest audited capture only; source changes after retrieval are unknown. This does not certify future collection or wagering readiness.
 
@@ -145,15 +148,18 @@ Latest audited capture only; source changes after retrieval are unknown. This do
 | 2026_12_DEN_PIT | DEN at PIT | 2026-11-27T20:00:00+00:00 | enrolled | — |
 | 2026_12_GB_LA | GB at LA | 2026-11-26T01:00:00+00:00 | enrolled | — |
 | 2026_12_KC_BUF | KC at BUF | 2026-11-27T01:20:00+00:00 | enrolled | — |
+| 2026_12_NE_LAC | NE at LAC | 2026-11-29T21:05:00+00:00 | outside frozen 100 forecast cap | — |
 | 2026_12_NO_CIN | NO at CIN | 2026-11-29T18:00:00+00:00 | outside frozen 100 forecast cap | — |
 | 2026_12_NYG_IND | NYG at IND | 2026-11-29T18:00:00+00:00 | outside frozen 100 forecast cap | — |
 | 2026_12_NYJ_MIA | NYJ at MIA | 2026-11-29T18:00:00+00:00 | outside frozen 100 forecast cap | — |
 | 2026_12_PHI_DAL | PHI at DAL | 2026-11-26T21:30:00+00:00 | enrolled | — |
+| 2026_12_SEA_SF | SEA at SF | 2026-11-29T21:25:00+00:00 | outside frozen 100 forecast cap | — |
 | 2026_12_TEN_JAX | TEN at JAX | 2026-11-29T18:00:00+00:00 | outside frozen 100 forecast cap | — |
+| 2026_12_WAS_ARI | WAS at ARI | 2026-11-29T21:25:00+00:00 | outside frozen 100 forecast cap | — |
 
 ## Capture freshness
 
-Audited capture manifests: 216. Latest: `20261128T200319677835Z`.
+Audited capture manifests: 217. Latest: `20261129T011615710920Z`.
 
 | From (UTC) | To (UTC) | Hours between audited captures |
 |---|---|---:|
