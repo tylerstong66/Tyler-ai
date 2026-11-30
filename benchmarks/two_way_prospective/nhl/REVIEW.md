@@ -84,7 +84,7 @@ Fixed five bins; the upper endpoint belongs to the next bin, except 100%. Wilson
 Latest saved manifest: benchmarks/two_way_prospective/nhl/captures/20261129T191409764345Z/manifest.json.
 Manifest completion field: True. Errors: []. Exclusions: [].
 Optional availability errors: [].
-Newer saved collection failure: null.
+Newer saved collection failure: {"collection_completed": false, "error": "HTTPSConnectionPool(host='site.api.espn.com', port=443): Max retries exceeded with url: /apis/site/v2/sports/hockey/nhl/scoreboard?dates=20261129 (Caused by SSLError(SSLError(1, '[SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)')))", "observed_at": "2026-11-30T01:25:32.984908+00:00"}.
 Manifest completion alone does not imply absence of per-game errors.
 
 Experimental descriptive results. NFL uncertainty uses season/week blocks; NHL/MLB use Eastern game-date blocks. Blocks can still be dependent. Intervals require at least five blocks and are unavailable below that; five blocks or 100 settled games does not establish a betting edge. Repeated monitoring intervals are not sequential significance tests. No model promotion, forecast changes, wagers, or profits are inferred.

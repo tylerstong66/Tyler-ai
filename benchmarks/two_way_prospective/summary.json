@@ -1,37 +1,10 @@
 {
   "NO_BET": true,
   "actual_wagers": 0,
-  "errors": [],
+  "errors": [
+    "NHL: HTTPSConnectionPool(host='site.api.espn.com', port=443): Max retries exceeded with url: /apis/site/v2/sports/hockey/nhl/scoreboard?dates=20261129 (Caused by SSLError(SSLError(1, '[SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)')))"
+  ],
   "leagues": [
-    {
-      "NO_BET": true,
-      "actual_wagers": 0,
-      "availability_effect_enabled": false,
-      "enrollment_cap": null,
-      "first_review_milestone": 100,
-      "paired_games": 342,
-      "paired_metrics": {
-        "fixed_elo": {
-          "brier": 0.4902889076509529,
-          "correct": 0.5584795321637427,
-          "log_loss": 0.6845600962755368
-        },
-        "market": {
-          "brier": 0.47264242911484183,
-          "correct": 0.5730994152046783,
-          "log_loss": 0.6649588779733007
-        },
-        "model": {
-          "brier": 0.48860787877097056,
-          "correct": 0.5672514619883041,
-          "log_loss": 0.6817057058589212
-        }
-      },
-      "pending": 3,
-      "recorded": 345,
-      "settled": 342,
-      "sport": "NHL"
-    },
     {
       "NO_BET": true,
       "actual_wagers": 0,

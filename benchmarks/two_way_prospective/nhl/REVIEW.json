@@ -66,7 +66,11 @@
     "errors": [],
     "excluded": [],
     "latest_manifest": "benchmarks/two_way_prospective/nhl/captures/20261129T191409764345Z/manifest.json",
-    "newer_saved_collection_failure": null,
+    "newer_saved_collection_failure": {
+      "collection_completed": false,
+      "error": "HTTPSConnectionPool(host='site.api.espn.com', port=443): Max retries exceeded with url: /apis/site/v2/sports/hockey/nhl/scoreboard?dates=20261129 (Caused by SSLError(SSLError(1, '[SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)')))",
+      "observed_at": "2026-11-30T01:25:32.984908+00:00"
+    },
     "optional_availability_errors": []
   },
   "conditional_home_calibration": {

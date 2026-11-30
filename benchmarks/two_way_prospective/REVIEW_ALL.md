@@ -4,7 +4,7 @@
 
 | Sport | Settled | Recorded | Pending | Market-paired | 100-game review | Report |
 |---|---:|---:|---:|---:|---|---|
-| NFL | 99 | 100 | 1 | 98 | collecting | [Review](../nfl_prospective_v2/REVIEW.md) |
+| NFL | 100 | 100 | 0 | 99 | ready_for_human_review | [Review](../nfl_prospective_v2/REVIEW.md) |
 | NHL | 342 | 345 | 3 | 342 | ready_for_human_review | [Review](nhl/REVIEW.md) |
 | MLB | 12 | 15 | 3 | 7 | collecting | [Review](mlb/REVIEW.md) |
 
@@ -12,7 +12,7 @@
 
 | Sport | Status | Selected | Settled in window | Pending in window |
 |---|---|---:|---:|---:|
-| NFL | awaiting_selected_results | 100 | 99 | 1 |
+| NFL | preserved | 100 | 100 | 0 |
 | NHL | preserved | 100 | 100 | 0 |
 | MLB | collecting_forecasts | 15 | 12 | 3 |
 

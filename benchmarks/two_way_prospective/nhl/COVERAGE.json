@@ -6312,7 +6312,13 @@
       "reason": "Exact official/ESPN matchup and kickoff match required"
     }
   ],
-  "saved_failed_attempts": [],
+  "saved_failed_attempts": [
+    {
+      "collection_completed": false,
+      "error": "HTTPSConnectionPool(host='site.api.espn.com', port=443): Max retries exceeded with url: /apis/site/v2/sports/hockey/nhl/scoreboard?dates=20261129 (Caused by SSLError(SSLError(1, '[SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)')))",
+      "observed_at": "2026-11-30T01:25:32.984908+00:00"
+    }
+  ],
   "settled": 342,
   "settled_enrollment_priced": 342,
   "settled_ties_with_prices": 0,

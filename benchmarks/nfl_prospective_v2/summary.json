@@ -4,47 +4,47 @@
   "availability_records": 158,
   "full_three_outcome_metrics": {
     "v1": {
-      "full_brier": 0.4240818120770736,
-      "full_log_loss": 0.6524964334738916
+      "full_brier": 0.4218515543262764,
+      "full_log_loss": 0.6498114714854659
     },
     "v2": {
-      "full_brier": 0.4177530026189795,
-      "full_log_loss": 0.6463707642401416
+      "full_brier": 0.416050240636453,
+      "full_log_loss": 0.6442700134865516
     }
   },
   "injury_effect_enabled": false,
   "paired_metrics": {
     "market": {
-      "binary_brier": 0.40222263624871346,
-      "conditional_log_loss": 0.5894993188515005,
-      "correct": 0.7142857142857143
+      "binary_brier": 0.3996666847032883,
+      "conditional_log_loss": 0.5867668689658455,
+      "correct": 0.7171717171717171
     },
     "v1": {
-      "binary_brier": 0.41309169986686944,
-      "conditional_log_loss": 0.5982146125607598,
-      "correct": 0.6632653061224489
+      "binary_brier": 0.410941157400587,
+      "conditional_log_loss": 0.5960139370707497,
+      "correct": 0.6666666666666666
     },
     "v2": {
-      "binary_brier": 0.4066751727722691,
-      "conditional_log_loss": 0.592026436498094,
-      "correct": 0.6938775510204082
+      "binary_brier": 0.40505920332453527,
+      "conditional_log_loss": 0.5904165047486138,
+      "correct": 0.696969696969697
     }
   },
-  "paired_priced_decisive_games": 98,
-  "pending": 1,
+  "paired_priced_decisive_games": 99,
+  "pending": 0,
   "recorded": 100,
-  "settled": 99,
-  "state": "collecting",
+  "settled": 100,
+  "state": "completed_100_game_test",
   "target": 100,
   "week_block_brier_difference": {
     "approximate_95_percent_interval": [
-      -0.023482305975793677,
-      0.028251810768368787
+      -0.019858063810902268,
+      0.028303434858443076
     ],
     "blocks": 8,
     "draws": 2000,
     "limitation": "Descriptive season/week-cluster bootstrap only; five blocks are not proof of significance, calibration or profitable sports betting.",
-    "mean_model_minus_market": 0.004452536523555654,
+    "mean_model_minus_market": 0.005392518621246962,
     "minimum_blocks": 5,
     "seed": 1729,
     "uncertainty_status": "available_descriptive"
