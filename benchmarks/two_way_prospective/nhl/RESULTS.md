@@ -1,6 +1,6 @@
 # Tyler NHL prospective paper test
 
-Recorded: **345** · Settled: **342** · Pending: **3**
+Recorded: **350** · Settled: **344** · Pending: **6**
 
 **NO BET — actual wagers $0.**
 
@@ -8,9 +8,9 @@ Frozen team-Elo logistic model versus fixed Elo and timestamped market odds. No 
 
 | Model | Paired games | Brier | Log loss | Accuracy |
 |---|---:|---:|---:|---:|
-| model | 342 | 0.4886 | 0.6817 | 56.7% |
-| fixed_elo | 342 | 0.4903 | 0.6846 | 55.8% |
-| market | 342 | 0.4726 | 0.6650 | 57.3% |
+| model | 344 | 0.4884 | 0.6815 | 56.7% |
+| fixed_elo | 344 | 0.4900 | 0.6842 | 55.8% |
+| market | 344 | 0.4731 | 0.6655 | 57.3% |
 
 | Game | Start (Eastern) | Model pick | Win probability |
 |---|---|---|---:|
@@ -359,6 +359,11 @@ Frozen team-Elo logistic model versus fixed Elo and timestamped market odds. No 
 | MIN at CHI | Nov 29 02:00 PM | MIN | 55.1% |
 | VAN at BOS | Nov 29 05:00 PM | BOS | 61.4% |
 | OTT at NSH | Nov 30 01:00 PM | NSH | 51.2% |
+| CAR at NYR | Nov 30 07:00 PM | CAR | 57.1% |
+| CBJ at PIT | Nov 30 07:00 PM | PIT | 52.2% |
+| PHI at TOR | Nov 30 07:30 PM | PHI | 51.0% |
+| CHI at WPG | Nov 30 07:30 PM | WPG | 55.8% |
+| MTL at UTA | Nov 30 09:30 PM | UTA | 50.4% |
 
 All eligible regular-season and playoff games are enrolled before start, including games without odds (unpriced games are excluded only from paired market metrics). First review after 100 settled games; enrollment continues. Unknown starters/lineups stay unknown. Delays or source conflicts can leave coverage gaps. These are experimental forecasts, not betting recommendations.
 
