@@ -3,55 +3,55 @@
   "actual_wagers": 0,
   "all_decisive": {
     "fixed_elo": {
-      "blocks": 48,
+      "blocks": 49,
       "bootstrap_draws": 2000,
       "ci95": {
         "accuracy": [
-          0.4986557160577808,
-          0.6146807790645209
+          0.49866498599439774,
+          0.6133426791277258
         ],
         "brier": [
-          0.46158230237539,
-          0.5184038471087442
+          0.46182161765263074,
+          0.5182070865680743
         ],
         "log_loss": [
-          0.6537321571162293,
-          0.7144764970258166
+          0.6539025839130254,
+          0.7142993943088574
         ]
       },
-      "games": 344,
+      "games": 345,
       "interval_method": "percentile block bootstrap",
       "mean": {
-        "accuracy": 0.5581395348837209,
-        "brier": 0.4900136372351917,
-        "log_loss": 0.6841635835572499
+        "accuracy": 0.5565217391304348,
+        "brier": 0.49029338805964323,
+        "log_loss": 0.6844410187829926
       },
       "minimum_blocks": 5,
       "uncertainty_status": "available_descriptive"
     },
     "model": {
-      "blocks": 48,
+      "blocks": 49,
       "bootstrap_draws": 2000,
       "ci95": {
         "accuracy": [
-          0.5106274424663482,
-          0.6209023822392217
+          0.510260954566705,
+          0.6204922675777738
         ],
         "brier": [
-          0.47801823638215035,
-          0.49838328295824486
+          0.47808880510080776,
+          0.4984448330962214
         ],
         "log_loss": [
-          0.6709660330420383,
-          0.6915583730133038
+          0.6711180141049565,
+          0.69162951232972
         ]
       },
-      "games": 344,
+      "games": 345,
       "interval_method": "percentile block bootstrap",
       "mean": {
-        "accuracy": 0.5668604651162791,
-        "brier": 0.48839717947367967,
-        "log_loss": 0.68148658011329
+        "accuracy": 0.5652173913043478,
+        "brier": 0.4884997527507302,
+        "log_loss": 0.6815893336467735
       },
       "minimum_blocks": 5,
       "uncertainty_status": "available_descriptive"
@@ -65,7 +65,7 @@
     "completion_note": "Manifest completion alone does not imply absence of per-game errors.",
     "errors": [],
     "excluded": [],
-    "latest_manifest": "benchmarks/two_way_prospective/nhl/captures/20261130T113534340911Z/manifest.json",
+    "latest_manifest": "benchmarks/two_way_prospective/nhl/captures/20261201T020429565124Z/manifest.json",
     "newer_saved_collection_failure": null,
     "optional_availability_errors": []
   },
@@ -92,13 +92,13 @@
           "upper": 0.4
         },
         {
-          "games": 188,
+          "games": 189,
           "lower": 0.4,
-          "mean_probability": 0.5148537713274767,
-          "observed_rate": 0.46808510638297873,
+          "mean_probability": 0.5149949598251021,
+          "observed_rate": 0.4656084656084656,
           "observed_rate_wilson95": [
-            0.39811223648146815,
-            0.5393361124115839
+            0.39588771793037464,
+            0.5366993923336713
           ],
           "upper": 0.6
         },
@@ -125,7 +125,7 @@
           "upper": 1.0
         }
       ],
-      "games": 344,
+      "games": 345,
       "limitation": "Fixed five bins. Wilson bin intervals assume independent observations; descriptive only."
     },
     "model": {
@@ -150,13 +150,13 @@
           "upper": 0.4
         },
         {
-          "games": 333,
+          "games": 334,
           "lower": 0.4,
-          "mean_probability": 0.5209754766327535,
-          "observed_rate": 0.5075075075075075,
+          "mean_probability": 0.52094786836763,
+          "observed_rate": 0.5059880239520959,
           "observed_rate_wilson95": [
-            0.454032257845589,
-            0.5608115206414933
+            0.4526072177444159,
+            0.5592326553545307
           ],
           "upper": 0.6
         },
@@ -180,7 +180,7 @@
           "upper": 1.0
         }
       ],
-      "games": 344,
+      "games": 345,
       "limitation": "Fixed five bins. Wilson bin intervals assume independent observations; descriptive only."
     }
   },
@@ -199,62 +199,62 @@
   },
   "full_outcome_calibration": null,
   "input_integrity": "verified",
-  "input_sha256": "cffaac431f9c652fccfc01d89349b4495caee6cdd7a844650991219476e73ff4",
-  "latest_result_verified_at": "2026-11-30T11:35:36.536914+00:00",
+  "input_sha256": "0189dec18489f2bb0ad6f9a773e3a3138a7f4a4c1139fcb28ec23e783194690d",
+  "latest_result_verified_at": "2026-12-01T02:04:31.976848+00:00",
   "limitation": "Experimental descriptive results. NFL uncertainty uses season/week blocks; NHL/MLB use Eastern game-date blocks. Blocks can still be dependent. Intervals require at least five blocks and are unavailable below that; five blocks or 100 settled games does not establish a betting edge. Repeated monitoring intervals are not sequential significance tests. No model promotion, forecast changes, wagers, or profits are inferred.",
   "paired_differences": {
     "fixed_elo": {
-      "blocks": 48,
+      "blocks": 49,
       "bootstrap_draws": 2000,
       "ci95": {
         "accuracy": [
-          -0.0032367730305809432,
-          0.02197888589398023
+          -0.0030399784352546405,
+          0.02174110671936758
         ],
         "brier": [
-          -0.020136240302160907,
-          0.016442585359013422
+          -0.019968149187066568,
+          0.016320489540561693
         ],
         "log_loss": [
-          -0.023058684094128562,
-          0.01716907968160274
+          -0.022652623950366584,
+          0.01729281945530341
         ]
       },
       "direction": "model minus baseline; negative Brier/log loss favors model; positive accuracy favors model",
-      "games": 344,
+      "games": 345,
       "interval_method": "percentile block bootstrap",
       "mean": {
-        "accuracy": 0.00872093023255814,
-        "brier": -0.0016164577615120238,
-        "log_loss": -0.002677003443959897
+        "accuracy": 0.008695652173913044,
+        "brier": -0.0017936353089130297,
+        "log_loss": -0.0028516851362190804
       },
       "minimum_blocks": 5,
       "uncertainty_status": "available_descriptive"
     },
     "market": {
-      "blocks": 48,
+      "blocks": 49,
       "bootstrap_draws": 2000,
       "ci95": {
         "accuracy": [
-          -0.05380795333231661,
-          0.04335260115606936
+          -0.05694051565937687,
+          0.04082231132922374
         ],
         "brier": [
-          0.004555949796027386,
-          0.026752559065305118
+          0.004668445626661206,
+          0.02703967132574664
         ],
         "log_loss": [
-          0.004550531170411634,
-          0.02811228148992249
+          0.004734439766745846,
+          0.02852332923166966
         ]
       },
       "direction": "model minus baseline; negative Brier/log loss favors model; positive accuracy favors model",
-      "games": 344,
+      "games": 345,
       "interval_method": "percentile block bootstrap",
       "mean": {
-        "accuracy": -0.005813953488372093,
-        "brier": 0.015280992055334999,
-        "log_loss": 0.0160345408591802
+        "accuracy": -0.008695652173913044,
+        "brier": 0.01558851037668954,
+        "log_loss": 0.016340864886322085
       },
       "minimum_blocks": 5,
       "uncertainty_status": "available_descriptive"
@@ -262,82 +262,82 @@
   },
   "paired_market": {
     "fixed_elo": {
-      "blocks": 48,
+      "blocks": 49,
       "bootstrap_draws": 2000,
       "ci95": {
         "accuracy": [
-          0.4986557160577808,
-          0.6146807790645209
+          0.49866498599439774,
+          0.6133426791277258
         ],
         "brier": [
-          0.46158230237539,
-          0.5184038471087442
+          0.46182161765263074,
+          0.5182070865680743
         ],
         "log_loss": [
-          0.6537321571162293,
-          0.7144764970258166
+          0.6539025839130254,
+          0.7142993943088574
         ]
       },
-      "games": 344,
+      "games": 345,
       "interval_method": "percentile block bootstrap",
       "mean": {
-        "accuracy": 0.5581395348837209,
-        "brier": 0.4900136372351917,
-        "log_loss": 0.6841635835572499
+        "accuracy": 0.5565217391304348,
+        "brier": 0.49029338805964323,
+        "log_loss": 0.6844410187829926
       },
       "minimum_blocks": 5,
       "uncertainty_status": "available_descriptive"
     },
     "market": {
-      "blocks": 48,
+      "blocks": 49,
       "bootstrap_draws": 2000,
       "ci95": {
         "accuracy": [
-          0.5231893738768562,
-          0.6237639281169496
+          0.523480976378705,
+          0.6281061536743354
         ],
         "brier": [
-          0.45318988373281177,
-          0.49208327444419475
+          0.452932607123485,
+          0.4927277649844315
         ],
         "log_loss": [
-          0.6445238627816529,
-          0.685251890018594
+          0.6444089553120999,
+          0.6859382481834626
         ]
       },
-      "games": 344,
+      "games": 345,
       "interval_method": "percentile block bootstrap",
       "mean": {
-        "accuracy": 0.5726744186046512,
-        "brier": 0.4731161874183447,
-        "log_loss": 0.6654520392541098
+        "accuracy": 0.5739130434782609,
+        "brier": 0.47291124237404064,
+        "log_loss": 0.6652484687604514
       },
       "minimum_blocks": 5,
       "uncertainty_status": "available_descriptive"
     },
     "model": {
-      "blocks": 48,
+      "blocks": 49,
       "bootstrap_draws": 2000,
       "ci95": {
         "accuracy": [
-          0.5106274424663482,
-          0.6209023822392217
+          0.510260954566705,
+          0.6204922675777738
         ],
         "brier": [
-          0.47801823638215035,
-          0.49838328295824486
+          0.47808880510080776,
+          0.4984448330962214
         ],
         "log_loss": [
-          0.6709660330420383,
-          0.6915583730133038
+          0.6711180141049565,
+          0.69162951232972
         ]
       },
-      "games": 344,
+      "games": 345,
       "interval_method": "percentile block bootstrap",
       "mean": {
-        "accuracy": 0.5668604651162791,
-        "brier": 0.48839717947367967,
-        "log_loss": 0.68148658011329
+        "accuracy": 0.5652173913043478,
+        "brier": 0.4884997527507302,
+        "log_loss": 0.6815893336467735
       },
       "minimum_blocks": 5,
       "uncertainty_status": "available_descriptive"
@@ -365,13 +365,13 @@
         "upper": 0.4
       },
       {
-        "games": 236,
+        "games": 237,
         "lower": 0.4,
-        "mean_probability": 0.5124091371136281,
-        "observed_rate": 0.4576271186440678,
+        "mean_probability": 0.5121397267683531,
+        "observed_rate": 0.45569620253164556,
         "observed_rate_wilson95": [
-          0.39525130611552184,
-          0.5213602751417785
+          0.3935003037890802,
+          0.5193054062293329
         ],
         "upper": 0.6
       },
@@ -395,7 +395,7 @@
         "upper": 1.0
       }
     ],
-    "games": 344,
+    "games": 345,
     "limitation": "Fixed five bins. Wilson bin intervals assume independent observations; descriptive only."
   },
   "paired_probability_concentration": {
@@ -404,36 +404,36 @@
     "scope": "same_priced_decisive_games",
     "sources": {
       "fixed_elo": {
-        "fraction_home_probability_40_to_60": 0.5465116279069767,
-        "games": 344,
+        "fraction_home_probability_40_to_60": 0.5478260869565217,
+        "games": 345,
         "max_home_probability": 0.8610449484687024,
-        "mean_distance_from_even": 0.10659283011093848,
+        "mean_distance_from_even": 0.10640426653780156,
         "min_home_probability": 0.2274236001607219
       },
       "market": {
-        "fraction_home_probability_40_to_60": 0.686046511627907,
-        "games": 344,
+        "fraction_home_probability_40_to_60": 0.6869565217391305,
+        "games": 345,
         "max_home_probability": 0.7819063004846527,
-        "mean_distance_from_even": 0.08047314631876126,
+        "mean_distance_from_even": 0.08038899550252296,
         "min_home_probability": 0.2820294784580499
       },
       "model": {
-        "fraction_home_probability_40_to_60": 0.9680232558139535,
-        "games": 344,
+        "fraction_home_probability_40_to_60": 0.9681159420289855,
+        "games": 345,
         "max_home_probability": 0.6528844552935698,
-        "mean_distance_from_even": 0.03785057832332179,
+        "mean_distance_from_even": 0.03777493698349046,
         "min_home_probability": 0.39099203408024097
       }
     }
   },
-  "pending": 6,
+  "pending": 11,
   "probability_policy": "Saved pregame probabilities only; NFL binary metrics condition on no tie.",
-  "recorded": 350,
+  "recorded": 356,
   "report_version": "prospective-review-v2",
   "review_due": true,
   "review_milestone": 100,
   "review_status": "ready_for_human_review",
-  "settled": 344,
+  "settled": 345,
   "sport": "NHL",
   "ties": 0
 }
