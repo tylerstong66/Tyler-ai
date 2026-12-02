@@ -5,7 +5,7 @@
 | Sport | Settled | Recorded | Pending | Market-paired | 100-game review | Report |
 |---|---:|---:|---:|---:|---|---|
 | NFL | 100 | 100 | 0 | 99 | ready_for_human_review | [Review](../nfl_prospective_v2/REVIEW.md) |
-| NHL | 350 | 359 | 9 | 350 | ready_for_human_review | [Review](nhl/REVIEW.md) |
+| NHL | 359 | 362 | 3 | 359 | ready_for_human_review | [Review](nhl/REVIEW.md) |
 | MLB | 12 | 15 | 3 | 7 | collecting | [Review](mlb/REVIEW.md) |
 
 ## First-100-enrolled checkpoints
