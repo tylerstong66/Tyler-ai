@@ -1,6 +1,6 @@
 # Tyler NHL prospective paper test
 
-Recorded: **374** · Settled: **362** · Pending: **12**
+Recorded: **378** · Settled: **374** · Pending: **4**
 
 **NO BET — actual wagers $0.**
 
@@ -8,9 +8,9 @@ Frozen team-Elo logistic model versus fixed Elo and timestamped market odds. No 
 
 | Model | Paired games | Brier | Log loss | Accuracy |
 |---|---:|---:|---:|---:|
-| model | 362 | 0.4882 | 0.6812 | 56.4% |
-| fixed_elo | 362 | 0.4896 | 0.6836 | 55.2% |
-| market | 362 | 0.4722 | 0.6646 | 57.7% |
+| model | 374 | 0.4882 | 0.6813 | 56.4% |
+| fixed_elo | 374 | 0.4896 | 0.6840 | 55.3% |
+| market | 374 | 0.4725 | 0.6650 | 58.0% |
 
 | Game | Start (Eastern) | Model pick | Win probability |
 |---|---|---|---:|
@@ -388,6 +388,10 @@ Frozen team-Elo logistic model versus fixed Elo and timestamped market odds. No 
 | DAL at SEA | Dec 03 10:00 PM | DAL | 53.9% |
 | UTA at VGK | Dec 03 10:00 PM | VGK | 52.9% |
 | MIN at LAK | Dec 03 10:00 PM | MIN | 52.7% |
+| SJS at NYI | Dec 04 07:00 PM | NYI | 54.2% |
+| CHI at STL | Dec 04 08:00 PM | STL | 55.1% |
+| BUF at VAN | Dec 04 09:00 PM | BUF | 56.0% |
+| SEA at ANA | Dec 04 10:00 PM | ANA | 51.7% |
 
 All eligible regular-season and playoff games are enrolled before start, including games without odds (unpriced games are excluded only from paired market metrics). First review after 100 settled games; enrollment continues. Unknown starters/lineups stay unknown. Delays or source conflicts can leave coverage gaps. These are experimental forecasts, not betting recommendations.
 

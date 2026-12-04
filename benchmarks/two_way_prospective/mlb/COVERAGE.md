@@ -2,7 +2,7 @@
 
 **NO BET — actual wagers $0.**
 
-Evidence through **2026-12-03T18:10:05.650476+00:00**; cohort began 2026-10-11T15:59:30.281973+00:00.
+Evidence through **2026-12-04T09:40:57.435692+00:00**; cohort began 2026-10-11T15:59:30.281973+00:00.
 
 | Coverage | Games |
 |---|---:|
@@ -33,7 +33,7 @@ Later archived pairs explain timing gaps; they are not retrospectively inserted 
 
 ## Next 24-hour pregame readiness
 
-As of retained evidence: 2026-12-03T18:10:05.650476+00:00. Ready: 0 / 0 observed games. Status: no_upcoming_games_observed.
+As of retained evidence: 2026-12-04T09:40:57.435692+00:00. Ready: 0 / 0 observed games. Status: no_upcoming_games_observed.
 
 | Game | Matchup | Enrollment priced | Separate follow-up | Latest pair | Issues |
 |---|---|---|---|---|---|
@@ -64,15 +64,15 @@ Latest audited capture only; source changes after retrieval are unknown. This do
 
 ## Capture freshness
 
-Audited capture manifests: 223. Latest: `20261203T181002930508Z`.
+Audited capture manifests: 224. Latest: `20261204T094054092279Z`.
 
 | From (UTC) | To (UTC) | Hours between audited captures |
 |---|---|---:|
 | 2026-12-02T16:06:59.158230+00:00 | 2026-12-03T18:10:02.930508+00:00 | 26.05 |
 | 2026-12-01T19:17:08.423622+00:00 | 2026-12-02T16:06:59.158230+00:00 | 20.83 |
 | 2026-12-01T02:04:32.087857+00:00 | 2026-12-01T19:17:08.423622+00:00 | 17.21 |
+| 2026-12-03T18:10:02.930508+00:00 | 2026-12-04T09:40:54.092279+00:00 | 15.51 |
 | 2026-11-30T11:35:36.672124+00:00 | 2026-12-01T02:04:32.087857+00:00 | 14.48 |
-| 2026-10-16T23:36:15.539073+00:00 | 2026-10-17T12:07:28.150537+00:00 | 12.52 |
 
 Historical exclusions and collector errors, including resolved ones, are retained in [COVERAGE.json](COVERAGE.json); these are not all current errors.
 
