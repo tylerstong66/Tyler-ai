@@ -1,6 +1,6 @@
 # Tyler NHL prospective paper test
 
-Recorded: **381** · Settled: **374** · Pending: **7**
+Recorded: **388** · Settled: **374** · Pending: **14**
 
 **NO BET — actual wagers $0.**
 
@@ -395,6 +395,13 @@ Frozen team-Elo logistic model versus fixed Elo and timestamped market odds. No 
 | DET at BOS | Dec 05 01:00 PM | BOS | 57.1% |
 | FLA at MTL | Dec 05 01:00 PM | MTL | 50.7% |
 | CBJ at NSH | Dec 05 02:00 PM | NSH | 54.8% |
+| NJD at PIT | Dec 05 03:00 PM | NJD | 55.4% |
+| WSH at CGY | Dec 05 03:30 PM | WSH | 51.2% |
+| TBL at OTT | Dec 05 07:00 PM | OTT | 51.3% |
+| COL at NYR | Dec 05 07:00 PM | COL | 53.0% |
+| TOR at CAR | Dec 05 07:00 PM | CAR | 64.8% |
+| WPG at VGK | Dec 05 07:00 PM | VGK | 54.7% |
+| PHI at MIN | Dec 05 08:00 PM | MIN | 58.8% |
 
 All eligible regular-season and playoff games are enrolled before start, including games without odds (unpriced games are excluded only from paired market metrics). First review after 100 settled games; enrollment continues. Unknown starters/lineups stay unknown. Delays or source conflicts can leave coverage gaps. These are experimental forecasts, not betting recommendations.
 
