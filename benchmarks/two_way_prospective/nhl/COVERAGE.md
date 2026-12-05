@@ -2,12 +2,12 @@
 
 **NO BET — actual wagers $0.**
 
-Evidence through **2026-12-05T10:42:36.752356+00:00**; cohort began 2026-10-11T15:58:51.144676+00:00.
+Evidence through **2026-12-05T19:14:59.204125+00:00**; cohort began 2026-10-11T15:58:51.144676+00:00.
 
 | Coverage | Games |
 |---|---:|
 | Recorded / settled / pending | 390 / 378 / 12 |
-| Started games in retained official schedules / enrolled | 380 / 378 |
+| Started games in retained official schedules / enrolled | 383 / 381 |
 | Observed missing started games | 2 |
 | Enrollment-time priced forecasts | 390 / 390 |
 | Settled with enrollment prices / decisive market-paired | 378 / 378 |
@@ -23,13 +23,10 @@ Later archived pairs explain timing gaps; they are not retrospectively inserted 
 
 ## Next 24-hour pregame readiness
 
-As of retained evidence: 2026-12-05T10:42:36.752356+00:00. Ready: 12 / 12 observed games. Status: ready_as_of_snapshot.
+As of retained evidence: 2026-12-05T19:14:59.204125+00:00. Ready: 9 / 9 observed games. Status: ready_as_of_snapshot.
 
 | Game | Matchup | Enrollment priced | Separate follow-up | Latest pair | Issues |
 |---|---|---|---|---|---|
-| 2026020464 | DET at BOS | True | False | True | None |
-| 2026020465 | FLA at MTL | True | False | True | None |
-| 2026020466 | CBJ at NSH | True | False | True | None |
 | 2026020467 | NJD at PIT | True | False | True | None |
 | 2026020468 | WSH at CGY | True | False | True | None |
 | 2026020469 | TBL at OTT | True | False | True | None |
@@ -441,7 +438,7 @@ Latest audited capture only; source changes after retrieval are unknown. This do
 
 ## Capture freshness
 
-Audited capture manifests: 228. Latest: `20261205T104235185059Z`.
+Audited capture manifests: 229. Latest: `20261205T191458566443Z`.
 
 | From (UTC) | To (UTC) | Hours between audited captures |
 |---|---|---:|
