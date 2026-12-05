@@ -2,15 +2,15 @@
 
 **NO BET — actual wagers $0.**
 
-Evidence through **2026-12-05T01:47:43.953474+00:00**; cohort began 2026-10-11T15:58:51.144676+00:00.
+Evidence through **2026-12-05T10:42:36.752356+00:00**; cohort began 2026-10-11T15:58:51.144676+00:00.
 
 | Coverage | Games |
 |---|---:|
-| Recorded / settled / pending | 388 / 374 / 14 |
-| Started games in retained official schedules / enrolled | 378 / 376 |
+| Recorded / settled / pending | 390 / 378 / 12 |
+| Started games in retained official schedules / enrolled | 380 / 378 |
 | Observed missing started games | 2 |
-| Enrollment-time priced forecasts | 388 / 388 |
-| Settled with enrollment prices / decisive market-paired | 374 / 374 |
+| Enrollment-time priced forecasts | 390 / 390 |
+| Settled with enrollment prices / decisive market-paired | 378 / 378 |
 | Separate later quotes recorded prospectively | 0 |
 
 ## Missing enrollment-time prices
@@ -23,12 +23,10 @@ Later archived pairs explain timing gaps; they are not retrospectively inserted 
 
 ## Next 24-hour pregame readiness
 
-As of retained evidence: 2026-12-05T01:47:43.953474+00:00. Ready: 12 / 12 observed games. Status: ready_as_of_snapshot.
+As of retained evidence: 2026-12-05T10:42:36.752356+00:00. Ready: 12 / 12 observed games. Status: ready_as_of_snapshot.
 
 | Game | Matchup | Enrollment priced | Separate follow-up | Latest pair | Issues |
 |---|---|---|---|---|---|
-| 2026020462 | BUF at VAN | True | False | True | None |
-| 2026020463 | SEA at ANA | True | False | True | None |
 | 2026020464 | DET at BOS | True | False | True | None |
 | 2026020465 | FLA at MTL | True | False | True | None |
 | 2026020466 | CBJ at NSH | True | False | True | None |
@@ -39,6 +37,8 @@ As of retained evidence: 2026-12-05T01:47:43.953474+00:00. Ready: 12 / 12 observ
 | 2026020471 | TOR at CAR | True | False | True | None |
 | 2026020472 | WPG at VGK | True | False | True | None |
 | 2026020473 | PHI at MIN | True | False | True | None |
+| 2026020474 | UTA at LAK | True | False | True | None |
+| 2026020475 | DAL at VAN | True | False | True | None |
 
 Latest audited capture only; source changes after retrieval are unknown. This does not certify future collection or wagering readiness.
 
@@ -436,10 +436,12 @@ Latest audited capture only; source changes after retrieval are unknown. This do
 | 2026020471 | TOR at CAR | 2026-12-06T00:00:00+00:00 | enrolled | — |
 | 2026020472 | WPG at VGK | 2026-12-06T00:00:00+00:00 | enrolled | — |
 | 2026020473 | PHI at MIN | 2026-12-06T01:00:00+00:00 | enrolled | — |
+| 2026020474 | UTA at LAK | 2026-12-06T03:00:00+00:00 | enrolled | — |
+| 2026020475 | DAL at VAN | 2026-12-06T03:00:00+00:00 | enrolled | — |
 
 ## Capture freshness
 
-Audited capture manifests: 227. Latest: `20261205T014740892112Z`.
+Audited capture manifests: 228. Latest: `20261205T104235185059Z`.
 
 | From (UTC) | To (UTC) | Hours between audited captures |
 |---|---|---:|
