@@ -1,6 +1,6 @@
 # Tyler NHL prospective paper test
 
-Recorded: **390** · Settled: **378** · Pending: **12**
+Recorded: **396** · Settled: **383** · Pending: **13**
 
 **NO BET — actual wagers $0.**
 
@@ -8,9 +8,9 @@ Frozen team-Elo logistic model versus fixed Elo and timestamped market odds. No 
 
 | Model | Paired games | Brier | Log loss | Accuracy |
 |---|---:|---:|---:|---:|
-| model | 378 | 0.4879 | 0.6810 | 56.6% |
-| fixed_elo | 378 | 0.4888 | 0.6832 | 55.6% |
-| market | 378 | 0.4714 | 0.6638 | 58.2% |
+| model | 383 | 0.4876 | 0.6807 | 56.9% |
+| fixed_elo | 383 | 0.4880 | 0.6824 | 55.9% |
+| market | 383 | 0.4707 | 0.6631 | 58.5% |
 
 | Game | Start (Eastern) | Model pick | Win probability |
 |---|---|---|---:|
@@ -404,6 +404,12 @@ Frozen team-Elo logistic model versus fixed Elo and timestamped market odds. No 
 | PHI at MIN | Dec 05 08:00 PM | MIN | 58.8% |
 | UTA at LAK | Dec 05 10:00 PM | UTA | 50.0% |
 | DAL at VAN | Dec 05 10:00 PM | DAL | 59.2% |
+| SJS at PIT | Dec 06 03:00 PM | PIT | 52.2% |
+| NSH at STL | Dec 06 05:00 PM | STL | 51.9% |
+| OTT at MTL | Dec 06 07:00 PM | MTL | 50.4% |
+| EDM at CHI | Dec 06 07:00 PM | EDM | 53.1% |
+| WPG at ANA | Dec 06 08:00 PM | ANA | 50.2% |
+| BUF at SEA | Dec 06 08:00 PM | BUF | 50.8% |
 
 All eligible regular-season and playoff games are enrolled before start, including games without odds (unpriced games are excluded only from paired market metrics). First review after 100 settled games; enrollment continues. Unknown starters/lineups stay unknown. Delays or source conflicts can leave coverage gaps. These are experimental forecasts, not betting recommendations.
 
