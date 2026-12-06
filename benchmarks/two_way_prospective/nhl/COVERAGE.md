@@ -2,15 +2,15 @@
 
 **NO BET — actual wagers $0.**
 
-Evidence through **2026-12-06T01:01:23.896810+00:00**; cohort began 2026-10-11T15:58:51.144676+00:00.
+Evidence through **2026-12-06T08:52:19.926890+00:00**; cohort began 2026-10-11T15:58:51.144676+00:00.
 
 | Coverage | Games |
 |---|---:|
-| Recorded / settled / pending | 396 / 383 / 13 |
-| Started games in retained official schedules / enrolled | 390 / 388 |
+| Recorded / settled / pending | 396 / 390 / 6 |
+| Started games in retained official schedules / enrolled | 392 / 390 |
 | Observed missing started games | 2 |
 | Enrollment-time priced forecasts | 396 / 396 |
-| Settled with enrollment prices / decisive market-paired | 383 / 383 |
+| Settled with enrollment prices / decisive market-paired | 390 / 390 |
 | Separate later quotes recorded prospectively | 0 |
 
 ## Missing enrollment-time prices
@@ -23,12 +23,10 @@ Later archived pairs explain timing gaps; they are not retrospectively inserted 
 
 ## Next 24-hour pregame readiness
 
-As of retained evidence: 2026-12-06T01:01:23.896810+00:00. Ready: 8 / 8 observed games. Status: ready_as_of_snapshot.
+As of retained evidence: 2026-12-06T08:52:19.926890+00:00. Ready: 6 / 6 observed games. Status: ready_as_of_snapshot.
 
 | Game | Matchup | Enrollment priced | Separate follow-up | Latest pair | Issues |
 |---|---|---|---|---|---|
-| 2026020474 | UTA at LAK | True | False | True | None |
-| 2026020475 | DAL at VAN | True | False | True | None |
 | 2026020476 | SJS at PIT | True | False | True | None |
 | 2026020477 | NSH at STL | True | False | True | None |
 | 2026020478 | OTT at MTL | True | False | True | None |
@@ -443,7 +441,7 @@ Latest audited capture only; source changes after retrieval are unknown. This do
 
 ## Capture freshness
 
-Audited capture manifests: 230. Latest: `20261206T010122876486Z`.
+Audited capture manifests: 231. Latest: `20261206T085218412102Z`.
 
 | From (UTC) | To (UTC) | Hours between audited captures |
 |---|---|---:|
