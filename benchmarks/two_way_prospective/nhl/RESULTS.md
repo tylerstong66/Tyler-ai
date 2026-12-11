@@ -1,6 +1,6 @@
 # Tyler NHL prospective paper test
 
-Recorded: **424** · Settled: **413** · Pending: **11**
+Recorded: **428** · Settled: **421** · Pending: **7**
 
 **NO BET — actual wagers $0.**
 
@@ -8,9 +8,9 @@ Frozen team-Elo logistic model versus fixed Elo and timestamped market odds. No 
 
 | Model | Paired games | Brier | Log loss | Accuracy |
 |---|---:|---:|---:|---:|
-| model | 413 | 0.4839 | 0.6769 | 58.1% |
-| fixed_elo | 413 | 0.4787 | 0.6721 | 57.4% |
-| market | 413 | 0.4638 | 0.6559 | 60.0% |
+| model | 421 | 0.4841 | 0.6772 | 58.0% |
+| fixed_elo | 421 | 0.4793 | 0.6728 | 57.2% |
+| market | 421 | 0.4651 | 0.6572 | 59.9% |
 
 | Game | Start (Eastern) | Model pick | Win probability |
 |---|---|---|---:|
@@ -438,6 +438,10 @@ Frozen team-Elo logistic model versus fixed Elo and timestamped market odds. No 
 | STL at UTA | Dec 10 09:00 PM | UTA | 50.2% |
 | NSH at VAN | Dec 10 09:00 PM | NSH | 56.8% |
 | WSH at SEA | Dec 10 09:30 PM | WSH | 51.5% |
+| NYR at DET | Dec 11 07:00 PM | NYR | 50.7% |
+| CGY at PHI | Dec 11 07:00 PM | PHI | 51.7% |
+| NYI at CAR | Dec 11 07:00 PM | CAR | 62.1% |
+| LAK at SJS | Dec 11 10:00 PM | SJS | 50.3% |
 
 All eligible regular-season and playoff games are enrolled before start, including games without odds (unpriced games are excluded only from paired market metrics). First review after 100 settled games; enrollment continues. Unknown starters/lineups stay unknown. Delays or source conflicts can leave coverage gaps. These are experimental forecasts, not betting recommendations.
 

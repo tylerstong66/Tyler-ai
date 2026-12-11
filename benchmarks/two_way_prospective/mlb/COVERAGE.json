@@ -1,8 +1,8 @@
 {
   "NO_BET": true,
   "actual_wagers": 0,
-  "as_of_evidence_at": "2026-12-10T09:38:44.726335+00:00",
-  "capture_count": 239,
+  "as_of_evidence_at": "2026-12-11T03:28:50.729795+00:00",
+  "capture_count": 240,
   "cohort_started_at": "2026-10-11T15:59:30.281973+00:00",
   "completion_note": "Only manifests without an explicit incomplete state are audited; legacy manifests are retained.",
   "decisive_market_paired": 7,
@@ -312,7 +312,7 @@
       "status": "enrolled"
     }
   ],
-  "input_digest": "9367b812ae8303bc57b56b5e4be4f841f48eaff814b983c7bd0aa9cda818fbc6",
+  "input_digest": "cf0a497c705ae594052ec13cb17dcb4bb68031ac3ff08d33150ba7526525cbbc",
   "input_integrity": "verified",
   "largest_capture_intervals": [
     {
@@ -326,6 +326,11 @@
       "to": "2026-12-02T16:06:59.158230+00:00"
     },
     {
+      "from": "2026-12-10T09:38:41.893548+00:00",
+      "hours": 17.834938916111113,
+      "to": "2026-12-11T03:28:47.673646+00:00"
+    },
+    {
       "from": "2026-12-01T02:04:32.087857+00:00",
       "hours": 17.210093268055555,
       "to": "2026-12-01T19:17:08.423622+00:00"
@@ -334,15 +339,10 @@
       "from": "2026-12-03T18:10:02.930508+00:00",
       "hours": 15.514211603055555,
       "to": "2026-12-04T09:40:54.092279+00:00"
-    },
-    {
-      "from": "2026-12-09T05:46:33.476778+00:00",
-      "hours": 15.213234779444445,
-      "to": "2026-12-09T20:59:21.121984+00:00"
     }
   ],
-  "latest_attempted_capture": "20261210T093841893548Z",
-  "latest_capture": "20261210T093841893548Z",
+  "latest_attempted_capture": "20261211T032847673646Z",
+  "latest_capture": "20261211T032847673646Z",
   "latest_enrollment_decisions": [
     {
       "decision": "already_enrolled",
@@ -355,7 +355,7 @@
   ],
   "latest_official_daily_conflicts": [],
   "latest_official_schedule_complete": true,
-  "latest_official_schedule_observed_at": "2026-12-10T09:38:44.603608+00:00",
+  "latest_official_schedule_observed_at": "2026-12-11T03:28:50.555431+00:00",
   "limitation": "Coverage is limited to retained official schedule snapshots since each cohort began; it cannot prove that a source returned every game or recover uncaptured runs. Capture gaps are observed intervals, not proof of scheduler failure. Later archived pregame prices are evidence only: they never backfill saved forecasts or enrollment-time market metrics. New follow-up quotes must be recorded before start, remain separate, and are not added to existing scored comparisons. NO BET / actual wagers $0.",
   "market_gaps": [
     {
@@ -573,7 +573,7 @@
   "official_daily_conflicted_capture_count": 14,
   "pending": 3,
   "pregame_readiness": {
-    "as_of_evidence_at": "2026-12-10T09:38:44.726335+00:00",
+    "as_of_evidence_at": "2026-12-11T03:28:50.729795+00:00",
     "games": [],
     "limitation": "Latest audited capture only; source changes after retrieval are unknown. This does not certify future collection or wagering readiness.",
     "observed_games": 0,
@@ -1702,6 +1702,11 @@
     },
     {
       "capture": "20261210T093841893548Z",
+      "game_id": "849816",
+      "reason": "Final identity differs from saved forecast"
+    },
+    {
+      "capture": "20261211T032847673646Z",
       "game_id": "849816",
       "reason": "Final identity differs from saved forecast"
     }
