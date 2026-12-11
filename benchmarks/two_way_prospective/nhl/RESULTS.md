@@ -1,6 +1,6 @@
 # Tyler NHL prospective paper test
 
-Recorded: **428** · Settled: **421** · Pending: **7**
+Recorded: **432** · Settled: **423** · Pending: **9**
 
 **NO BET — actual wagers $0.**
 
@@ -8,9 +8,9 @@ Frozen team-Elo logistic model versus fixed Elo and timestamped market odds. No 
 
 | Model | Paired games | Brier | Log loss | Accuracy |
 |---|---:|---:|---:|---:|
-| model | 421 | 0.4841 | 0.6772 | 58.0% |
-| fixed_elo | 421 | 0.4793 | 0.6728 | 57.2% |
-| market | 421 | 0.4651 | 0.6572 | 59.9% |
+| model | 423 | 0.4839 | 0.6770 | 58.2% |
+| fixed_elo | 423 | 0.4787 | 0.6721 | 57.4% |
+| market | 423 | 0.4644 | 0.6565 | 60.0% |
 
 | Game | Start (Eastern) | Model pick | Win probability |
 |---|---|---|---:|
@@ -442,6 +442,10 @@ Frozen team-Elo logistic model versus fixed Elo and timestamped market odds. No 
 | CGY at PHI | Dec 11 07:00 PM | PHI | 51.7% |
 | NYI at CAR | Dec 11 07:00 PM | CAR | 62.1% |
 | LAK at SJS | Dec 11 10:00 PM | SJS | 50.3% |
+| NJD at BOS | Dec 12 01:00 PM | NJD | 52.3% |
+| MTL at CBJ | Dec 12 01:00 PM | CBJ | 53.3% |
+| PIT at TBL | Dec 12 03:30 PM | TBL | 56.4% |
+| WPG at MIN | Dec 12 03:30 PM | MIN | 55.9% |
 
 All eligible regular-season and playoff games are enrolled before start, including games without odds (unpriced games are excluded only from paired market metrics). First review after 100 settled games; enrollment continues. Unknown starters/lineups stay unknown. Delays or source conflicts can leave coverage gaps. These are experimental forecasts, not betting recommendations.
 

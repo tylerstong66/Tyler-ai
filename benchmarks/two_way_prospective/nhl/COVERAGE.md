@@ -2,15 +2,15 @@
 
 **NO BET — actual wagers $0.**
 
-Evidence through **2026-12-11T03:28:47.492895+00:00**; cohort began 2026-10-11T15:58:51.144676+00:00.
+Evidence through **2026-12-11T20:54:15.737439+00:00**; cohort began 2026-10-11T15:58:51.144676+00:00.
 
 | Coverage | Games |
 |---|---:|
-| Recorded / settled / pending | 428 / 421 / 7 |
+| Recorded / settled / pending | 432 / 423 / 9 |
 | Started games in retained official schedules / enrolled | 426 / 424 |
 | Observed missing started games | 2 |
-| Enrollment-time priced forecasts | 428 / 428 |
-| Settled with enrollment prices / decisive market-paired | 421 / 421 |
+| Enrollment-time priced forecasts | 432 / 432 |
+| Settled with enrollment prices / decisive market-paired | 423 / 423 |
 | Separate later quotes recorded prospectively | 0 |
 
 ## Missing enrollment-time prices
@@ -23,7 +23,7 @@ Later archived pairs explain timing gaps; they are not retrospectively inserted 
 
 ## Next 24-hour pregame readiness
 
-As of retained evidence: 2026-12-11T03:28:47.492895+00:00. Ready: 4 / 4 observed games. Status: ready_as_of_snapshot.
+As of retained evidence: 2026-12-11T20:54:15.737439+00:00. Ready: 8 / 8 observed games. Status: ready_as_of_snapshot.
 
 | Game | Matchup | Enrollment priced | Separate follow-up | Latest pair | Issues |
 |---|---|---|---|---|---|
@@ -31,6 +31,10 @@ As of retained evidence: 2026-12-11T03:28:47.492895+00:00. Ready: 4 / 4 observed
 | 2026020511 | CGY at PHI | True | False | True | None |
 | 2026020512 | NYI at CAR | True | False | True | None |
 | 2026020513 | LAK at SJS | True | False | True | None |
+| 2026020514 | NJD at BOS | True | False | True | None |
+| 2026020515 | MTL at CBJ | True | False | True | None |
+| 2026020516 | PIT at TBL | True | False | True | None |
+| 2026020517 | WPG at MIN | True | False | True | None |
 
 Latest audited capture only; source changes after retrieval are unknown. This does not certify future collection or wagering readiness.
 
@@ -468,18 +472,22 @@ Latest audited capture only; source changes after retrieval are unknown. This do
 | 2026020511 | CGY at PHI | 2026-12-12T00:00:00+00:00 | enrolled | — |
 | 2026020512 | NYI at CAR | 2026-12-12T00:00:00+00:00 | enrolled | — |
 | 2026020513 | LAK at SJS | 2026-12-12T03:00:00+00:00 | enrolled | — |
+| 2026020514 | NJD at BOS | 2026-12-12T18:00:00+00:00 | enrolled | — |
+| 2026020515 | MTL at CBJ | 2026-12-12T18:00:00+00:00 | enrolled | — |
+| 2026020516 | PIT at TBL | 2026-12-12T20:30:00+00:00 | enrolled | — |
+| 2026020517 | WPG at MIN | 2026-12-12T20:30:00+00:00 | enrolled | — |
 
 ## Capture freshness
 
-Audited capture manifests: 241. Latest: `20261211T032845015744Z`.
+Audited capture manifests: 242. Latest: `20261211T205413861152Z`.
 
 | From (UTC) | To (UTC) | Hours between audited captures |
 |---|---|---:|
 | 2026-12-02T16:06:58.007358+00:00 | 2026-12-03T18:09:58.367598+00:00 | 26.05 |
 | 2026-12-01T19:17:06.807673+00:00 | 2026-12-02T16:06:58.007358+00:00 | 20.83 |
 | 2026-12-10T09:38:38.219053+00:00 | 2026-12-11T03:28:45.015744+00:00 | 17.84 |
+| 2026-12-11T03:28:45.015744+00:00 | 2026-12-11T20:54:13.861152+00:00 | 17.42 |
 | 2026-12-01T02:04:29.565124+00:00 | 2026-12-01T19:17:06.807673+00:00 | 17.21 |
-| 2026-11-29T19:14:09.764345+00:00 | 2026-11-30T11:35:34.340911+00:00 | 16.36 |
 
 Historical exclusions and collector errors, including resolved ones, are retained in [COVERAGE.json](COVERAGE.json); these are not all current errors.
 
