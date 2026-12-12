@@ -1,6 +1,6 @@
 # Tyler NHL prospective paper test
 
-Recorded: **432** · Settled: **423** · Pending: **9**
+Recorded: **441** · Settled: **427** · Pending: **14**
 
 **NO BET — actual wagers $0.**
 
@@ -8,9 +8,9 @@ Frozen team-Elo logistic model versus fixed Elo and timestamped market odds. No 
 
 | Model | Paired games | Brier | Log loss | Accuracy |
 |---|---:|---:|---:|---:|
-| model | 423 | 0.4839 | 0.6770 | 58.2% |
-| fixed_elo | 423 | 0.4787 | 0.6721 | 57.4% |
-| market | 423 | 0.4644 | 0.6565 | 60.0% |
+| model | 427 | 0.4834 | 0.6765 | 58.5% |
+| fixed_elo | 427 | 0.4775 | 0.6708 | 57.8% |
+| market | 427 | 0.4636 | 0.6557 | 60.0% |
 
 | Game | Start (Eastern) | Model pick | Win probability |
 |---|---|---|---:|
@@ -446,6 +446,15 @@ Frozen team-Elo logistic model versus fixed Elo and timestamped market odds. No 
 | MTL at CBJ | Dec 12 01:00 PM | CBJ | 53.3% |
 | PIT at TBL | Dec 12 03:30 PM | TBL | 56.4% |
 | WPG at MIN | Dec 12 03:30 PM | MIN | 55.9% |
+| ANA at BUF | Dec 12 07:00 PM | BUF | 53.6% |
+| VGK at TOR | Dec 12 07:00 PM | VGK | 55.2% |
+| EDM at OTT | Dec 12 07:00 PM | OTT | 52.6% |
+| FLA at DET | Dec 12 07:00 PM | FLA | 54.8% |
+| UTA at CHI | Dec 12 07:00 PM | UTA | 52.3% |
+| STL at DAL | Dec 12 08:00 PM | DAL | 54.3% |
+| WSH at COL | Dec 12 09:00 PM | COL | 55.4% |
+| VAN at LAK | Dec 12 10:00 PM | LAK | 60.8% |
+| NSH at SEA | Dec 12 10:00 PM | NSH | 50.6% |
 
 All eligible regular-season and playoff games are enrolled before start, including games without odds (unpriced games are excluded only from paired market metrics). First review after 100 settled games; enrollment continues. Unknown starters/lineups stay unknown. Delays or source conflicts can leave coverage gaps. These are experimental forecasts, not betting recommendations.
 
