@@ -1,6 +1,6 @@
 # Tyler NHL prospective paper test
 
-Recorded: **445** · Settled: **440** · Pending: **5**
+Recorded: **450** · Settled: **444** · Pending: **6**
 
 **NO BET — actual wagers $0.**
 
@@ -8,9 +8,9 @@ Frozen team-Elo logistic model versus fixed Elo and timestamped market odds. No 
 
 | Model | Paired games | Brier | Log loss | Accuracy |
 |---|---:|---:|---:|---:|
-| model | 440 | 0.4845 | 0.6776 | 58.4% |
-| fixed_elo | 440 | 0.4806 | 0.6742 | 57.7% |
-| market | 440 | 0.4641 | 0.6562 | 60.0% |
+| model | 444 | 0.4843 | 0.6773 | 58.6% |
+| fixed_elo | 444 | 0.4800 | 0.6735 | 57.9% |
+| market | 444 | 0.4634 | 0.6554 | 60.1% |
 
 | Game | Start (Eastern) | Model pick | Win probability |
 |---|---|---|---:|
@@ -459,6 +459,11 @@ Frozen team-Elo logistic model versus fixed Elo and timestamped market odds. No 
 | CBJ at NYR | Dec 13 06:00 PM | NYR | 50.6% |
 | ANA at TOR | Dec 13 07:00 PM | ANA | 51.1% |
 | TBL at STL | Dec 13 08:00 PM | STL | 51.9% |
+| BUF at OTT | Dec 14 02:00 PM | OTT | 55.9% |
+| FLA at PHI | Dec 14 07:00 PM | FLA | 53.5% |
+| EDM at MTL | Dec 14 07:30 PM | EDM | 52.1% |
+| UTA at COL | Dec 14 09:00 PM | COL | 55.7% |
+| VAN at SJS | Dec 14 10:00 PM | SJS | 58.7% |
 
 All eligible regular-season and playoff games are enrolled before start, including games without odds (unpriced games are excluded only from paired market metrics). First review after 100 settled games; enrollment continues. Unknown starters/lineups stay unknown. Delays or source conflicts can leave coverage gaps. These are experimental forecasts, not betting recommendations.
 
