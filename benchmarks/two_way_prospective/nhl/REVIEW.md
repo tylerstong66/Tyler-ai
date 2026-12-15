@@ -2,11 +2,11 @@
 
 **NO BET — actual wagers $0.**
 
-Recorded: **450** · Settled: **444** · Pending: **6**
+Recorded: **461** · Settled: **448** · Pending: **13**
 
 100-settlement milestone: **ready_for_human_review**. This flag requests human review; it does not authorize model promotion or wagering.
 
-Latest result verified: 2026-12-14T07:54:43.460509+00:00 (UTC).
+Latest result verified: 2026-12-15T05:08:44.624796+00:00 (UTC).
 
 Brier is the sum over outcomes (range 0–2); lower Brier and log loss are better.
 Accuracy uses the highest-probability outcome. Two-way ties at 50% select home; NFL three-way ties in probability use home, away, tie order.
@@ -24,16 +24,16 @@ First 100 by recorded_at in UTC, then game_id; never by outcome, price or settle
 
 | Model | Games | Blocks | Brier | Log loss | Accuracy | 95% Brier CI | 95% Log loss CI | 95% Accuracy CI |
 |---|---:|---:|---:|---:|---:|---|---|---|
-| model | 444 | 62 | 0.4843 | 0.6773 | 58.6% | 0.4745 to 0.4937 | 0.6674 to 0.6868 | 53.8% to 63.4% |
-| fixed_elo | 444 | 62 | 0.4800 | 0.6735 | 57.9% | 0.4535 to 0.5056 | 0.6450 to 0.7005 | 52.5% to 63.3% |
+| model | 448 | 63 | 0.4852 | 0.6783 | 58.0% | 0.4755 to 0.4943 | 0.6684 to 0.6874 | 53.2% to 62.9% |
+| fixed_elo | 448 | 63 | 0.4826 | 0.6762 | 57.4% | 0.4566 to 0.5079 | 0.6483 to 0.7027 | 52.1% to 62.8% |
 
 ## Same-game comparisons with saved market odds — decisive games only
 
 | Model | Games | Blocks | Brier | Log loss | Accuracy | 95% Brier CI | 95% Log loss CI | 95% Accuracy CI |
 |---|---:|---:|---:|---:|---:|---|---|---|
-| model | 444 | 62 | 0.4843 | 0.6773 | 58.6% | 0.4745 to 0.4937 | 0.6674 to 0.6868 | 53.8% to 63.4% |
-| fixed_elo | 444 | 62 | 0.4800 | 0.6735 | 57.9% | 0.4535 to 0.5056 | 0.6450 to 0.7005 | 52.5% to 63.3% |
-| market | 444 | 62 | 0.4634 | 0.6554 | 60.1% | 0.4452 to 0.4812 | 0.6364 to 0.6740 | 55.5% to 64.7% |
+| model | 448 | 63 | 0.4852 | 0.6783 | 58.0% | 0.4755 to 0.4943 | 0.6684 to 0.6874 | 53.2% to 62.9% |
+| fixed_elo | 448 | 63 | 0.4826 | 0.6762 | 57.4% | 0.4566 to 0.5079 | 0.6483 to 0.7027 | 52.1% to 62.8% |
+| market | 448 | 63 | 0.4648 | 0.6568 | 59.8% | 0.4467 to 0.4827 | 0.6380 to 0.6756 | 55.4% to 64.6% |
 
 NFL ties are included in three-outcome scores and excluded from all decisive and market-paired metrics. Unpriced games remain in the all-game model evaluation.
 
@@ -43,8 +43,8 @@ Model minus baseline on the same games. Negative Brier/log loss favors the model
 
 | Baseline | Games | Blocks | Brier difference | 95% CI | Log loss difference | 95% CI | Accuracy difference | 95% CI |
 |---|---:|---:|---:|---|---:|---|---:|---|
-| fixed_elo | 444 | 62 | 0.0043 | -0.0123 to 0.0210 | 0.0038 | -0.0139 to 0.0223 | 0.7 pp | -0.5 pp to 1.9 pp |
-| market | 444 | 62 | 0.0209 | 0.0113 to 0.0304 | 0.0220 | 0.0120 to 0.0322 | -1.6 pp | -5.6 pp to 2.5 pp |
+| fixed_elo | 448 | 63 | 0.0027 | -0.0133 to 0.0191 | 0.0021 | -0.0154 to 0.0202 | 0.7 pp | -0.5 pp to 1.9 pp |
+| market | 448 | 63 | 0.0205 | 0.0106 to 0.0302 | 0.0215 | 0.0109 to 0.0320 | -1.8 pp | -5.6 pp to 2.4 pp |
 
 ## Forecast probability concentration — same priced decisive games
 
@@ -52,9 +52,9 @@ Home-win spread is descriptive only. Forecasts nearer 50% are not inherently bet
 
 | Source | Games | Minimum | Maximum | Mean distance from 50% | Share at 40–60% |
 |---|---:|---:|---:|---:|---:|
-| model | 444 | 39.1% | 65.3% | 3.8% | 95.7% |
-| fixed_elo | 444 | 22.7% | 86.1% | 10.8% | 53.6% |
-| market | 444 | 25.9% | 78.2% | 8.4% | 67.1% |
+| model | 448 | 39.1% | 65.3% | 3.8% | 95.8% |
+| fixed_elo | 448 | 22.7% | 86.1% | 10.8% | 53.6% |
+| market | 448 | 25.9% | 78.2% | 8.4% | 67.2% |
 
 ## Calibration
 
@@ -65,23 +65,23 @@ Fixed five bins; the upper endpoint belongs to the next bin, except 100%. Wilson
 |---|---|---:|---:|---:|---|
 | model | 0%–20% | 0 | Unavailable | Unavailable | Unavailable |
 | model | 20%–40% | 2 | 39.1% | 50.0% | 9.5% to 90.5% |
-| model | 40%–60% | 425 | 51.9% | 50.1% | 45.4% to 54.8% |
+| model | 40%–60% | 429 | 51.9% | 50.1% | 45.4% to 54.8% |
 | model | 60%–80% | 17 | 62.0% | 76.5% | 52.7% to 90.4% |
 | model | 80%–100% | 0 | Unavailable | Unavailable | Unavailable |
 | fixed_elo | 0%–20% | 0 | Unavailable | Unavailable | Unavailable |
 | fixed_elo | 20%–40% | 32 | 34.3% | 21.9% | 11.0% to 38.8% |
-| fixed_elo | 40%–60% | 238 | 51.5% | 47.5% | 41.2% to 53.8% |
-| fixed_elo | 60%–80% | 167 | 67.2% | 61.1% | 53.5% to 68.1% |
+| fixed_elo | 40%–60% | 240 | 51.4% | 47.9% | 41.7% to 54.2% |
+| fixed_elo | 60%–80% | 169 | 67.2% | 60.4% | 52.8% to 67.4% |
 | fixed_elo | 80%–100% | 7 | 83.1% | 71.4% | 35.9% to 91.8% |
 | market (paired only) | 0%–20% | 0 | Unavailable | Unavailable | Unavailable |
 | market (paired only) | 20%–40% | 36 | 35.2% | 33.3% | 20.2% to 49.7% |
-| market (paired only) | 40%–60% | 298 | 51.1% | 45.0% | 39.4% to 50.6% |
-| market (paired only) | 60%–80% | 110 | 66.1% | 73.6% | 64.7% to 81.0% |
+| market (paired only) | 40%–60% | 301 | 51.1% | 45.2% | 39.7% to 50.8% |
+| market (paired only) | 60%–80% | 111 | 66.1% | 73.0% | 64.0% to 80.4% |
 | market (paired only) | 80%–100% | 0 | Unavailable | Unavailable | Unavailable |
 
 ## Collection evidence
 
-Latest saved manifest: benchmarks/two_way_prospective/nhl/captures/20261214T075441452843Z/manifest.json.
+Latest saved manifest: benchmarks/two_way_prospective/nhl/captures/20261215T050840761245Z/manifest.json.
 Manifest completion field: True. Errors: [{"game_id": "2026020509", "reason": "NHL final start-time revision exceeds verification policy"}]. Exclusions: [].
 Optional availability errors: [].
 Newer saved collection failure: null.
