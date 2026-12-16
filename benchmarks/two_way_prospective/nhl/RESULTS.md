@@ -1,6 +1,6 @@
 # Tyler NHL prospective paper test
 
-Recorded: **461** · Settled: **448** · Pending: **13**
+Recorded: **462** · Settled: **449** · Pending: **13**
 
 **NO BET — actual wagers $0.**
 
@@ -8,9 +8,9 @@ Frozen team-Elo logistic model versus fixed Elo and timestamped market odds. No 
 
 | Model | Paired games | Brier | Log loss | Accuracy |
 |---|---:|---:|---:|---:|
-| model | 448 | 0.4852 | 0.6783 | 58.0% |
-| fixed_elo | 448 | 0.4826 | 0.6762 | 57.4% |
-| market | 448 | 0.4648 | 0.6568 | 59.8% |
+| model | 449 | 0.4849 | 0.6780 | 58.1% |
+| fixed_elo | 449 | 0.4818 | 0.6754 | 57.5% |
+| market | 449 | 0.4643 | 0.6563 | 59.9% |
 
 | Game | Start (Eastern) | Model pick | Win probability |
 |---|---|---|---:|
@@ -475,6 +475,7 @@ Frozen team-Elo logistic model versus fixed Elo and timestamped market odds. No 
 | TOR at MIN | Dec 15 08:00 PM | MIN | 60.4% |
 | NYI at UTA | Dec 15 09:00 PM | UTA | 55.3% |
 | WSH at DAL | Dec 15 09:30 PM | DAL | 53.6% |
+| NYR at PHI | Dec 16 07:30 PM | PHI | 50.6% |
 
 All eligible regular-season and playoff games are enrolled before start, including games without odds (unpriced games are excluded only from paired market metrics). First review after 100 settled games; enrollment continues. Unknown starters/lineups stay unknown. Delays or source conflicts can leave coverage gaps. These are experimental forecasts, not betting recommendations.
 

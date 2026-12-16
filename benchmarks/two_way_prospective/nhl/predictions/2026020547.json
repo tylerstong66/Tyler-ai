@@ -1,0 +1,338 @@
+{
+  "NO_BET": true,
+  "actual_wagers": 0,
+  "availability": {
+    "confirmed_starting_goalies": {
+      "away": null,
+      "home": null
+    },
+    "effect_enabled": false,
+    "goalie_comparison_is_not_starter_confirmation": true,
+    "original_response_sha256": "a3262b9d12f0c8eac2a3be61c1362a3c3a1c1022cf613a469134b7eac852e2d7",
+    "retrieved_at": "2026-12-16T01:12:41.352659+00:00",
+    "source_url": "https://api-web.nhle.com/v1/gamecenter/2026020547/landing"
+  },
+  "away": "NYR",
+  "away_id": "3",
+  "event_id": "401892942",
+  "features": [
+    1.0,
+    -0.16686797142172508
+  ],
+  "fixed_elo": {
+    "away": 0.47609092711954903,
+    "home": 0.523909072880451
+  },
+  "game_id": "2026020547",
+  "generated_at": "2026-12-16T01:12:41.354514+00:00",
+  "home": "PHI",
+  "home_id": "4",
+  "kickoff": "2026-12-17T00:30:00+00:00",
+  "market": {
+    "away_moneyline": 124,
+    "conditional_home_probability": 0.5720596355604638,
+    "home_moneyline": -148,
+    "provider": "Draft Kings",
+    "quote_kind": "observed_current_quote_not_verified_closing_line"
+  },
+  "market_observed_at": "2026-12-16T01:12:40.908695+00:00",
+  "model": {
+    "away": 0.4944904102617961,
+    "home": 0.5055095897382039
+  },
+  "model_sha256": "3ea760cc52051c9c094ffe33a9a2580256bb2881ef0bc375fe78ee027b85bef1",
+  "prior_results_used": 3327,
+  "recorded_at": "2026-12-16T01:12:41.366606+00:00",
+  "season": 2026,
+  "sha256": "77376e5761e9ad2c6e796932df3a194f6ac28072ab600124ecb2c7edeb9fb777",
+  "source_snapshots": [
+    {
+      "path": "benchmarks/two_way_prospective/nhl/snapshots/1b660e803beccf21072a42b308953d3d41f139058f8544189fbf37695fb82282.json",
+      "response_sha256": "cabc891f71fea82f57824c66bd584e6dc951f8851f1324596d78ca2d15a75f90",
+      "retrieved_at": "2026-12-16T01:12:39.390885+00:00",
+      "sha256": "1b660e803beccf21072a42b308953d3d41f139058f8544189fbf37695fb82282",
+      "source_url": "https://api-web.nhle.com/v1/club-schedule-season/CGY/20262027"
+    },
+    {
+      "path": "benchmarks/two_way_prospective/nhl/snapshots/2b7334259d882157b39a0b70ef49dc0f240d24e646d57b4bd37a033c582f503e.json",
+      "response_sha256": "2cc8d177c3e0b5c84744decc0f04d6ed30b706019c498e8c1a2e473a34e68b27",
+      "retrieved_at": "2026-12-16T01:12:39.459654+00:00",
+      "sha256": "2b7334259d882157b39a0b70ef49dc0f240d24e646d57b4bd37a033c582f503e",
+      "source_url": "https://api-web.nhle.com/v1/club-schedule-season/BOS/20262027"
+    },
+    {
+      "path": "benchmarks/two_way_prospective/nhl/snapshots/30f373dc21bbeee19da57e5aca27219b2810ecd7822769f262abbba68e2f88ae.json",
+      "response_sha256": "6fe5ffd22b1977327066068ea2845d8c4578e32ae39667043dc942376b203e65",
+      "retrieved_at": "2026-12-16T01:12:39.466809+00:00",
+      "sha256": "30f373dc21bbeee19da57e5aca27219b2810ecd7822769f262abbba68e2f88ae",
+      "source_url": "https://api-web.nhle.com/v1/club-schedule-season/BUF/20262027"
+    },
+    {
+      "path": "benchmarks/two_way_prospective/nhl/snapshots/bd175f8bbedc7578bb9f14c5b90e578f53e9068b0366f7cff502efdb06467e08.json",
+      "response_sha256": "53efbe37f818b56bee6eafc560aa6bc3b536f52f44a7d287886a695532b9688f",
+      "retrieved_at": "2026-12-16T01:12:39.469974+00:00",
+      "sha256": "bd175f8bbedc7578bb9f14c5b90e578f53e9068b0366f7cff502efdb06467e08",
+      "source_url": "https://api-web.nhle.com/v1/club-schedule-season/ANA/20262027"
+    },
+    {
+      "path": "benchmarks/two_way_prospective/nhl/snapshots/6fdde1fce8ee7e5278dd9d85ab80782dcb77a0824ab09de8b7f191ea3883ecf2.json",
+      "response_sha256": "a6b65f0b3c26f60ea83994492690699104fbe7cf984cffafadc7cbdcd2a7d284",
+      "retrieved_at": "2026-12-16T01:12:39.491193+00:00",
+      "sha256": "6fdde1fce8ee7e5278dd9d85ab80782dcb77a0824ab09de8b7f191ea3883ecf2",
+      "source_url": "https://api-web.nhle.com/v1/club-schedule-season/CAR/20262027"
+    },
+    {
+      "path": "benchmarks/two_way_prospective/nhl/snapshots/9036cb8d8b807da68ad941ad4da1f49b644c5ebdeeb154080e64dcb31d03c8a4.json",
+      "response_sha256": "d814dcc89f00d5a77834d72c310770ff90539113bbc8678f9e2285dc2c073d1b",
+      "retrieved_at": "2026-12-16T01:12:39.495304+00:00",
+      "sha256": "9036cb8d8b807da68ad941ad4da1f49b644c5ebdeeb154080e64dcb31d03c8a4",
+      "source_url": "https://api-web.nhle.com/v1/club-schedule-season/CBJ/20262027"
+    },
+    {
+      "path": "benchmarks/two_way_prospective/nhl/snapshots/aa9ea2600da811755a7a36baca462c7686661bc62f4da67947709ecfa0720536.json",
+      "response_sha256": "14aeac674ca3ad1fa61006c422bde9f2bf7bdc210e58318e3c4f44d59d01f3f7",
+      "retrieved_at": "2026-12-16T01:12:39.574499+00:00",
+      "sha256": "aa9ea2600da811755a7a36baca462c7686661bc62f4da67947709ecfa0720536",
+      "source_url": "https://api-web.nhle.com/v1/club-schedule-season/DET/20262027"
+    },
+    {
+      "path": "benchmarks/two_way_prospective/nhl/snapshots/ffac52554b7f944cbaa66963fa42937ee549fbbabdd482fc6211827f0a2cfabd.json",
+      "response_sha256": "faa78bda24670b02ed3fecbb3d9dcdc90d4befdf59d52fd87891682f08e5baa2",
+      "retrieved_at": "2026-12-16T01:12:39.579180+00:00",
+      "sha256": "ffac52554b7f944cbaa66963fa42937ee549fbbabdd482fc6211827f0a2cfabd",
+      "source_url": "https://api-web.nhle.com/v1/club-schedule-season/COL/20262027"
+    },
+    {
+      "path": "benchmarks/two_way_prospective/nhl/snapshots/efaeafeb8be0db0fc4b1a1c99fd3391491ba176d788d241ab82cd52c56b5a30b.json",
+      "response_sha256": "adff3b3cde28497cde12031ed81756964ff2d197857cff4ed65112c680d6f0e5",
+      "retrieved_at": "2026-12-16T01:12:39.579024+00:00",
+      "sha256": "efaeafeb8be0db0fc4b1a1c99fd3391491ba176d788d241ab82cd52c56b5a30b",
+      "source_url": "https://api-web.nhle.com/v1/club-schedule-season/DAL/20262027"
+    },
+    {
+      "path": "benchmarks/two_way_prospective/nhl/snapshots/d716231db34d547075265f6edb101922354113a23ddcb961076f8229cb1bd199.json",
+      "response_sha256": "eb79685f5811b8bbf95aec6b13f33ad017de16a5cf277f741dcf4e7cad12ae3d",
+      "retrieved_at": "2026-12-16T01:12:39.597878+00:00",
+      "sha256": "d716231db34d547075265f6edb101922354113a23ddcb961076f8229cb1bd199",
+      "source_url": "https://api-web.nhle.com/v1/club-schedule-season/FLA/20262027"
+    },
+    {
+      "path": "benchmarks/two_way_prospective/nhl/snapshots/7ae095137fae95c563c5749a828e0be1fcdfec844f29eb8d63f27c9806949744.json",
+      "response_sha256": "99ce2ee2b30d14abd0b95f0b38829a45f6e4cf7eee24ea08f314ebb2c06f18d5",
+      "retrieved_at": "2026-12-16T01:12:39.602739+00:00",
+      "sha256": "7ae095137fae95c563c5749a828e0be1fcdfec844f29eb8d63f27c9806949744",
+      "source_url": "https://api-web.nhle.com/v1/club-schedule-season/EDM/20262027"
+    },
+    {
+      "path": "benchmarks/two_way_prospective/nhl/snapshots/e702f4df24b50c3285b4cad6842d2a648f15dda1387fa0b5f5d9f2f110d5b39b.json",
+      "response_sha256": "58b6336795c58b8622cc46985cceec78ab728810f7b079a9c84e7d2f1607ea78",
+      "retrieved_at": "2026-12-16T01:12:39.628208+00:00",
+      "sha256": "e702f4df24b50c3285b4cad6842d2a648f15dda1387fa0b5f5d9f2f110d5b39b",
+      "source_url": "https://api-web.nhle.com/v1/club-schedule-season/CHI/20262027"
+    },
+    {
+      "path": "benchmarks/two_way_prospective/nhl/snapshots/a10c2de4fd4d51d1a39431a07711148caa156a9793eaf1448f7e80f6a83a7e86.json",
+      "response_sha256": "bebbeaeded6b153f7f88fc860e45ef2b4bedc4b2f3fa5d0f77f660a046157e23",
+      "retrieved_at": "2026-12-16T01:12:39.665060+00:00",
+      "sha256": "a10c2de4fd4d51d1a39431a07711148caa156a9793eaf1448f7e80f6a83a7e86",
+      "source_url": "https://api-web.nhle.com/v1/club-schedule-season/NYI/20262027"
+    },
+    {
+      "path": "benchmarks/two_way_prospective/nhl/snapshots/612817e4e6c528f5dabb2e0bec1caff71fd5481258c8710707d9f23a5bdcf1c3.json",
+      "response_sha256": "4ecff670abb8846398a49b54047140ba0a0c26292c8f730e5b7f51a06b9e6b5a",
+      "retrieved_at": "2026-12-16T01:12:39.688778+00:00",
+      "sha256": "612817e4e6c528f5dabb2e0bec1caff71fd5481258c8710707d9f23a5bdcf1c3",
+      "source_url": "https://api-web.nhle.com/v1/club-schedule-season/MTL/20262027"
+    },
+    {
+      "path": "benchmarks/two_way_prospective/nhl/snapshots/d4cb49f054f4a7222797d511ed913da3c1d58fbdf26407f6a51a524f77027274.json",
+      "response_sha256": "cbd7ef200fe5be36596df864c5f6a88c842aaf5fa4d6686cce9217e4f44e03be",
+      "retrieved_at": "2026-12-16T01:12:39.702790+00:00",
+      "sha256": "d4cb49f054f4a7222797d511ed913da3c1d58fbdf26407f6a51a524f77027274",
+      "source_url": "https://api-web.nhle.com/v1/club-schedule-season/NYR/20262027"
+    },
+    {
+      "path": "benchmarks/two_way_prospective/nhl/snapshots/6915134acbb2a33478a726c1820e36969ea857a821f8dde05712b44d33efc7eb.json",
+      "response_sha256": "6cab3da52129aeb39d124537864e2d11b418199ffdf76233a1327e324118f8fd",
+      "retrieved_at": "2026-12-16T01:12:39.707589+00:00",
+      "sha256": "6915134acbb2a33478a726c1820e36969ea857a821f8dde05712b44d33efc7eb",
+      "source_url": "https://api-web.nhle.com/v1/club-schedule-season/NSH/20262027"
+    },
+    {
+      "path": "benchmarks/two_way_prospective/nhl/snapshots/8dca2b12030f65d39de59acf090906026833e82f9f5e85f9e3bdc549a1d344bd.json",
+      "response_sha256": "6d3ce52ae5941990fc9527b6c2b0d43ff39489646d8248435308a6585e591c07",
+      "retrieved_at": "2026-12-16T01:12:39.711199+00:00",
+      "sha256": "8dca2b12030f65d39de59acf090906026833e82f9f5e85f9e3bdc549a1d344bd",
+      "source_url": "https://api-web.nhle.com/v1/club-schedule-season/NJD/20262027"
+    },
+    {
+      "path": "benchmarks/two_way_prospective/nhl/snapshots/6d848be411cd6411955bec13f05f9b2659836ff6890bccb63e944186c18b2300.json",
+      "response_sha256": "5a928fe5d2f16d0d2724d045efac247f9b657b0d744c1a74b1741be9848a72f9",
+      "retrieved_at": "2026-12-16T01:12:39.710881+00:00",
+      "sha256": "6d848be411cd6411955bec13f05f9b2659836ff6890bccb63e944186c18b2300",
+      "source_url": "https://api-web.nhle.com/v1/club-schedule-season/LAK/20262027"
+    },
+    {
+      "path": "benchmarks/two_way_prospective/nhl/snapshots/196627010ec663cee76e2682381cdcb6da00ddf7f403351b7940bda843b2be94.json",
+      "response_sha256": "58b8cea5a4df734dff6cbc82caa3bba5448a8f173b521437df8ad18c1b8f246f",
+      "retrieved_at": "2026-12-16T01:12:39.717541+00:00",
+      "sha256": "196627010ec663cee76e2682381cdcb6da00ddf7f403351b7940bda843b2be94",
+      "source_url": "https://api-web.nhle.com/v1/club-schedule-season/MIN/20262027"
+    },
+    {
+      "path": "benchmarks/two_way_prospective/nhl/snapshots/1d73f52e818933391606a37b9bca0834a9dfeffdb5511dd82d49d6839fc730ed.json",
+      "response_sha256": "6bf0ce90598281c7e7a7bb0b5fa8b387e43f3c1e6734a5afa5d04ff86f34d1f2",
+      "retrieved_at": "2026-12-16T01:12:39.754069+00:00",
+      "sha256": "1d73f52e818933391606a37b9bca0834a9dfeffdb5511dd82d49d6839fc730ed",
+      "source_url": "https://api-web.nhle.com/v1/club-schedule-season/STL/20262027"
+    },
+    {
+      "path": "benchmarks/two_way_prospective/nhl/snapshots/53094f889553a0867eb86bfc399a78f83a0a4723addccd9f93389ecbdc053779.json",
+      "response_sha256": "4b1e9673422f7a1d94964f10e7f600e5041a3cc6336a99d4abffab542cedff5b",
+      "retrieved_at": "2026-12-16T01:12:39.757574+00:00",
+      "sha256": "53094f889553a0867eb86bfc399a78f83a0a4723addccd9f93389ecbdc053779",
+      "source_url": "https://api-web.nhle.com/v1/club-schedule-season/SJS/20262027"
+    },
+    {
+      "path": "benchmarks/two_way_prospective/nhl/snapshots/feb4279970331982a8bc7af2ea932cde36aec9033207277a3309ddb720a9b6d6.json",
+      "response_sha256": "d2a64d9e420f8d6894c8d42024e6a64520983a17c044bad7cab1a98acdfe148e",
+      "retrieved_at": "2026-12-16T01:12:39.828126+00:00",
+      "sha256": "feb4279970331982a8bc7af2ea932cde36aec9033207277a3309ddb720a9b6d6",
+      "source_url": "https://api-web.nhle.com/v1/club-schedule-season/OTT/20262027"
+    },
+    {
+      "path": "benchmarks/two_way_prospective/nhl/snapshots/36cddae475b1732484827db049f3bc180ba641ed8beac5abf7b2d7e866b846bf.json",
+      "response_sha256": "b168e0e76b8ea7c2cda16d768e9d7f447423c25619bab16557f01744dce28608",
+      "retrieved_at": "2026-12-16T01:12:39.831921+00:00",
+      "sha256": "36cddae475b1732484827db049f3bc180ba641ed8beac5abf7b2d7e866b846bf",
+      "source_url": "https://api-web.nhle.com/v1/club-schedule-season/PIT/20262027"
+    },
+    {
+      "path": "benchmarks/two_way_prospective/nhl/snapshots/24edea9ff94a5e26a8ccb9784e0b2a95b56276b040ec4b9244f715a887169f6b.json",
+      "response_sha256": "961804c6b3d8cbb2d33147733efdfe202eed61fba62aae85f5ba0493402fa6bd",
+      "retrieved_at": "2026-12-16T01:12:39.835516+00:00",
+      "sha256": "24edea9ff94a5e26a8ccb9784e0b2a95b56276b040ec4b9244f715a887169f6b",
+      "source_url": "https://api-web.nhle.com/v1/club-schedule-season/PHI/20262027"
+    },
+    {
+      "path": "benchmarks/two_way_prospective/nhl/snapshots/e202b2bc0f23e4c8e86ac2df14850748efaef38c4aa2b28d511e0f47da6efc5d.json",
+      "response_sha256": "af04e4559059b78371c37bdc1b32b25cccfd173a22493e5baf97e11f2246b751",
+      "retrieved_at": "2026-12-16T01:12:39.841168+00:00",
+      "sha256": "e202b2bc0f23e4c8e86ac2df14850748efaef38c4aa2b28d511e0f47da6efc5d",
+      "source_url": "https://api-web.nhle.com/v1/club-schedule-season/SEA/20262027"
+    },
+    {
+      "path": "benchmarks/two_way_prospective/nhl/snapshots/0d68530407d0b78a74cf07092396c191efaeca1c21e68760befeaee400636211.json",
+      "response_sha256": "6838959e542aa4483453587817771667e8ffede56e1f4ba7d027bda9167e33df",
+      "retrieved_at": "2026-12-16T01:12:39.861419+00:00",
+      "sha256": "0d68530407d0b78a74cf07092396c191efaeca1c21e68760befeaee400636211",
+      "source_url": "https://api-web.nhle.com/v1/club-schedule-season/TBL/20262027"
+    },
+    {
+      "path": "benchmarks/two_way_prospective/nhl/snapshots/cd64cb67e0bdfff2b71bf54c11c41298c11c36401da0fc977e0038620e40c7c9.json",
+      "response_sha256": "ae67498c666d45589ee8f91b68ff9060b4fe66cb9f08a071418c83af6b465bbf",
+      "retrieved_at": "2026-12-16T01:12:39.872504+00:00",
+      "sha256": "cd64cb67e0bdfff2b71bf54c11c41298c11c36401da0fc977e0038620e40c7c9",
+      "source_url": "https://api-web.nhle.com/v1/club-schedule-season/VAN/20262027"
+    },
+    {
+      "path": "benchmarks/two_way_prospective/nhl/snapshots/d29675cd0a59db8a86f01c92ebbfb7195b55e7f5142235df9d7baaf20c4d21e5.json",
+      "response_sha256": "de3d6905d75ec9499a11b9be98647c861ed1d4941158ed92b3571aca8d9468a8",
+      "retrieved_at": "2026-12-16T01:12:39.889790+00:00",
+      "sha256": "d29675cd0a59db8a86f01c92ebbfb7195b55e7f5142235df9d7baaf20c4d21e5",
+      "source_url": "https://api-web.nhle.com/v1/club-schedule-season/TOR/20262027"
+    },
+    {
+      "path": "benchmarks/two_way_prospective/nhl/snapshots/06ccd33982ea6d6e25331102eb65302ada48500d6407e7586d1b10ca7bf9058a.json",
+      "response_sha256": "5be9d0e3f10eea038a92123ea61f61dc457073c32d9ac7bb0bb0a5f4f9dbd33b",
+      "retrieved_at": "2026-12-16T01:12:39.905990+00:00",
+      "sha256": "06ccd33982ea6d6e25331102eb65302ada48500d6407e7586d1b10ca7bf9058a",
+      "source_url": "https://api-web.nhle.com/v1/club-schedule-season/WSH/20262027"
+    },
+    {
+      "path": "benchmarks/two_way_prospective/nhl/snapshots/6ea09440415e58e42abf93d81eabbd47c418862dd3f54480c06b0c72825f4b7a.json",
+      "response_sha256": "68d769f90648515aed2e674b5194f213585cc18bb352a7e42d66eb930c4cd213",
+      "retrieved_at": "2026-12-16T01:12:39.947667+00:00",
+      "sha256": "6ea09440415e58e42abf93d81eabbd47c418862dd3f54480c06b0c72825f4b7a",
+      "source_url": "https://api-web.nhle.com/v1/club-schedule-season/UTA/20262027"
+    },
+    {
+      "path": "benchmarks/two_way_prospective/nhl/snapshots/0b7453bf1bf32af01cf9ef2bfc44c647f5c9ed5dba0531e91b6369317f266f7a.json",
+      "response_sha256": "5c7a5d95ec577e75bbc6463779335c148277de49258e14bbb321de12c53a1e30",
+      "retrieved_at": "2026-12-16T01:12:39.958810+00:00",
+      "sha256": "0b7453bf1bf32af01cf9ef2bfc44c647f5c9ed5dba0531e91b6369317f266f7a",
+      "source_url": "https://api-web.nhle.com/v1/club-schedule-season/VGK/20262027"
+    },
+    {
+      "path": "benchmarks/two_way_prospective/nhl/snapshots/604e10d3dac1d37ed94757fd8be1ef984eb90cf0fdfb612eb110de5fbc7c3f0b.json",
+      "response_sha256": "c35171bfcc3461c3761c7f80d14b99511e4451ec88fc87bace57708c4fbb91c4",
+      "retrieved_at": "2026-12-16T01:12:39.975059+00:00",
+      "sha256": "604e10d3dac1d37ed94757fd8be1ef984eb90cf0fdfb612eb110de5fbc7c3f0b",
+      "source_url": "https://api-web.nhle.com/v1/club-schedule-season/WPG/20262027"
+    },
+    {
+      "path": "benchmarks/two_way_prospective/nhl/snapshots/0bc23c85017fcf145b8d773ea1e54ce7b69c211d6304bf50b9320835e42e3fd1.json",
+      "response_sha256": "b704116b3bea099adb66f97b2fc91346c4f22cac66bb11ac9c5041330886bbf9",
+      "retrieved_at": "2026-12-16T01:12:40.096147+00:00",
+      "sha256": "0bc23c85017fcf145b8d773ea1e54ce7b69c211d6304bf50b9320835e42e3fd1",
+      "source_url": "https://api-web.nhle.com/v1/schedule/2026-12-10"
+    },
+    {
+      "path": "benchmarks/two_way_prospective/nhl/snapshots/af2bd8b0d42c57f7c00afb785a56c440e5142201211bd7fdc32fcb241d25b790.json",
+      "response_sha256": "7f8debf73f50e649120831c935aa32b575fe2ab96a866d89506e6444261cc498",
+      "retrieved_at": "2026-12-16T01:12:40.308425+00:00",
+      "sha256": "af2bd8b0d42c57f7c00afb785a56c440e5142201211bd7fdc32fcb241d25b790",
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard?dates=20261210"
+    },
+    {
+      "path": "benchmarks/two_way_prospective/nhl/snapshots/acc9409c2ac10b4bb0ef5a0e4f3ea4f3cd03c730359d756da619635285277e85.json",
+      "response_sha256": "ed127b68fc6223c36ec32faa7a76fcbd9eb673e1aea9a29f32f2eb44548d0148",
+      "retrieved_at": "2026-12-16T01:12:40.351378+00:00",
+      "sha256": "acc9409c2ac10b4bb0ef5a0e4f3ea4f3cd03c730359d756da619635285277e85",
+      "source_url": "https://api-web.nhle.com/v1/schedule/2026-12-14"
+    },
+    {
+      "path": "benchmarks/two_way_prospective/nhl/snapshots/6fb352a52df772efa11721920227a6edd2ad1b702a812f7c8f8f6a48e2a99c2b.json",
+      "response_sha256": "267e8fb0717d640df4b1166690864d100dfd292f507255563d20539eb7700b5c",
+      "retrieved_at": "2026-12-16T01:12:40.527371+00:00",
+      "sha256": "6fb352a52df772efa11721920227a6edd2ad1b702a812f7c8f8f6a48e2a99c2b",
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard?dates=20261214"
+    },
+    {
+      "path": "benchmarks/two_way_prospective/nhl/snapshots/de611802c7c0939f2319f8cb15d89d9dd8045911c393847a7fee567febea6c15.json",
+      "response_sha256": "bc4e95b6c79d58f1357b44f42863d6217a4c1e50956800cae49ffd72e4dc1c1b",
+      "retrieved_at": "2026-12-16T01:12:40.563692+00:00",
+      "sha256": "de611802c7c0939f2319f8cb15d89d9dd8045911c393847a7fee567febea6c15",
+      "source_url": "https://api-web.nhle.com/v1/schedule/2026-12-15"
+    },
+    {
+      "path": "benchmarks/two_way_prospective/nhl/snapshots/8c111dfd0a664cc94090b280dc58149b64d9107e7665ef54f6fe5f444c5c4ebf.json",
+      "response_sha256": "e6802804edc7c2487b766c60300f05810b6b43e235cecd1085a61eff0755c01e",
+      "retrieved_at": "2026-12-16T01:12:40.719405+00:00",
+      "sha256": "8c111dfd0a664cc94090b280dc58149b64d9107e7665ef54f6fe5f444c5c4ebf",
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard?dates=20261215"
+    },
+    {
+      "path": "benchmarks/two_way_prospective/nhl/snapshots/78088da2e622cd3b123eca850ec5a313101807ecfc704accbaac16b1dfe1ef43.json",
+      "response_sha256": "6776c526904bb6e450d76c879d76680d6f9b16e52cc550cd61a7e21d7a5dc5fe",
+      "retrieved_at": "2026-12-16T01:12:40.755021+00:00",
+      "sha256": "78088da2e622cd3b123eca850ec5a313101807ecfc704accbaac16b1dfe1ef43",
+      "source_url": "https://api-web.nhle.com/v1/schedule/2026-12-16"
+    },
+    {
+      "path": "benchmarks/two_way_prospective/nhl/snapshots/d0ab336415af3f12ef02a42d8bdd9e621743c9882fea20abe3d9c2c51c8b62f2.json",
+      "response_sha256": "ed47a70e615a97ba24ba36be75aafc1503283b7718a4efe51de1382e9eb029e0",
+      "retrieved_at": "2026-12-16T01:12:40.908695+00:00",
+      "sha256": "d0ab336415af3f12ef02a42d8bdd9e621743c9882fea20abe3d9c2c51c8b62f2",
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard?dates=20261216"
+    },
+    {
+      "path": "benchmarks/two_way_prospective/nhl/snapshots/c8ccb87689aa9e7a19497416fbf5d354fc2261c4f6f66912987bfe4dbaaa362d.json",
+      "response_sha256": "a3262b9d12f0c8eac2a3be61c1362a3c3a1c1022cf613a469134b7eac852e2d7",
+      "retrieved_at": "2026-12-16T01:12:41.352659+00:00",
+      "sha256": "c8ccb87689aa9e7a19497416fbf5d354fc2261c4f6f66912987bfe4dbaaa362d",
+      "source_url": "https://api-web.nhle.com/v1/gamecenter/2026020547/landing"
+    }
+  ],
+  "sport": "NHL"
+}

@@ -2,15 +2,15 @@
 
 **NO BET — actual wagers $0.**
 
-Evidence through **2026-12-15T05:08:44.368754+00:00**; cohort began 2026-10-11T15:58:51.144676+00:00.
+Evidence through **2026-12-16T01:12:41.352659+00:00**; cohort began 2026-10-11T15:58:51.144676+00:00.
 
 | Coverage | Games |
 |---|---:|
-| Recorded / settled / pending | 461 / 448 / 13 |
-| Started games in retained official schedules / enrolled | 452 / 450 |
+| Recorded / settled / pending | 462 / 449 / 13 |
+| Started games in retained official schedules / enrolled | 461 / 459 |
 | Observed missing started games | 2 |
-| Enrollment-time priced forecasts | 461 / 461 |
-| Settled with enrollment prices / decisive market-paired | 448 / 448 |
+| Enrollment-time priced forecasts | 462 / 462 |
+| Settled with enrollment prices / decisive market-paired | 449 / 449 |
 | Separate later quotes recorded prospectively | 0 |
 
 ## Missing enrollment-time prices
@@ -23,21 +23,13 @@ Later archived pairs explain timing gaps; they are not retrospectively inserted 
 
 ## Next 24-hour pregame readiness
 
-As of retained evidence: 2026-12-15T05:08:44.368754+00:00. Ready: 11 / 11 observed games. Status: ready_as_of_snapshot.
+As of retained evidence: 2026-12-16T01:12:41.352659+00:00. Ready: 3 / 3 observed games. Status: ready_as_of_snapshot.
 
 | Game | Matchup | Enrollment priced | Separate follow-up | Latest pair | Issues |
 |---|---|---|---|---|---|
-| 2026020536 | FLA at BOS | True | False | True | None |
-| 2026020537 | CGY at BUF | True | False | True | None |
-| 2026020538 | LAK at DET | True | False | True | None |
-| 2026020539 | NYR at NJD | True | False | True | None |
-| 2026020540 | TBL at PIT | True | False | True | None |
-| 2026020541 | CAR at CBJ | True | False | True | None |
-| 2026020542 | WPG at STL | True | False | True | None |
-| 2026020543 | SEA at NSH | True | False | True | None |
-| 2026020544 | TOR at MIN | True | False | True | None |
 | 2026020545 | NYI at UTA | True | False | True | None |
 | 2026020546 | WSH at DAL | True | False | True | None |
+| 2026020547 | NYR at PHI | True | False | True | None |
 
 Latest audited capture only; source changes after retrieval are unknown. This does not certify future collection or wagering readiness.
 
@@ -508,18 +500,19 @@ Latest audited capture only; source changes after retrieval are unknown. This do
 | 2026020544 | TOR at MIN | 2026-12-16T01:00:00+00:00 | enrolled | — |
 | 2026020545 | NYI at UTA | 2026-12-16T02:00:00+00:00 | enrolled | — |
 | 2026020546 | WSH at DAL | 2026-12-16T02:30:00+00:00 | enrolled | — |
+| 2026020547 | NYR at PHI | 2026-12-17T00:30:00+00:00 | enrolled | — |
 
 ## Capture freshness
 
-Audited capture manifests: 247. Latest: `20261215T050840761245Z`.
+Audited capture manifests: 248. Latest: `20261216T011239297561Z`.
 
 | From (UTC) | To (UTC) | Hours between audited captures |
 |---|---|---:|
 | 2026-12-02T16:06:58.007358+00:00 | 2026-12-03T18:09:58.367598+00:00 | 26.05 |
 | 2026-12-14T07:54:41.452843+00:00 | 2026-12-15T05:08:40.761245+00:00 | 21.23 |
 | 2026-12-01T19:17:06.807673+00:00 | 2026-12-02T16:06:58.007358+00:00 | 20.83 |
+| 2026-12-15T05:08:40.761245+00:00 | 2026-12-16T01:12:39.297561+00:00 | 20.07 |
 | 2026-12-10T09:38:38.219053+00:00 | 2026-12-11T03:28:45.015744+00:00 | 17.84 |
-| 2026-12-11T03:28:45.015744+00:00 | 2026-12-11T20:54:13.861152+00:00 | 17.42 |
 
 Historical exclusions and collector errors, including resolved ones, are retained in [COVERAGE.json](COVERAGE.json); these are not all current errors.
 
