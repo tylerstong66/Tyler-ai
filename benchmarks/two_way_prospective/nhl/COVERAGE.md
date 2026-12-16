@@ -2,15 +2,15 @@
 
 **NO BET — actual wagers $0.**
 
-Evidence through **2026-12-16T01:12:41.352659+00:00**; cohort began 2026-10-11T15:58:51.144676+00:00.
+Evidence through **2026-12-16T12:28:21.181137+00:00**; cohort began 2026-10-11T15:58:51.144676+00:00.
 
 | Coverage | Games |
 |---|---:|
-| Recorded / settled / pending | 462 / 449 / 13 |
-| Started games in retained official schedules / enrolled | 461 / 459 |
+| Recorded / settled / pending | 465 / 460 / 5 |
+| Started games in retained official schedules / enrolled | 463 / 461 |
 | Observed missing started games | 2 |
-| Enrollment-time priced forecasts | 462 / 462 |
-| Settled with enrollment prices / decisive market-paired | 449 / 449 |
+| Enrollment-time priced forecasts | 465 / 465 |
+| Settled with enrollment prices / decisive market-paired | 460 / 460 |
 | Separate later quotes recorded prospectively | 0 |
 
 ## Missing enrollment-time prices
@@ -23,13 +23,14 @@ Later archived pairs explain timing gaps; they are not retrospectively inserted 
 
 ## Next 24-hour pregame readiness
 
-As of retained evidence: 2026-12-16T01:12:41.352659+00:00. Ready: 3 / 3 observed games. Status: ready_as_of_snapshot.
+As of retained evidence: 2026-12-16T12:28:21.181137+00:00. Ready: 4 / 4 observed games. Status: ready_as_of_snapshot.
 
 | Game | Matchup | Enrollment priced | Separate follow-up | Latest pair | Issues |
 |---|---|---|---|---|---|
-| 2026020545 | NYI at UTA | True | False | True | None |
-| 2026020546 | WSH at DAL | True | False | True | None |
 | 2026020547 | NYR at PHI | True | False | True | None |
+| 2026020548 | NYI at COL | True | False | True | None |
+| 2026020549 | VAN at ANA | True | False | True | None |
+| 2026020550 | SJS at VGK | True | False | True | None |
 
 Latest audited capture only; source changes after retrieval are unknown. This does not certify future collection or wagering readiness.
 
@@ -501,10 +502,13 @@ Latest audited capture only; source changes after retrieval are unknown. This do
 | 2026020545 | NYI at UTA | 2026-12-16T02:00:00+00:00 | enrolled | — |
 | 2026020546 | WSH at DAL | 2026-12-16T02:30:00+00:00 | enrolled | — |
 | 2026020547 | NYR at PHI | 2026-12-17T00:30:00+00:00 | enrolled | — |
+| 2026020548 | NYI at COL | 2026-12-17T02:00:00+00:00 | enrolled | — |
+| 2026020549 | VAN at ANA | 2026-12-17T02:00:00+00:00 | enrolled | — |
+| 2026020550 | SJS at VGK | 2026-12-17T03:00:00+00:00 | enrolled | — |
 
 ## Capture freshness
 
-Audited capture manifests: 248. Latest: `20261216T011239297561Z`.
+Audited capture manifests: 249. Latest: `20261216T122818003652Z`.
 
 | From (UTC) | To (UTC) | Hours between audited captures |
 |---|---|---:|
