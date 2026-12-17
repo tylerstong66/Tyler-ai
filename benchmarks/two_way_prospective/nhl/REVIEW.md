@@ -2,7 +2,7 @@
 
 **NO BET — actual wagers $0.**
 
-Recorded: **465** · Settled: **460** · Pending: **5**
+Recorded: **473** · Settled: **460** · Pending: **13**
 
 100-settlement milestone: **ready_for_human_review**. This flag requests human review; it does not authorize model promotion or wagering.
 
@@ -81,7 +81,7 @@ Fixed five bins; the upper endpoint belongs to the next bin, except 100%. Wilson
 
 ## Collection evidence
 
-Latest saved manifest: benchmarks/two_way_prospective/nhl/captures/20261216T214435528708Z/manifest.json.
+Latest saved manifest: benchmarks/two_way_prospective/nhl/captures/20261217T022545300778Z/manifest.json.
 Manifest completion field: True. Errors: [{"game_id": "2026020509", "reason": "NHL final start-time revision exceeds verification policy"}]. Exclusions: [].
 Optional availability errors: [].
 Newer saved collection failure: null.
