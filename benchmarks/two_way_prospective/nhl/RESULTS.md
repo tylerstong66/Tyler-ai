@@ -1,6 +1,6 @@
 # Tyler NHL prospective paper test
 
-Recorded: **473** · Settled: **464** · Pending: **9**
+Recorded: **474** · Settled: **464** · Pending: **10**
 
 **NO BET — actual wagers $0.**
 
@@ -487,6 +487,7 @@ Frozen team-Elo logistic model versus fixed Elo and timestamped market odds. No 
 | TOR at NJD | Dec 17 07:30 PM | NJD | 62.8% |
 | DAL at EDM | Dec 17 08:00 PM | EDM | 52.9% |
 | CAR at UTA | Dec 17 09:00 PM | CAR | 56.3% |
+| CHI at OTT | Dec 18 01:00 PM | OTT | 59.7% |
 
 All eligible regular-season and playoff games are enrolled before start, including games without odds (unpriced games are excluded only from paired market metrics). First review after 100 settled games; enrollment continues. Unknown starters/lineups stay unknown. Delays or source conflicts can leave coverage gaps. These are experimental forecasts, not betting recommendations.
 
