@@ -28,24 +28,24 @@
               "upper": 0.4
             },
             {
-              "games": 303,
+              "games": 304,
               "lower": 0.4,
-              "mean_probability": 0.5343133682779749,
-              "observed_rate": 0.48184818481848185,
+              "mean_probability": 0.5343270558647287,
+              "observed_rate": 0.48355263157894735,
               "observed_rate_wilson95": [
-                0.4261668767369019,
-                0.5379839911338314
+                0.42793368942709964,
+                0.5395820570278813
               ],
               "upper": 0.6
             },
             {
-              "games": 117,
+              "games": 120,
               "lower": 0.6,
-              "mean_probability": 0.6399928791373467,
-              "observed_rate": 0.5811965811965812,
+              "mean_probability": 0.6401639031698596,
+              "observed_rate": 0.5833333333333334,
               "observed_rate_wilson95": [
-                0.49061318121808556,
-                0.6666176250418127
+                0.49388032700164236,
+                0.6676164785952404
               ],
               "upper": 0.8
             },
@@ -58,13 +58,13 @@
               "upper": 1.0
             }
           ],
-          "games": 423,
+          "games": 427,
           "limitation": "Fixed five bins. Wilson bin intervals assume independent observations; descriptive only."
         },
         "spread": {
-          "games": 423,
-          "mean_distance_from_even": 0.07404987135839874,
-          "share_between_40_and_60_percent": 0.7163120567375887
+          "games": 427,
+          "mean_distance_from_even": 0.0744779192050758,
+          "share_between_40_and_60_percent": 0.711943793911007
         }
       },
       "fixed_elo": {
@@ -90,24 +90,24 @@
               "upper": 0.4
             },
             {
-              "games": 222,
+              "games": 223,
               "lower": 0.4,
-              "mean_probability": 0.5139161920741937,
-              "observed_rate": 0.49099099099099097,
+              "mean_probability": 0.5139610031988854,
+              "observed_rate": 0.49327354260089684,
               "observed_rate_wilson95": [
-                0.4259443267801612,
-                0.5563441333595875
+                0.4283268254817142,
+                0.5584480788254771
               ],
               "upper": 0.6
             },
             {
-              "games": 162,
+              "games": 165,
               "lower": 0.6,
-              "mean_probability": 0.6722585135549982,
-              "observed_rate": 0.5802469135802469,
+              "mean_probability": 0.6731165396810586,
+              "observed_rate": 0.5818181818181818,
               "observed_rate_wilson95": [
-                0.5032538870943596,
-                0.6535223507950508
+                0.5055313557464033,
+                0.6543819747151239
               ],
               "upper": 0.8
             },
@@ -123,13 +123,13 @@
               "upper": 1.0
             }
           ],
-          "games": 423,
+          "games": 427,
           "limitation": "Fixed five bins. Wilson bin intervals assume independent observations; descriptive only."
         },
         "spread": {
-          "games": 423,
-          "mean_distance_from_even": 0.10950318656356998,
-          "share_between_40_and_60_percent": 0.524822695035461
+          "games": 427,
+          "mean_distance_from_even": 0.11007519166448596,
+          "share_between_40_and_60_percent": 0.522248243559719
         }
       },
       "model": {
@@ -155,13 +155,13 @@
               "upper": 0.4
             },
             {
-              "games": 403,
+              "games": 407,
               "lower": 0.4,
-              "mean_probability": 0.5184479624381404,
-              "observed_rate": 0.49627791563275436,
+              "mean_probability": 0.5188691915429505,
+              "observed_rate": 0.4987714987714988,
               "observed_rate_wilson95": [
-                0.4477290259169087,
-                0.5448970943199618
+                0.4504348572878981,
+                0.5471311137733711
               ],
               "upper": 0.6
             },
@@ -185,101 +185,101 @@
               "upper": 1.0
             }
           ],
-          "games": 423,
+          "games": 427,
           "limitation": "Fixed five bins. Wilson bin intervals assume independent observations; descriptive only."
         },
         "spread": {
-          "games": 423,
-          "mean_distance_from_even": 0.03915293256559448,
-          "share_between_40_and_60_percent": 0.9527186761229315
+          "games": 427,
+          "mean_distance_from_even": 0.03936047440434829,
+          "share_between_40_and_60_percent": 0.9531615925058547
         }
       }
     }
   },
   "all_scored_unpriced_and_priced": {
     "candidate": {
-      "blocks": 58,
+      "blocks": 59,
       "bootstrap_draws": 2000,
       "ci95": {
         "accuracy": [
-          0.5304540066699703,
-          0.6287557382272986
+          0.5313280501469657,
+          0.6283969579481061
         ],
         "brier": [
-          0.4700651996756435,
-          0.5059185259780861
+          0.4699593816525139,
+          0.5052244113192756
         ],
         "log_loss": [
-          0.6625239566535883,
-          0.6994228138463164
+          0.6623172376181842,
+          0.6987612673396439
         ]
       },
-      "games": 423,
+      "games": 427,
       "interval_method": "percentile block bootstrap",
       "mean": {
-        "accuracy": 0.5791962174940898,
-        "brier": 0.4882568172622685,
-        "log_loss": 0.681272981842506
+        "accuracy": 0.5807962529274004,
+        "brier": 0.4875761667843565,
+        "log_loss": 0.6805653417076616
       },
       "minimum_blocks": 5,
       "uncertainty_status": "available_descriptive"
     },
     "fixed_elo": {
-      "blocks": 58,
+      "blocks": 59,
       "bootstrap_draws": 2000,
       "ci95": {
         "accuracy": [
-          0.5191006947422592,
-          0.624379255794759
+          0.5212480840488698,
+          0.6253002319722077
         ],
         "brier": [
-          0.46073233127244484,
-          0.5126828663687127
+          0.46065324399259555,
+          0.5127126076483011
         ],
         "log_loss": [
-          0.6525418180442643,
-          0.7083654169662978
+          0.6529617374073637,
+          0.7081108188911895
         ]
       },
-      "games": 423,
+      "games": 427,
       "interval_method": "percentile block bootstrap",
       "mean": {
-        "accuracy": 0.5721040189125296,
-        "brier": 0.48707809965723203,
-        "log_loss": 0.6809275341948549
+        "accuracy": 0.5737704918032787,
+        "brier": 0.4863547749187848,
+        "log_loss": 0.6801143261698489
       },
       "minimum_blocks": 5,
       "uncertainty_status": "available_descriptive"
     },
     "model": {
-      "blocks": 58,
+      "blocks": 59,
       "bootstrap_draws": 2000,
       "ci95": {
         "accuracy": [
-          0.5246598302998329,
-          0.6253005181640249
+          0.5259768971425413,
+          0.6263762242485647
         ],
         "brier": [
-          0.4767147750337207,
-          0.49614032228036564
+          0.47654161095678316,
+          0.49575009883932203
         ],
         "log_loss": [
-          0.6696804309033229,
-          0.6892245696504805
+          0.6694585067906124,
+          0.6888872713111247
         ]
       },
-      "games": 423,
+      "games": 427,
       "interval_method": "percentile block bootstrap",
       "mean": {
-        "accuracy": 0.574468085106383,
-        "brier": 0.4865948064884732,
-        "log_loss": 0.6796469208488961
+        "accuracy": 0.5761124121779859,
+        "brier": 0.48624454912290166,
+        "log_loss": 0.6792912568905722
       },
       "minimum_blocks": 5,
       "uncertainty_status": "available_descriptive"
     }
   },
-  "as_of_utc": "2026-12-17T02:25:52.497000+00:00",
+  "as_of_utc": "2026-12-17T09:51:09.839684+00:00",
   "candidate": "ridge_recipe",
   "enrolled": 436,
   "first_100_enrolled": {
@@ -296,102 +296,342 @@
     "status": "ready_for_human_review",
     "target": 100
   },
-  "input_digest": "60d5a20b5320e6051d44303072c3efeba2d3c79cd9678bc1cf48a53aaa3a75fd",
+  "input_digest": "0a4b4cfb7ce5843faa496a391ba3311bfd2d24e345b4d3d50c5604cf50a23f84",
   "limitation": "Research only; all results are descriptive. No candidate selection, model promotion, bets, odds backfills or claims of an edge.",
-  "newly_enrolled": 8,
+  "newly_enrolled": 0,
   "paired_challenger_minus_baseline": {
     "fixed_elo": {
-      "blocks": 58,
+      "blocks": 59,
       "bootstrap_draws": 2000,
       "ci95": {
         "accuracy": [
-          -0.020044682976930076,
-          0.033596093828651946
+          -0.018607918958662383,
+          0.03535353535353535
         ],
         "brier": [
-          -0.00868931687873878,
-          0.011236078214065809
+          -0.008553056704622999,
+          0.010753075196127705
         ],
         "log_loss": [
-          -0.010397810956815629,
-          0.011819777123509234
+          -0.010690552786700658,
+          0.0110505650021702
         ]
       },
       "direction": "challenger minus baseline: lower Brier/log loss and higher accuracy favor challenger",
-      "games": 423,
+      "games": 427,
       "interval_method": "percentile block bootstrap",
       "mean": {
-        "accuracy": 0.0070921985815602835,
-        "brier": 0.0011787176050364698,
-        "log_loss": 0.0003454476476511771
+        "accuracy": 0.00702576112412178,
+        "brier": 0.0012213918655716127,
+        "log_loss": 0.000451015537812825
       },
       "minimum_blocks": 5,
       "uncertainty_status": "available_descriptive"
     },
     "market": {
-      "blocks": 58,
+      "blocks": 59,
       "bootstrap_draws": 2000,
       "ci95": {
         "accuracy": [
-          -0.06404174906099716,
-          0.02174577442330176
+          -0.064388610713718,
+          0.02228724358824308
         ],
         "brier": [
-          0.01240212865357956,
-          0.03082708600681652
+          0.012497846640539488,
+          0.030210697519198637
         ],
         "log_loss": [
-          0.012881183863131985,
-          0.03218755840710919
+          0.013060068140980988,
+          0.031416338593373075
         ]
       },
       "direction": "challenger minus baseline: lower Brier/log loss and higher accuracy favor challenger",
-      "games": 423,
+      "games": 427,
       "interval_method": "percentile block bootstrap",
       "mean": {
-        "accuracy": -0.02127659574468085,
-        "brier": 0.021764051969481165,
-        "log_loss": 0.02264015697148941
+        "accuracy": -0.02107728337236534,
+        "brier": 0.02163220868929368,
+        "log_loss": 0.022506026778306813
       },
       "minimum_blocks": 5,
       "uncertainty_status": "available_descriptive"
     },
     "model": {
-      "blocks": 58,
+      "blocks": 59,
       "bootstrap_draws": 2000,
       "ci95": {
         "accuracy": [
-          -0.022371782029450067,
-          0.03146067415730337
+          -0.02107728337236534,
+          0.03248398266655258
         ],
         "brier": [
-          -0.007331101254897926,
-          0.01032783156747384
+          -0.007721866377118531,
+          0.009966645094646965
         ],
         "log_loss": [
-          -0.007693699564324302,
-          0.010773080886120863
+          -0.00813950257960601,
+          0.010211638576076293
         ]
       },
       "direction": "challenger minus baseline: lower Brier/log loss and higher accuracy favor challenger",
-      "games": 423,
+      "games": 427,
       "interval_method": "percentile block bootstrap",
       "mean": {
-        "accuracy": 0.004728132387706856,
-        "brier": 0.0016620107737952733,
-        "log_loss": 0.001626060993610007
+        "accuracy": 0.00468384074941452,
+        "brier": 0.0013316176614547712,
+        "log_loss": 0.0012740848170894456
       },
       "minimum_blocks": 5,
       "uncertainty_status": "available_descriptive"
     }
   },
-  "pending": 13,
+  "pending": 9,
   "promotion_allowed": false,
   "recent_verified_game_casebook": {
     "NO_BET": true,
     "actual_wagers": 0,
     "caveat": "Descriptive game-level audit, not independent evidence of profitability or a wagering signal.",
     "games": [
+      {
+        "away": "SJS",
+        "challenger_forecast_sha256": "0c95e880236bcc74cca7b2f150981d575eff8e25e6b4aad973b1b071fa61406d",
+        "challenger_minus_baseline": {
+          "fixed_elo": {
+            "accuracy": 0.0,
+            "brier": -0.14375489955640186,
+            "log_loss": -0.15810805981504583
+          },
+          "market": {
+            "accuracy": 0.0,
+            "brier": -0.12290169836272291,
+            "log_loss": -0.13442221209845517
+          },
+          "model": {
+            "accuracy": 0.0,
+            "brier": 0.14073943727331006,
+            "log_loss": 0.1458908191852808
+          }
+        },
+        "event_id": "401892945",
+        "final_verified_at_utc": "2026-12-17T09:51:06.290135+00:00",
+        "game_id": "2026020550",
+        "home": "VGK",
+        "home_win_probabilities": {
+          "candidate": 0.6213851825160313,
+          "fixed_elo": 0.6767547523502753,
+          "market": 0.6690070210631895,
+          "model": 0.5619162094243468
+        },
+        "live_odds": false,
+        "original_forecast_sha256": "9fe73e5020b96cad6b2c19b08b9755cbd2dac51178b3742987cf88a176fd2e84",
+        "proper_scores": {
+          "candidate": {
+            "accuracy": 0.0,
+            "brier": 0.7722390901009629,
+            "log_loss": 0.9712359034028571
+          },
+          "fixed_elo": {
+            "accuracy": 0.0,
+            "brier": 0.9159939896573648,
+            "log_loss": 1.129343963217903
+          },
+          "market": {
+            "accuracy": 0.0,
+            "brier": 0.8951407884636858,
+            "log_loss": 1.1056581155013123
+          },
+          "model": {
+            "accuracy": 0.0,
+            "brier": 0.6314996528276529,
+            "log_loss": 0.8253450842175764
+          }
+        },
+        "saved_market_observed_at_utc": "2026-12-16T12:28:19.892187+00:00",
+        "saved_market_provider": "Draft Kings",
+        "scheduled_start_utc": "2026-12-17T03:00:00+00:00",
+        "verified_winner": "SJS",
+        "verified_winner_side": "away"
+      },
+      {
+        "away": "VAN",
+        "challenger_forecast_sha256": "b03fcfce935a05543794ab239a54716cb34573e712c9ea470efad3f619b8f47a",
+        "challenger_minus_baseline": {
+          "fixed_elo": {
+            "accuracy": 0.0,
+            "brier": 0.10056479453166838,
+            "log_loss": 0.12360917006088001
+          },
+          "market": {
+            "accuracy": 0.0,
+            "brier": 0.031192475870147784,
+            "log_loss": 0.036048704133510856
+          },
+          "model": {
+            "accuracy": 0.0,
+            "brier": -0.10818386501194138,
+            "log_loss": -0.11671051788862813
+          }
+        },
+        "event_id": "401892944",
+        "final_verified_at_utc": "2026-12-17T09:51:06.288010+00:00",
+        "game_id": "2026020549",
+        "home": "ANA",
+        "home_win_probabilities": {
+          "candidate": 0.6711350429180293,
+          "fixed_elo": 0.7594386507963254,
+          "market": 0.6957699520733487,
+          "model": 0.5972046518360755
+        },
+        "live_odds": false,
+        "original_forecast_sha256": "eac30d7da9ea415f8bbea150f8be0fd3534bb7c2c7b24bccb1d99de362200a42",
+        "proper_scores": {
+          "candidate": {
+            "accuracy": 1.0,
+            "brier": 0.21630431999305288,
+            "log_loss": 0.39878490604810174
+          },
+          "fixed_elo": {
+            "accuracy": 1.0,
+            "brier": 0.11573952546138451,
+            "log_loss": 0.2751757359872217
+          },
+          "market": {
+            "accuracy": 1.0,
+            "brier": 0.1851118441229051,
+            "log_loss": 0.3627362019145909
+          },
+          "model": {
+            "accuracy": 1.0,
+            "brier": 0.32448818500499427,
+            "log_loss": 0.5154954239367299
+          }
+        },
+        "saved_market_observed_at_utc": "2026-12-16T12:28:19.892187+00:00",
+        "saved_market_provider": "Draft Kings",
+        "scheduled_start_utc": "2026-12-17T02:00:00+00:00",
+        "verified_winner": "ANA",
+        "verified_winner_side": "home"
+      },
+      {
+        "away": "NYR",
+        "challenger_forecast_sha256": "fb4b46f52849d5909e88c7aac8d4962b14effaa3d294d30262ace5d329b1883f",
+        "challenger_minus_baseline": {
+          "fixed_elo": {
+            "accuracy": 0.0,
+            "brier": -0.027313372985793227,
+            "log_loss": -0.02742180184500942
+          },
+          "market": {
+            "accuracy": 0.0,
+            "brier": 0.05974585775202418,
+            "log_loss": 0.0605032978466189
+          },
+          "model": {
+            "accuracy": 0.0,
+            "brier": -0.06302976289644852,
+            "log_loss": -0.06317293699331639
+          }
+        },
+        "event_id": "401892942",
+        "final_verified_at_utc": "2026-12-17T09:51:06.286755+00:00",
+        "game_id": "2026020547",
+        "home": "PHI",
+        "home_win_probabilities": {
+          "candidate": 0.5384743946511146,
+          "fixed_elo": 0.523909072880451,
+          "market": 0.5720596355604638,
+          "model": 0.5055095897382039
+        },
+        "live_odds": false,
+        "original_forecast_sha256": "77376e5761e9ad2c6e796932df3a194f6ac28072ab600124ecb2c7edeb9fb777",
+        "proper_scores": {
+          "candidate": {
+            "accuracy": 1.0,
+            "brier": 0.4260117687853103,
+            "log_loss": 0.619015332910604
+          },
+          "fixed_elo": {
+            "accuracy": 1.0,
+            "brier": 0.4533251417711035,
+            "log_loss": 0.6464371347556134
+          },
+          "market": {
+            "accuracy": 1.0,
+            "brier": 0.3662659110332861,
+            "log_loss": 0.5585120350639851
+          },
+          "model": {
+            "accuracy": 1.0,
+            "brier": 0.4890415316817588,
+            "log_loss": 0.6821882699039203
+          }
+        },
+        "saved_market_observed_at_utc": "2026-12-16T01:12:40.908695+00:00",
+        "saved_market_provider": "Draft Kings",
+        "scheduled_start_utc": "2026-12-17T00:30:00+00:00",
+        "verified_winner": "PHI",
+        "verified_winner_side": "home"
+      },
+      {
+        "away": "NYI",
+        "challenger_forecast_sha256": "232e90cbd0e4f934d2741bc987bea1331e9b7f18e3a95d7ba0f2eb0e9e5ce9fb",
+        "challenger_minus_baseline": {
+          "fixed_elo": {
+            "accuracy": 0.0,
+            "brier": 0.09344025767917855,
+            "log_loss": 0.10837997128880361
+          },
+          "market": {
+            "accuracy": 0.0,
+            "brier": 0.06272249197842097,
+            "log_loss": 0.07115724551531477
+          },
+          "model": {
+            "accuracy": 0.0,
+            "brier": -0.10395562523913351,
+            "log_loss": -0.10979694770317594
+          }
+        },
+        "event_id": "401892943",
+        "final_verified_at_utc": "2026-12-17T09:51:06.285172+00:00",
+        "game_id": "2026020548",
+        "home": "COL",
+        "home_win_probabilities": {
+          "candidate": 0.6479812958795186,
+          "fixed_elo": 0.7221564483183499,
+          "market": 0.6957699520733487,
+          "model": 0.5806016444116289
+        },
+        "live_odds": false,
+        "original_forecast_sha256": "b52151fbe4392fc43ce6dfce1a7dcdf1ae6f5c23490aeccad4dd26f9453cc187",
+        "proper_scores": {
+          "candidate": {
+            "accuracy": 1.0,
+            "brier": 0.24783433610132607,
+            "log_loss": 0.43389344742990565
+          },
+          "fixed_elo": {
+            "accuracy": 1.0,
+            "brier": 0.15439407842214753,
+            "log_loss": 0.32551347614110204
+          },
+          "market": {
+            "accuracy": 1.0,
+            "brier": 0.1851118441229051,
+            "log_loss": 0.3627362019145909
+          },
+          "model": {
+            "accuracy": 1.0,
+            "brier": 0.3517899613404596,
+            "log_loss": 0.5436903951330816
+          }
+        },
+        "saved_market_observed_at_utc": "2026-12-16T12:28:19.892187+00:00",
+        "saved_market_provider": "Draft Kings",
+        "scheduled_start_utc": "2026-12-17T02:00:00+00:00",
+        "verified_winner": "COL",
+        "verified_winner_side": "home"
+      },
       {
         "away": "CAR",
         "challenger_forecast_sha256": "3534b9efc6b4c08ae6580eefb89d38025a56b2c30f3d4b5f42722323b0864daf",
@@ -1651,359 +1891,119 @@
         "scheduled_start_utc": "2026-12-13T00:00:00+00:00",
         "verified_winner": "TOR",
         "verified_winner_side": "home"
-      },
-      {
-        "away": "NSH",
-        "challenger_forecast_sha256": "877b1829ddc3b8ca98232c79fc9f05ea791de55e3e5707b1f9b4318657286e27",
-        "challenger_minus_baseline": {
-          "fixed_elo": {
-            "accuracy": -1.0,
-            "brier": 0.06059605949371594,
-            "log_loss": 0.0606241564843375
-          },
-          "market": {
-            "accuracy": -1.0,
-            "brier": 0.1955779809992536,
-            "log_loss": 0.19696109100957626
-          },
-          "model": {
-            "accuracy": -1.0,
-            "brier": 0.055289741239125834,
-            "log_loss": 0.05531668104736276
-          }
-        },
-        "event_id": "401892921",
-        "final_verified_at_utc": "2026-12-13T17:43:53.341956+00:00",
-        "game_id": "2026020526",
-        "home": "SEA",
-        "home_win_probabilities": {
-          "candidate": 0.5212332759148355,
-          "fixed_elo": 0.4913105923690767,
-          "market": 0.4170073589533933,
-          "model": 0.4940032968527114
-        },
-        "live_odds": false,
-        "original_forecast_sha256": "2a6ce8c17d2a38c95b7c925895ce17b701db4d5b6467ac4011e1acdc432448e9",
-        "proper_scores": {
-          "candidate": {
-            "accuracy": 0.0,
-            "brier": 0.543368255841822,
-            "log_loss": 0.7365418062824528
-          },
-          "fixed_elo": {
-            "accuracy": 1.0,
-            "brier": 0.4827721963481061,
-            "log_loss": 0.6759176497981153
-          },
-          "market": {
-            "accuracy": 1.0,
-            "brier": 0.3477902748425684,
-            "log_loss": 0.5395807152728765
-          },
-          "model": {
-            "accuracy": 1.0,
-            "brier": 0.4880785146026962,
-            "log_loss": 0.68122512523509
-          }
-        },
-        "saved_market_observed_at_utc": "2026-12-12T11:06:34.923960+00:00",
-        "saved_market_provider": "DraftKings",
-        "scheduled_start_utc": "2026-12-13T03:00:00+00:00",
-        "verified_winner": "NSH",
-        "verified_winner_side": "away"
-      },
-      {
-        "away": "VAN",
-        "challenger_forecast_sha256": "d89385d1a985a5ca97a745e6f799862bd8a9abb1d5067bcd7f2867a8760e5b53",
-        "challenger_minus_baseline": {
-          "fixed_elo": {
-            "accuracy": 0.0,
-            "brier": -0.2829848833676879,
-            "log_loss": -0.36688186998345707
-          },
-          "market": {
-            "accuracy": 0.0,
-            "brier": -0.025936662576201308,
-            "log_loss": -0.030374704544573916
-          },
-          "model": {
-            "accuracy": 0.0,
-            "brier": 0.2020929812694301,
-            "log_loss": 0.22222802295172595
-          }
-        },
-        "event_id": "401892920",
-        "final_verified_at_utc": "2026-12-13T17:43:53.340091+00:00",
-        "game_id": "2026020525",
-        "home": "LAK",
-        "home_win_probabilities": {
-          "candidate": 0.6863872776501975,
-          "fixed_elo": 0.7827004130597436,
-          "market": 0.6957699520733487,
-          "model": 0.6083428344982246
-        },
-        "live_odds": false,
-        "original_forecast_sha256": "a104e93de6f2dfcf788fd0d8b0d3c106d407de8d9d25fc7e8e255812e093f986",
-        "proper_scores": {
-          "candidate": {
-            "accuracy": 0.0,
-            "brier": 0.9422549898400986,
-            "log_loss": 1.1595964226112898
-          },
-          "fixed_elo": {
-            "accuracy": 0.0,
-            "brier": 1.2252398732077865,
-            "log_loss": 1.5264782925947469
-          },
-          "market": {
-            "accuracy": 0.0,
-            "brier": 0.9681916524162999,
-            "log_loss": 1.1899711271558637
-          },
-          "model": {
-            "accuracy": 0.0,
-            "brier": 0.7401620085706685,
-            "log_loss": 0.9373683996595639
-          }
-        },
-        "saved_market_observed_at_utc": "2026-12-12T11:06:34.923960+00:00",
-        "saved_market_provider": "DraftKings",
-        "scheduled_start_utc": "2026-12-13T03:00:00+00:00",
-        "verified_winner": "VAN",
-        "verified_winner_side": "away"
-      },
-      {
-        "away": "FLA",
-        "challenger_forecast_sha256": "5992e04136f67fd1248b1e26394ba2ca79cdd5cbaaf6831f55a22cfd8b6ac656",
-        "challenger_minus_baseline": {
-          "fixed_elo": {
-            "accuracy": 0.0,
-            "brier": 0.1387067914596638,
-            "log_loss": 0.14292848622449006
-          },
-          "market": {
-            "accuracy": 0.0,
-            "brier": 0.14736217944481605,
-            "log_loss": 0.15219128348608046
-          },
-          "model": {
-            "accuracy": 0.0,
-            "brier": 0.010951759809363637,
-            "log_loss": 0.01104080382892747
-          }
-        },
-        "event_id": "401892916",
-        "final_verified_at_utc": "2026-12-13T17:43:53.338721+00:00",
-        "game_id": "2026020521",
-        "home": "DET",
-        "home_win_probabilities": {
-          "candidate": 0.4581332989103209,
-          "fixed_elo": 0.37487694493076196,
-          "market": 0.3690596562184025,
-          "model": 0.45211750648008714
-        },
-        "live_odds": false,
-        "original_forecast_sha256": "c0053a4ca7a7586f32745d5eaca5004d0f414751cb778c2f2679df8a85d1dd5c",
-        "proper_scores": {
-          "candidate": {
-            "accuracy": 1.0,
-            "brier": 0.4197722391409069,
-            "log_loss": 0.6127352467393651
-          },
-          "fixed_elo": {
-            "accuracy": 1.0,
-            "brier": 0.2810654476812431,
-            "log_loss": 0.469806760514875
-          },
-          "market": {
-            "accuracy": 1.0,
-            "brier": 0.27241005969609083,
-            "log_loss": 0.4605439632532846
-          },
-          "model": {
-            "accuracy": 1.0,
-            "brier": 0.40882047933154325,
-            "log_loss": 0.6016944429104376
-          }
-        },
-        "saved_market_observed_at_utc": "2026-12-12T11:06:34.923960+00:00",
-        "saved_market_provider": "DraftKings",
-        "scheduled_start_utc": "2026-12-13T00:00:00+00:00",
-        "verified_winner": "FLA",
-        "verified_winner_side": "away"
-      },
-      {
-        "away": "STL",
-        "challenger_forecast_sha256": "a4ae5d6a6422446c07c482d9c127af4fea4facbbbb7f85d07172f961f8749553",
-        "challenger_minus_baseline": {
-          "fixed_elo": {
-            "accuracy": 0.0,
-            "brier": 0.05259063107475692,
-            "log_loss": 0.05533300508910716
-          },
-          "market": {
-            "accuracy": 0.0,
-            "brier": 0.04438466021158738,
-            "log_loss": 0.046578012940943936
-          },
-          "model": {
-            "accuracy": 0.0,
-            "brier": -0.0880280275888718,
-            "log_loss": -0.08977859766785456
-          }
-        },
-        "event_id": "401892918",
-        "final_verified_at_utc": "2026-12-13T17:43:53.337467+00:00",
-        "game_id": "2026020523",
-        "home": "DAL",
-        "home_win_probabilities": {
-          "candidate": 0.5941381582737969,
-          "fixed_elo": 0.6279401674031352,
-          "market": 0.6224665518611737,
-          "model": 0.5431216262900799
-        },
-        "live_odds": false,
-        "original_forecast_sha256": "a4cca94147720dbeef71cde3a770b67590d72d7cc510b3605326b4c77805606b",
-        "proper_scores": {
-          "candidate": {
-            "accuracy": 1.0,
-            "brier": 0.32944766913877105,
-            "log_loss": 0.520643396977753
-          },
-          "fixed_elo": {
-            "accuracy": 1.0,
-            "brier": 0.2768570380640141,
-            "log_loss": 0.4653103918886458
-          },
-          "market": {
-            "accuracy": 1.0,
-            "brier": 0.28506300892718367,
-            "log_loss": 0.47406538403680903
-          },
-          "model": {
-            "accuracy": 1.0,
-            "brier": 0.41747569672764284,
-            "log_loss": 0.6104219946456075
-          }
-        },
-        "saved_market_observed_at_utc": "2026-12-12T11:06:34.923960+00:00",
-        "saved_market_provider": "DraftKings",
-        "scheduled_start_utc": "2026-12-13T01:00:00+00:00",
-        "verified_winner": "DAL",
-        "verified_winner_side": "home"
       }
     ],
     "proper_score_interpretation": "challenger minus baseline: lower Brier/log loss favors challenger; positive accuracy difference favors challenger",
     "scope": "all_already_verified_nhl_challenger_finals",
     "selection": "latest final verified_at UTC first, then game_id; not chosen by performance",
     "shown": 25,
-    "total_settled_shadow_games": 423
+    "total_settled_shadow_games": 427
   },
   "same_game_priced": {
     "candidate": {
-      "blocks": 58,
+      "blocks": 59,
       "bootstrap_draws": 2000,
       "ci95": {
         "accuracy": [
-          0.5304540066699703,
-          0.6287557382272986
+          0.5313280501469657,
+          0.6283969579481061
         ],
         "brier": [
-          0.4700651996756435,
-          0.5059185259780861
+          0.4699593816525139,
+          0.5052244113192756
         ],
         "log_loss": [
-          0.6625239566535883,
-          0.6994228138463164
+          0.6623172376181842,
+          0.6987612673396439
         ]
       },
-      "games": 423,
+      "games": 427,
       "interval_method": "percentile block bootstrap",
       "mean": {
-        "accuracy": 0.5791962174940898,
-        "brier": 0.4882568172622685,
-        "log_loss": 0.681272981842506
+        "accuracy": 0.5807962529274004,
+        "brier": 0.4875761667843565,
+        "log_loss": 0.6805653417076616
       },
       "minimum_blocks": 5,
       "uncertainty_status": "available_descriptive"
     },
     "fixed_elo": {
-      "blocks": 58,
+      "blocks": 59,
       "bootstrap_draws": 2000,
       "ci95": {
         "accuracy": [
-          0.5191006947422592,
-          0.624379255794759
+          0.5212480840488698,
+          0.6253002319722077
         ],
         "brier": [
-          0.46073233127244484,
-          0.5126828663687127
+          0.46065324399259555,
+          0.5127126076483011
         ],
         "log_loss": [
-          0.6525418180442643,
-          0.7083654169662978
+          0.6529617374073637,
+          0.7081108188911895
         ]
       },
-      "games": 423,
+      "games": 427,
       "interval_method": "percentile block bootstrap",
       "mean": {
-        "accuracy": 0.5721040189125296,
-        "brier": 0.48707809965723203,
-        "log_loss": 0.6809275341948549
+        "accuracy": 0.5737704918032787,
+        "brier": 0.4863547749187848,
+        "log_loss": 0.6801143261698489
       },
       "minimum_blocks": 5,
       "uncertainty_status": "available_descriptive"
     },
     "market": {
-      "blocks": 58,
+      "blocks": 59,
       "bootstrap_draws": 2000,
       "ci95": {
         "accuracy": [
-          0.5531888626214868,
-          0.6453966234967623
+          0.5570139062110252,
+          0.6458373708010337
         ],
         "brier": [
-          0.4477008844708494,
-          0.48468420590595146
+          0.44811585054723296,
+          0.4836645931251026
         ],
         "log_loss": [
-          0.6389281257956497,
-          0.67752486753637
+          0.6393041969628299,
+          0.6765087086240024
         ]
       },
-      "games": 423,
+      "games": 427,
       "interval_method": "percentile block bootstrap",
       "mean": {
-        "accuracy": 0.6004728132387707,
-        "brier": 0.4664927652927873,
-        "log_loss": 0.6586328248710167
+        "accuracy": 0.6018735362997658,
+        "brier": 0.4659439580950628,
+        "log_loss": 0.6580593149293549
       },
       "minimum_blocks": 5,
       "uncertainty_status": "available_descriptive"
     },
     "model": {
-      "blocks": 58,
+      "blocks": 59,
       "bootstrap_draws": 2000,
       "ci95": {
         "accuracy": [
-          0.5246598302998329,
-          0.6253005181640249
+          0.5259768971425413,
+          0.6263762242485647
         ],
         "brier": [
-          0.4767147750337207,
-          0.49614032228036564
+          0.47654161095678316,
+          0.49575009883932203
         ],
         "log_loss": [
-          0.6696804309033229,
-          0.6892245696504805
+          0.6694585067906124,
+          0.6888872713111247
         ]
       },
-      "games": 423,
+      "games": 427,
       "interval_method": "percentile block bootstrap",
       "mean": {
-        "accuracy": 0.574468085106383,
-        "brier": 0.4865948064884732,
-        "log_loss": 0.6796469208488961
+        "accuracy": 0.5761124121779859,
+        "brier": 0.48624454912290166,
+        "log_loss": 0.6792912568905722
       },
       "minimum_blocks": 5,
       "uncertainty_status": "available_descriptive"
@@ -2035,24 +2035,24 @@
               "upper": 0.4
             },
             {
-              "games": 303,
+              "games": 304,
               "lower": 0.4,
-              "mean_probability": 0.5343133682779749,
-              "observed_rate": 0.48184818481848185,
+              "mean_probability": 0.5343270558647287,
+              "observed_rate": 0.48355263157894735,
               "observed_rate_wilson95": [
-                0.4261668767369019,
-                0.5379839911338314
+                0.42793368942709964,
+                0.5395820570278813
               ],
               "upper": 0.6
             },
             {
-              "games": 117,
+              "games": 120,
               "lower": 0.6,
-              "mean_probability": 0.6399928791373467,
-              "observed_rate": 0.5811965811965812,
+              "mean_probability": 0.6401639031698596,
+              "observed_rate": 0.5833333333333334,
               "observed_rate_wilson95": [
-                0.49061318121808556,
-                0.6666176250418127
+                0.49388032700164236,
+                0.6676164785952404
               ],
               "upper": 0.8
             },
@@ -2065,13 +2065,13 @@
               "upper": 1.0
             }
           ],
-          "games": 423,
+          "games": 427,
           "limitation": "Fixed five bins. Wilson bin intervals assume independent observations; descriptive only."
         },
         "spread": {
-          "games": 423,
-          "mean_distance_from_even": 0.07404987135839874,
-          "share_between_40_and_60_percent": 0.7163120567375887
+          "games": 427,
+          "mean_distance_from_even": 0.0744779192050758,
+          "share_between_40_and_60_percent": 0.711943793911007
         }
       },
       "fixed_elo": {
@@ -2097,24 +2097,24 @@
               "upper": 0.4
             },
             {
-              "games": 222,
+              "games": 223,
               "lower": 0.4,
-              "mean_probability": 0.5139161920741937,
-              "observed_rate": 0.49099099099099097,
+              "mean_probability": 0.5139610031988854,
+              "observed_rate": 0.49327354260089684,
               "observed_rate_wilson95": [
-                0.4259443267801612,
-                0.5563441333595875
+                0.4283268254817142,
+                0.5584480788254771
               ],
               "upper": 0.6
             },
             {
-              "games": 162,
+              "games": 165,
               "lower": 0.6,
-              "mean_probability": 0.6722585135549982,
-              "observed_rate": 0.5802469135802469,
+              "mean_probability": 0.6731165396810586,
+              "observed_rate": 0.5818181818181818,
               "observed_rate_wilson95": [
-                0.5032538870943596,
-                0.6535223507950508
+                0.5055313557464033,
+                0.6543819747151239
               ],
               "upper": 0.8
             },
@@ -2130,13 +2130,13 @@
               "upper": 1.0
             }
           ],
-          "games": 423,
+          "games": 427,
           "limitation": "Fixed five bins. Wilson bin intervals assume independent observations; descriptive only."
         },
         "spread": {
-          "games": 423,
-          "mean_distance_from_even": 0.10950318656356998,
-          "share_between_40_and_60_percent": 0.524822695035461
+          "games": 427,
+          "mean_distance_from_even": 0.11007519166448596,
+          "share_between_40_and_60_percent": 0.522248243559719
         }
       },
       "market": {
@@ -2162,24 +2162,24 @@
               "upper": 0.4
             },
             {
-              "games": 280,
+              "games": 281,
               "lower": 0.4,
-              "mean_probability": 0.5101455573335201,
-              "observed_rate": 0.45,
+              "mean_probability": 0.5103658921314808,
+              "observed_rate": 0.45195729537366547,
               "observed_rate_wilson95": [
-                0.39279683243758046,
-                0.5085565494244826
+                0.3948049690114559,
+                0.5104054588813588
               ],
               "upper": 0.6
             },
             {
-              "games": 107,
+              "games": 110,
               "lower": 0.6,
-              "mean_probability": 0.6587024549625439,
-              "observed_rate": 0.719626168224299,
+              "mean_probability": 0.6594700873291098,
+              "observed_rate": 0.7181818181818181,
               "observed_rate_wilson95": [
-                0.6280470858860803,
-                0.7959819777879273
+                0.6278504468827402,
+                0.7937885631689698
               ],
               "upper": 0.8
             },
@@ -2192,13 +2192,13 @@
               "upper": 1.0
             }
           ],
-          "games": 423,
+          "games": 427,
           "limitation": "Fixed five bins. Wilson bin intervals assume independent observations; descriptive only."
         },
         "spread": {
-          "games": 423,
-          "mean_distance_from_even": 0.08440199837264221,
-          "share_between_40_and_60_percent": 0.6619385342789598
+          "games": 427,
+          "mean_distance_from_even": 0.08509286152786417,
+          "share_between_40_and_60_percent": 0.65807962529274
         }
       },
       "model": {
@@ -2224,13 +2224,13 @@
               "upper": 0.4
             },
             {
-              "games": 403,
+              "games": 407,
               "lower": 0.4,
-              "mean_probability": 0.5184479624381404,
-              "observed_rate": 0.49627791563275436,
+              "mean_probability": 0.5188691915429505,
+              "observed_rate": 0.4987714987714988,
               "observed_rate_wilson95": [
-                0.4477290259169087,
-                0.5448970943199618
+                0.4504348572878981,
+                0.5471311137733711
               ],
               "upper": 0.6
             },
@@ -2254,19 +2254,19 @@
               "upper": 1.0
             }
           ],
-          "games": 423,
+          "games": 427,
           "limitation": "Fixed five bins. Wilson bin intervals assume independent observations; descriptive only."
         },
         "spread": {
-          "games": 423,
-          "mean_distance_from_even": 0.03915293256559448,
-          "share_between_40_and_60_percent": 0.9527186761229315
+          "games": 427,
+          "mean_distance_from_even": 0.03936047440434829,
+          "share_between_40_and_60_percent": 0.9531615925058547
         }
       }
     }
   },
-  "same_game_priced_count": 423,
-  "scored": 423,
+  "same_game_priced_count": 427,
+  "scored": 427,
   "selection_warning": "2025 retrospective model selection was not blind; only post-activation NHL shadow games are prospective.",
   "source_enrollment_coverage": {
     "eligible_saved_primary_forecasts_since_activation": 436,
@@ -2281,27 +2281,6 @@
     "NO_BET": true,
     "actual_wagers": 0,
     "games": [
-      {
-        "archived_forecast_recorded_at_utc": "2026-12-16T12:28:27.389913+00:00",
-        "away": "SJS",
-        "event_id": "401892945",
-        "game_id": "2026020550",
-        "home": "VGK",
-        "home_win_probabilities": {
-          "challenger": 0.6213851825160313,
-          "fixed_elo": 0.6767547523502753,
-          "original_model": 0.5619162094243468,
-          "saved_market": 0.6690070210631895
-        },
-        "live_market_quote": false,
-        "result_eligible_to_score_now": false,
-        "saved_market_observed_at_utc": "2026-12-16T12:28:19.892187+00:00",
-        "saved_market_provider": "Draft Kings",
-        "scheduled_start_utc": "2026-12-17T03:00:00+00:00",
-        "shadow_forecast_sha256": "0c95e880236bcc74cca7b2f150981d575eff8e25e6b4aad973b1b071fa61406d",
-        "source_forecast_sha256": "9fe73e5020b96cad6b2c19b08b9755cbd2dac51178b3742987cf88a176fd2e84",
-        "source_generated_at_utc": "2026-12-16T12:28:21.208479+00:00"
-      },
       {
         "archived_forecast_recorded_at_utc": "2026-12-17T02:25:52.497000+00:00",
         "away": "STL",
@@ -2475,8 +2454,8 @@
     "quote_warning": "Market probability is a saved pregame quote from the original forecast, NOT current odds or a verified closing line.",
     "scope": "earliest_future_frozen_nhl_challenger_games",
     "selection": "scheduled_start_utc ascending, then game_id; never based on result or model confidence",
-    "shown": 9,
-    "total_future_enrolled": 9
+    "shown": 8,
+    "total_future_enrolled": 8
   },
   "version": "nhl-forward-challenger-shadow-v1"
 }

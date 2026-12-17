@@ -1,6 +1,6 @@
 # Tyler NHL prospective paper test
 
-Recorded: **473** · Settled: **460** · Pending: **13**
+Recorded: **473** · Settled: **464** · Pending: **9**
 
 **NO BET — actual wagers $0.**
 
@@ -8,9 +8,9 @@ Frozen team-Elo logistic model versus fixed Elo and timestamped market odds. No 
 
 | Model | Paired games | Brier | Log loss | Accuracy |
 |---|---:|---:|---:|---:|
-| model | 460 | 0.4858 | 0.6788 | 57.6% |
-| fixed_elo | 460 | 0.4844 | 0.6780 | 57.0% |
-| market | 460 | 0.4657 | 0.6578 | 59.6% |
+| model | 464 | 0.4854 | 0.6785 | 57.8% |
+| fixed_elo | 464 | 0.4837 | 0.6773 | 57.1% |
+| market | 464 | 0.4652 | 0.6573 | 59.7% |
 
 | Game | Start (Eastern) | Model pick | Win probability |
 |---|---|---|---:|

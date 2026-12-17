@@ -2,15 +2,15 @@
 
 **NO BET — actual wagers $0.**
 
-Evidence through **2026-12-17T02:25:48.824803+00:00**; cohort began 2026-10-11T15:58:51.144676+00:00.
+Evidence through **2026-12-17T09:51:06.254629+00:00**; cohort began 2026-10-11T15:58:51.144676+00:00.
 
 | Coverage | Games |
 |---|---:|
-| Recorded / settled / pending | 473 / 460 / 13 |
-| Started games in retained official schedules / enrolled | 466 / 464 |
+| Recorded / settled / pending | 473 / 464 / 9 |
+| Started games in retained official schedules / enrolled | 467 / 465 |
 | Observed missing started games | 2 |
 | Enrollment-time priced forecasts | 473 / 473 |
-| Settled with enrollment prices / decisive market-paired | 460 / 460 |
+| Settled with enrollment prices / decisive market-paired | 464 / 464 |
 | Separate later quotes recorded prospectively | 0 |
 
 ## Missing enrollment-time prices
@@ -23,11 +23,10 @@ Later archived pairs explain timing gaps; they are not retrospectively inserted 
 
 ## Next 24-hour pregame readiness
 
-As of retained evidence: 2026-12-17T02:25:48.824803+00:00. Ready: 9 / 9 observed games. Status: ready_as_of_snapshot.
+As of retained evidence: 2026-12-17T09:51:06.254629+00:00. Ready: 8 / 8 observed games. Status: ready_as_of_snapshot.
 
 | Game | Matchup | Enrollment priced | Separate follow-up | Latest pair | Issues |
 |---|---|---|---|---|---|
-| 2026020550 | SJS at VGK | True | False | True | None |
 | 2026020551 | STL at BOS | True | False | True | None |
 | 2026020552 | CGY at TBL | True | False | True | None |
 | 2026020553 | TOR at NJD | True | False | True | None |
@@ -521,7 +520,7 @@ Latest audited capture only; source changes after retrieval are unknown. This do
 
 ## Capture freshness
 
-Audited capture manifests: 251. Latest: `20261217T022545300778Z`.
+Audited capture manifests: 252. Latest: `20261217T095104796227Z`.
 
 | From (UTC) | To (UTC) | Hours between audited captures |
 |---|---|---:|
