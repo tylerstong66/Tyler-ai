@@ -2,15 +2,15 @@
 
 **NO BET — actual wagers $0.**
 
-Evidence through **2026-12-18T00:43:26.848297+00:00**; cohort began 2026-10-11T15:58:51.144676+00:00.
+Evidence through **2026-12-18T06:35:59.542335+00:00**; cohort began 2026-10-11T15:58:51.144676+00:00.
 
 | Coverage | Games |
 |---|---:|
-| Recorded / settled / pending | 478 / 464 / 14 |
-| Started games in retained official schedules / enrolled | 473 / 471 |
+| Recorded / settled / pending | 481 / 472 / 9 |
+| Started games in retained official schedules / enrolled | 475 / 473 |
 | Observed missing started games | 2 |
-| Enrollment-time priced forecasts | 478 / 478 |
-| Settled with enrollment prices / decisive market-paired | 464 / 464 |
+| Enrollment-time priced forecasts | 481 / 481 |
+| Settled with enrollment prices / decisive market-paired | 472 / 472 |
 | Separate later quotes recorded prospectively | 0 |
 
 ## Missing enrollment-time prices
@@ -23,17 +23,18 @@ Later archived pairs explain timing gaps; they are not retrospectively inserted 
 
 ## Next 24-hour pregame readiness
 
-As of retained evidence: 2026-12-18T00:43:26.848297+00:00. Ready: 7 / 7 observed games. Status: ready_as_of_snapshot.
+As of retained evidence: 2026-12-18T06:35:59.542335+00:00. Ready: 8 / 8 observed games. Status: ready_as_of_snapshot.
 
 | Game | Matchup | Enrollment priced | Separate follow-up | Latest pair | Issues |
 |---|---|---|---|---|---|
-| 2026020557 | DAL at EDM | True | False | True | None |
-| 2026020558 | CAR at UTA | True | False | True | None |
 | 2026020559 | MTL at BUF | True | False | True | None |
 | 2026020560 | CHI at OTT | True | False | True | None |
 | 2026020561 | NSH at NYR | True | False | True | None |
 | 2026020562 | DET at PHI | True | False | True | None |
 | 2026020563 | SEA at PIT | True | False | True | None |
+| 2026020564 | ANA at MIN | True | False | True | None |
+| 2026020565 | CAR at COL | True | False | True | None |
+| 2026020566 | NYI at VGK | True | False | True | None |
 
 Latest audited capture only; source changes after retrieval are unknown. This does not certify future collection or wagering readiness.
 
@@ -521,10 +522,13 @@ Latest audited capture only; source changes after retrieval are unknown. This do
 | 2026020561 | NSH at NYR | 2026-12-19T00:00:00+00:00 | enrolled | — |
 | 2026020562 | DET at PHI | 2026-12-19T00:00:00+00:00 | enrolled | — |
 | 2026020563 | SEA at PIT | 2026-12-19T00:00:00+00:00 | enrolled | — |
+| 2026020564 | ANA at MIN | 2026-12-19T01:00:00+00:00 | enrolled | — |
+| 2026020565 | CAR at COL | 2026-12-19T02:00:00+00:00 | enrolled | — |
+| 2026020566 | NYI at VGK | 2026-12-19T03:00:00+00:00 | enrolled | — |
 
 ## Capture freshness
 
-Audited capture manifests: 255. Latest: `20261218T004325415019Z`.
+Audited capture manifests: 256. Latest: `20261218T063557669235Z`.
 
 | From (UTC) | To (UTC) | Hours between audited captures |
 |---|---|---:|
