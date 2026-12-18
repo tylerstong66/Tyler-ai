@@ -279,9 +279,9 @@
       "uncertainty_status": "available_descriptive"
     }
   },
-  "as_of_utc": "2026-12-18T13:53:17.572071+00:00",
+  "as_of_utc": "2026-12-18T18:55:02.738498+00:00",
   "candidate": "ridge_recipe",
-  "enrolled": 444,
+  "enrolled": 446,
   "first_100_enrolled": {
     "preserved_checkpoint": {
       "checkpoint_sha256": "28eb5d6562aa3072ef84202cb1b6fd279174a01e8d8fe267e123b07cff9fca0d",
@@ -296,9 +296,9 @@
     "status": "ready_for_human_review",
     "target": 100
   },
-  "input_digest": "10ab9ad7a76c77871218263084fe5c92c023ef3c973532274458c6d68320c1a8",
+  "input_digest": "dafe3d74ba09b9708aac44da2551c8292866c7aeaa6dabe10be7a04868dbf146",
   "limitation": "Research only; all results are descriptive. No candidate selection, model promotion, bets, odds backfills or claims of an edge.",
-  "newly_enrolled": 0,
+  "newly_enrolled": 2,
   "paired_challenger_minus_baseline": {
     "fixed_elo": {
       "blocks": 60,
@@ -385,7 +385,7 @@
       "uncertainty_status": "available_descriptive"
     }
   },
-  "pending": 9,
+  "pending": 11,
   "promotion_allowed": false,
   "recent_verified_game_casebook": {
     "NO_BET": true,
@@ -2269,10 +2269,10 @@
   "scored": 435,
   "selection_warning": "2025 retrospective model selection was not blind; only post-activation NHL shadow games are prospective.",
   "source_enrollment_coverage": {
-    "eligible_saved_primary_forecasts_since_activation": 444,
+    "eligible_saved_primary_forecasts_since_activation": 446,
     "missed_started_source_forecasts": [],
     "note": "Only hash-verified saved primary forecasts; no upstream schedule completeness claim or retrospective repair.",
-    "shadow_enrolled": 444,
+    "shadow_enrolled": 446,
     "unseen_official_schedule_not_measured": true
   },
   "source_report": "benchmarks/two_way_challenger_v1/nhl_report.json",
@@ -2281,27 +2281,6 @@
     "NO_BET": true,
     "actual_wagers": 0,
     "games": [
-      {
-        "archived_forecast_recorded_at_utc": "2026-12-17T21:14:19.744254+00:00",
-        "away": "CHI",
-        "event_id": "401891810",
-        "game_id": "2026020560",
-        "home": "OTT",
-        "home_win_probabilities": {
-          "challenger": 0.67142462718726,
-          "fixed_elo": 0.703548857848843,
-          "original_model": 0.5974145507619502,
-          "saved_market": 0.7477827050997783
-        },
-        "live_market_quote": false,
-        "result_eligible_to_score_now": false,
-        "saved_market_observed_at_utc": "2026-12-17T21:14:16.092609+00:00",
-        "saved_market_provider": "Draft Kings",
-        "scheduled_start_utc": "2026-12-18T18:00:00+00:00",
-        "shadow_forecast_sha256": "04342b4fc8a924d00b94b177671ecedbea17e060825b309b3214f1e2d6a14c69",
-        "source_forecast_sha256": "885bcfe72a598c9feaee3bb22d8cc097f3b8f9c3e76fc51096fbcf0d25449fa7",
-        "source_generated_at_utc": "2026-12-17T21:14:16.215026+00:00"
-      },
       {
         "archived_forecast_recorded_at_utc": "2026-12-18T00:43:30.737317+00:00",
         "away": "NSH",
@@ -2448,14 +2427,56 @@
         "shadow_forecast_sha256": "e6a55ae4b119d10c2938f5b598f10b390ffb5772497946f015210facc82ffd6e",
         "source_forecast_sha256": "14367e3f4ed497b84bd588d2cd3de3c831d51b14599c6f4a371760d12a304eae",
         "source_generated_at_utc": "2026-12-18T06:35:59.585631+00:00"
+      },
+      {
+        "archived_forecast_recorded_at_utc": "2026-12-18T18:55:02.738498+00:00",
+        "away": "BOS",
+        "event_id": "401892961",
+        "game_id": "2026020567",
+        "home": "NJD",
+        "home_win_probabilities": {
+          "challenger": 0.6394999945406076,
+          "fixed_elo": 0.7079552880933094,
+          "original_model": 0.5746018013180673,
+          "saved_market": 0.644729178800233
+        },
+        "live_market_quote": false,
+        "result_eligible_to_score_now": false,
+        "saved_market_observed_at_utc": "2026-12-18T18:54:58.805024+00:00",
+        "saved_market_provider": "DraftKings",
+        "scheduled_start_utc": "2026-12-19T17:00:00+00:00",
+        "shadow_forecast_sha256": "8a6ad75faf65a15def17da09da750848cc99fdd69b7b40ac81eefd31d776d0bc",
+        "source_forecast_sha256": "d4bb8454208ef4782702564255d49bf9910007d89136dd9eff8da1ef69c44718",
+        "source_generated_at_utc": "2026-12-18T18:54:58.987130+00:00"
+      },
+      {
+        "archived_forecast_recorded_at_utc": "2026-12-18T18:55:02.738498+00:00",
+        "away": "CGY",
+        "event_id": "401892962",
+        "game_id": "2026020568",
+        "home": "FLA",
+        "home_win_probabilities": {
+          "challenger": 0.6380337082342934,
+          "fixed_elo": 0.7054726459395982,
+          "original_model": 0.573568605632704,
+          "saved_market": 0.6750312469954812
+        },
+        "live_market_quote": false,
+        "result_eligible_to_score_now": false,
+        "saved_market_observed_at_utc": "2026-12-18T18:54:58.805024+00:00",
+        "saved_market_provider": "DraftKings",
+        "scheduled_start_utc": "2026-12-19T18:00:00+00:00",
+        "shadow_forecast_sha256": "39089d20532542247d9e1dcf47ef9b428e15346b174117a1b18f71f0c560ed45",
+        "source_forecast_sha256": "4a74eda9daf2b94bbeae9736b18ebfff4d57cd47db19e8ddcc6927505099c5d4",
+        "source_generated_at_utc": "2026-12-18T18:54:58.999016+00:00"
       }
     ],
     "probability_convention": "probability of home team winning including overtime or shootout",
     "quote_warning": "Market probability is a saved pregame quote from the original forecast, NOT current odds or a verified closing line.",
     "scope": "earliest_future_frozen_nhl_challenger_games",
     "selection": "scheduled_start_utc ascending, then game_id; never based on result or model confidence",
-    "shown": 8,
-    "total_future_enrolled": 8
+    "shown": 9,
+    "total_future_enrolled": 9
   },
   "version": "nhl-forward-challenger-shadow-v1"
 }
