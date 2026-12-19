@@ -2,7 +2,7 @@
 
 **NO BET — actual wagers $0.**
 
-Evidence through **2026-12-19T07:57:05.845074+00:00**; cohort began 2026-10-11T15:58:51.144676+00:00.
+Evidence through **2026-12-19T14:11:16.446858+00:00**; cohort began 2026-10-11T15:58:51.144676+00:00.
 
 | Coverage | Games |
 |---|---:|
@@ -23,7 +23,7 @@ Later archived pairs explain timing gaps; they are not retrospectively inserted 
 
 ## Next 24-hour pregame readiness
 
-As of retained evidence: 2026-12-19T07:57:05.845074+00:00. Ready: 9 / 9 observed games. Status: ready_as_of_snapshot.
+As of retained evidence: 2026-12-19T14:11:16.446858+00:00. Ready: 9 / 10 observed games. Status: attention.
 
 | Game | Matchup | Enrollment priced | Separate follow-up | Latest pair | Issues |
 |---|---|---|---|---|---|
@@ -36,6 +36,7 @@ As of retained evidence: 2026-12-19T07:57:05.845074+00:00. Ready: 9 / 9 observed
 | 2026020573 | MTL at MIN | True | False | True | None |
 | 2026020574 | DAL at WPG | True | False | True | None |
 | 2026020575 | SJS at VAN | True | False | True | None |
+| 2026020577 | OTT at CHI | False | False | False | forecast_not_enrolled, latest_scoreboard_event_missing_or_ambiguous |
 
 Latest audited capture only; source changes after retrieval are unknown. This does not certify future collection or wagering readiness.
 
@@ -535,10 +536,11 @@ Latest audited capture only; source changes after retrieval are unknown. This do
 | 2026020573 | MTL at MIN | 2026-12-20T00:00:00+00:00 | enrolled | — |
 | 2026020574 | DAL at WPG | 2026-12-20T00:00:00+00:00 | enrolled | — |
 | 2026020575 | SJS at VAN | 2026-12-20T03:00:00+00:00 | enrolled | — |
+| 2026020577 | OTT at CHI | 2026-12-20T13:00:00+00:00 | awaiting enrollment | Exact official/ESPN matchup and kickoff match required |
 
 ## Capture freshness
 
-Audited capture manifests: 261. Latest: `20261219T075704303954Z`.
+Audited capture manifests: 262. Latest: `20261219T141115075135Z`.
 
 | From (UTC) | To (UTC) | Hours between audited captures |
 |---|---|---:|
