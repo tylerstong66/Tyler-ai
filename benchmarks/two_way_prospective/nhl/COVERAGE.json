@@ -1,12 +1,12 @@
 {
   "NO_BET": true,
   "actual_wagers": 0,
-  "as_of_evidence_at": "2026-12-19T18:28:02.753903+00:00",
-  "capture_count": 263,
+  "as_of_evidence_at": "2026-12-19T22:09:28.210209+00:00",
+  "capture_count": 264,
   "cohort_started_at": "2026-10-11T15:58:51.144676+00:00",
   "completion_note": "Only manifests without an explicit incomplete state are audited; legacy manifests are retained.",
-  "decisive_market_paired": 480,
-  "enrollment_priced": 491,
+  "decisive_market_paired": 482,
+  "enrollment_priced": 493,
   "followup_quotes_separate_from_original_metrics": [],
   "games": [
     {
@@ -8208,7 +8208,7 @@
       "lead_hours": 21.700206295555557,
       "pregame_schedule_observations_in_window": 18,
       "recorded_at": "2026-12-18T22:47:59.257336+00:00",
-      "started_by_as_of": false,
+      "started_by_as_of": true,
       "status": "enrolled"
     },
     {
@@ -8223,7 +8223,7 @@
         "game_id": "2026020570"
       },
       "lead_hours": 21.8034072775,
-      "pregame_schedule_observations_in_window": 14,
+      "pregame_schedule_observations_in_window": 17,
       "recorded_at": "2026-12-19T02:11:47.733801+00:00",
       "started_by_as_of": false,
       "status": "enrolled"
@@ -8240,7 +8240,7 @@
         "game_id": "2026020571"
       },
       "lead_hours": 21.8034037475,
-      "pregame_schedule_observations_in_window": 14,
+      "pregame_schedule_observations_in_window": 17,
       "recorded_at": "2026-12-19T02:11:47.746509+00:00",
       "started_by_as_of": false,
       "status": "enrolled"
@@ -8257,7 +8257,7 @@
         "game_id": "2026020572"
       },
       "lead_hours": 21.803400390555556,
-      "pregame_schedule_observations_in_window": 14,
+      "pregame_schedule_observations_in_window": 17,
       "recorded_at": "2026-12-19T02:11:47.758594+00:00",
       "started_by_as_of": false,
       "status": "enrolled"
@@ -8274,7 +8274,7 @@
         "game_id": "2026020573"
       },
       "lead_hours": 21.803397048333334,
-      "pregame_schedule_observations_in_window": 14,
+      "pregame_schedule_observations_in_window": 17,
       "recorded_at": "2026-12-19T02:11:47.770626+00:00",
       "started_by_as_of": false,
       "status": "enrolled"
@@ -8291,7 +8291,7 @@
         "game_id": "2026020574"
       },
       "lead_hours": 21.803393719444447,
-      "pregame_schedule_observations_in_window": 14,
+      "pregame_schedule_observations_in_window": 17,
       "recorded_at": "2026-12-19T02:11:47.782610+00:00",
       "started_by_as_of": false,
       "status": "enrolled"
@@ -8308,7 +8308,7 @@
         "game_id": "2026020575"
       },
       "lead_hours": 19.0483717,
-      "pregame_schedule_observations_in_window": 10,
+      "pregame_schedule_observations_in_window": 13,
       "recorded_at": "2026-12-19T07:57:05.861880+00:00",
       "started_by_as_of": false,
       "status": "enrolled"
@@ -8321,13 +8321,11 @@
       "home": "BOS",
       "kickoff": "2026-12-20T18:00:00+00:00",
       "latest_saved_decision": {
-        "checked_at": "2026-12-19T18:28:02.757264+00:00",
-        "decision": "enrolled",
-        "game_id": "2026020576",
-        "priced": true
+        "decision": "already_enrolled",
+        "game_id": "2026020576"
       },
       "lead_hours": 23.532560740555557,
-      "pregame_schedule_observations_in_window": 4,
+      "pregame_schedule_observations_in_window": 8,
       "recorded_at": "2026-12-19T18:28:02.781334+00:00",
       "started_by_as_of": false,
       "status": "enrolled"
@@ -8342,19 +8340,57 @@
       "home": "CHI",
       "kickoff": "2026-12-20T13:00:00+00:00",
       "latest_saved_decision": {
-        "checked_at": "2026-12-19T18:28:02.757152+00:00",
+        "checked_at": "2026-12-19T22:09:28.211878+00:00",
         "decision": "excluded",
         "game_id": "2026020577",
         "reason": "Exact official/ESPN matchup and kickoff match required"
       },
       "lead_hours": null,
-      "pregame_schedule_observations_in_window": 8,
+      "pregame_schedule_observations_in_window": 12,
       "recorded_at": null,
       "started_by_as_of": false,
       "status": "awaiting_enrollment"
+    },
+    {
+      "away": "TBL",
+      "exclusion_reasons": [],
+      "first_observed_in_window": "2026-12-19T22:09:27.498256+00:00",
+      "game_id": "2026020578",
+      "home": "DET",
+      "kickoff": "2026-12-20T22:00:00+00:00",
+      "latest_saved_decision": {
+        "checked_at": "2026-12-19T22:09:28.211949+00:00",
+        "decision": "enrolled",
+        "game_id": "2026020578",
+        "priced": true
+      },
+      "lead_hours": 23.84215898111111,
+      "pregame_schedule_observations_in_window": 4,
+      "recorded_at": "2026-12-19T22:09:28.227668+00:00",
+      "started_by_as_of": false,
+      "status": "enrolled"
+    },
+    {
+      "away": "DAL",
+      "exclusion_reasons": [],
+      "first_observed_in_window": "2026-12-19T22:09:27.480734+00:00",
+      "game_id": "2026020580",
+      "home": "WPG",
+      "kickoff": "2026-12-20T22:00:00+00:00",
+      "latest_saved_decision": {
+        "checked_at": "2026-12-19T22:09:28.228254+00:00",
+        "decision": "enrolled",
+        "game_id": "2026020580",
+        "priced": true
+      },
+      "lead_hours": 23.842154528055556,
+      "pregame_schedule_observations_in_window": 4,
+      "recorded_at": "2026-12-19T22:09:28.243699+00:00",
+      "started_by_as_of": false,
+      "status": "enrolled"
     }
   ],
-  "input_digest": "3ee82fc673d40923c449da805c623a2fb14910855346d7418610e7657ad7507e",
+  "input_digest": "adfdf8c5e80f9ba5121ee9075331bf97471f04d72c6da950175f77368dd0d76d",
   "input_integrity": "verified",
   "largest_capture_intervals": [
     {
@@ -8383,8 +8419,8 @@
       "to": "2026-12-11T03:28:45.015744+00:00"
     }
   ],
-  "latest_attempted_capture": "20261219T182800822487Z",
-  "latest_capture": "20261219T182800822487Z",
+  "latest_attempted_capture": "20261219T220927286836Z",
+  "latest_capture": "20261219T220927286836Z",
   "latest_enrollment_decisions": [
     {
       "decision": "already_enrolled",
@@ -8631,191 +8667,191 @@
       "game_id": "2026020575"
     },
     {
-      "checked_at": "2026-12-19T18:28:02.757152+00:00",
+      "checked_at": "2026-12-19T22:09:28.211878+00:00",
       "decision": "excluded",
       "game_id": "2026020577",
       "reason": "Exact official/ESPN matchup and kickoff match required"
     },
     {
-      "checked_at": "2026-12-19T18:28:02.757264+00:00",
+      "decision": "already_enrolled",
+      "game_id": "2026020576"
+    },
+    {
+      "checked_at": "2026-12-19T22:09:28.211949+00:00",
       "decision": "enrolled",
-      "game_id": "2026020576",
+      "game_id": "2026020578",
       "priced": true
     },
     {
-      "checked_at": "2026-12-19T18:28:02.782386+00:00",
-      "decision": "outside_24h_window",
-      "game_id": "2026020578"
+      "checked_at": "2026-12-19T22:09:28.228254+00:00",
+      "decision": "enrolled",
+      "game_id": "2026020580",
+      "priced": true
     },
     {
-      "checked_at": "2026-12-19T18:28:02.782435+00:00",
-      "decision": "outside_24h_window",
-      "game_id": "2026020580"
-    },
-    {
-      "checked_at": "2026-12-19T18:28:02.782467+00:00",
+      "checked_at": "2026-12-19T22:09:28.244259+00:00",
       "decision": "outside_24h_window",
       "game_id": "2026020579"
     },
     {
-      "checked_at": "2026-12-19T18:28:02.782496+00:00",
+      "checked_at": "2026-12-19T22:09:28.244287+00:00",
       "decision": "outside_24h_window",
       "game_id": "2026020581"
     },
     {
-      "checked_at": "2026-12-19T18:28:02.782524+00:00",
+      "checked_at": "2026-12-19T22:09:28.244312+00:00",
       "decision": "outside_24h_window",
       "game_id": "2026020582"
     },
     {
-      "checked_at": "2026-12-19T18:28:02.782551+00:00",
+      "checked_at": "2026-12-19T22:09:28.244332+00:00",
       "decision": "outside_24h_window",
       "game_id": "2026020583"
     },
     {
-      "checked_at": "2026-12-19T18:28:02.782583+00:00",
+      "checked_at": "2026-12-19T22:09:28.244352+00:00",
       "decision": "outside_24h_window",
       "game_id": "2026020584"
     },
     {
-      "checked_at": "2026-12-19T18:28:02.782611+00:00",
+      "checked_at": "2026-12-19T22:09:28.244372+00:00",
       "decision": "outside_24h_window",
       "game_id": "2026020585"
     },
     {
-      "checked_at": "2026-12-19T18:28:02.782637+00:00",
+      "checked_at": "2026-12-19T22:09:28.244391+00:00",
       "decision": "outside_24h_window",
       "game_id": "2026020586"
     },
     {
-      "checked_at": "2026-12-19T18:28:02.782664+00:00",
+      "checked_at": "2026-12-19T22:09:28.244410+00:00",
       "decision": "outside_24h_window",
       "game_id": "2026020587"
     },
     {
-      "checked_at": "2026-12-19T18:28:02.782691+00:00",
+      "checked_at": "2026-12-19T22:09:28.244428+00:00",
       "decision": "outside_24h_window",
       "game_id": "2026020588"
     },
     {
-      "checked_at": "2026-12-19T18:28:02.782718+00:00",
+      "checked_at": "2026-12-19T22:09:28.244448+00:00",
       "decision": "outside_24h_window",
       "game_id": "2026020589"
     },
     {
-      "checked_at": "2026-12-19T18:28:02.782745+00:00",
+      "checked_at": "2026-12-19T22:09:28.244467+00:00",
       "decision": "outside_24h_window",
       "game_id": "2026020590"
     },
     {
-      "checked_at": "2026-12-19T18:28:02.782770+00:00",
+      "checked_at": "2026-12-19T22:09:28.244486+00:00",
       "decision": "outside_24h_window",
       "game_id": "2026020591"
     },
     {
-      "checked_at": "2026-12-19T18:28:02.782797+00:00",
+      "checked_at": "2026-12-19T22:09:28.244505+00:00",
       "decision": "outside_24h_window",
       "game_id": "2026020592"
     },
     {
-      "checked_at": "2026-12-19T18:28:02.782823+00:00",
+      "checked_at": "2026-12-19T22:09:28.244524+00:00",
       "decision": "outside_24h_window",
       "game_id": "2026020593"
     },
     {
-      "checked_at": "2026-12-19T18:28:02.782849+00:00",
+      "checked_at": "2026-12-19T22:09:28.244542+00:00",
       "decision": "outside_24h_window",
       "game_id": "2026020594"
     },
     {
-      "checked_at": "2026-12-19T18:28:02.782876+00:00",
+      "checked_at": "2026-12-19T22:09:28.244561+00:00",
       "decision": "outside_24h_window",
       "game_id": "2026020595"
     },
     {
-      "checked_at": "2026-12-19T18:28:02.782904+00:00",
+      "checked_at": "2026-12-19T22:09:28.244580+00:00",
       "decision": "outside_24h_window",
       "game_id": "2026020596"
     },
     {
-      "checked_at": "2026-12-19T18:28:02.782931+00:00",
+      "checked_at": "2026-12-19T22:09:28.244598+00:00",
       "decision": "outside_24h_window",
       "game_id": "2026020597"
     },
     {
-      "checked_at": "2026-12-19T18:28:02.782958+00:00",
+      "checked_at": "2026-12-19T22:09:28.244618+00:00",
       "decision": "outside_24h_window",
       "game_id": "2026020598"
     },
     {
-      "checked_at": "2026-12-19T18:28:02.782983+00:00",
+      "checked_at": "2026-12-19T22:09:28.244636+00:00",
       "decision": "outside_24h_window",
       "game_id": "2026020600"
     },
     {
-      "checked_at": "2026-12-19T18:28:02.783010+00:00",
+      "checked_at": "2026-12-19T22:09:28.244655+00:00",
       "decision": "outside_24h_window",
       "game_id": "2026020599"
     },
     {
-      "checked_at": "2026-12-19T18:28:02.783037+00:00",
+      "checked_at": "2026-12-19T22:09:28.244674+00:00",
       "decision": "outside_24h_window",
       "game_id": "2026020601"
     },
     {
-      "checked_at": "2026-12-19T18:28:02.783063+00:00",
+      "checked_at": "2026-12-19T22:09:28.244693+00:00",
       "decision": "outside_24h_window",
       "game_id": "2026020602"
     },
     {
-      "checked_at": "2026-12-19T18:28:02.783090+00:00",
+      "checked_at": "2026-12-19T22:09:28.244712+00:00",
       "decision": "outside_24h_window",
       "game_id": "2026020603"
     },
     {
-      "checked_at": "2026-12-19T18:28:02.783116+00:00",
+      "checked_at": "2026-12-19T22:09:28.244731+00:00",
       "decision": "outside_24h_window",
       "game_id": "2026020604"
     },
     {
-      "checked_at": "2026-12-19T18:28:02.783144+00:00",
+      "checked_at": "2026-12-19T22:09:28.244749+00:00",
       "decision": "outside_24h_window",
       "game_id": "2026020606"
     },
     {
-      "checked_at": "2026-12-19T18:28:02.783170+00:00",
+      "checked_at": "2026-12-19T22:09:28.244768+00:00",
       "decision": "outside_24h_window",
       "game_id": "2026020607"
     },
     {
-      "checked_at": "2026-12-19T18:28:02.783195+00:00",
+      "checked_at": "2026-12-19T22:09:28.244787+00:00",
       "decision": "outside_24h_window",
       "game_id": "2026020608"
     },
     {
-      "checked_at": "2026-12-19T18:28:02.783238+00:00",
+      "checked_at": "2026-12-19T22:09:28.244807+00:00",
       "decision": "outside_24h_window",
       "game_id": "2026020605"
     },
     {
-      "checked_at": "2026-12-19T18:28:02.783266+00:00",
+      "checked_at": "2026-12-19T22:09:28.244825+00:00",
       "decision": "outside_24h_window",
       "game_id": "2026020609"
     },
     {
-      "checked_at": "2026-12-19T18:28:02.783292+00:00",
+      "checked_at": "2026-12-19T22:09:28.244844+00:00",
       "decision": "outside_24h_window",
       "game_id": "2026020610"
     },
     {
-      "checked_at": "2026-12-19T18:28:02.783317+00:00",
+      "checked_at": "2026-12-19T22:09:28.244863+00:00",
       "decision": "outside_24h_window",
       "game_id": "2026020611"
     }
   ],
   "latest_official_daily_conflicts": [],
   "latest_official_schedule_complete": null,
-  "latest_official_schedule_observed_at": "2026-12-19T18:28:01.911283+00:00",
+  "latest_official_schedule_observed_at": "2026-12-19T22:09:28.022549+00:00",
   "limitation": "Coverage is limited to retained official schedule snapshots since each cohort began; it cannot prove that a source returned every game or recover uncaptured runs. Capture gaps are observed intervals, not proof of scheduler failure. Later archived pregame prices are evidence only: they never backfill saved forecasts or enrollment-time market metrics. New follow-up quotes must be recorded before start, remain separate, and are not added to existing scored comparisons. NO BET / actual wagers $0.",
   "market_gaps": [],
   "minimum_forecast_lead_hours": 4.973583106388889,
@@ -8864,22 +8900,8 @@
   "official_daily_conflicted_capture_count": 0,
   "pending": 11,
   "pregame_readiness": {
-    "as_of_evidence_at": "2026-12-19T18:28:02.753903+00:00",
+    "as_of_evidence_at": "2026-12-19T22:09:28.210209+00:00",
     "games": [
-      {
-        "away": "UTA",
-        "enrolled": true,
-        "enrollment_priced": true,
-        "game_id": "2026020569",
-        "home": "EDM",
-        "issues": [],
-        "kickoff": "2026-12-19T20:30:00+00:00",
-        "latest_scoreboard_observed_at": "2026-12-19T18:28:01.879916+00:00",
-        "latest_scoreboard_priced": true,
-        "ready": true,
-        "saved_vs_latest_official_start": null,
-        "separate_followup_recorded": false
-      },
       {
         "away": "TBL",
         "enrolled": true,
@@ -8888,7 +8910,7 @@
         "home": "TOR",
         "issues": [],
         "kickoff": "2026-12-20T00:00:00+00:00",
-        "latest_scoreboard_observed_at": "2026-12-19T18:28:01.879916+00:00",
+        "latest_scoreboard_observed_at": "2026-12-19T22:09:27.985511+00:00",
         "latest_scoreboard_priced": true,
         "ready": true,
         "saved_vs_latest_official_start": null,
@@ -8902,7 +8924,7 @@
         "home": "WSH",
         "issues": [],
         "kickoff": "2026-12-20T00:00:00+00:00",
-        "latest_scoreboard_observed_at": "2026-12-19T18:28:01.879916+00:00",
+        "latest_scoreboard_observed_at": "2026-12-19T22:09:27.985511+00:00",
         "latest_scoreboard_priced": true,
         "ready": true,
         "saved_vs_latest_official_start": null,
@@ -8916,7 +8938,7 @@
         "home": "CBJ",
         "issues": [],
         "kickoff": "2026-12-20T00:00:00+00:00",
-        "latest_scoreboard_observed_at": "2026-12-19T18:28:01.879916+00:00",
+        "latest_scoreboard_observed_at": "2026-12-19T22:09:27.985511+00:00",
         "latest_scoreboard_priced": true,
         "ready": true,
         "saved_vs_latest_official_start": null,
@@ -8930,7 +8952,7 @@
         "home": "MIN",
         "issues": [],
         "kickoff": "2026-12-20T00:00:00+00:00",
-        "latest_scoreboard_observed_at": "2026-12-19T18:28:01.879916+00:00",
+        "latest_scoreboard_observed_at": "2026-12-19T22:09:27.985511+00:00",
         "latest_scoreboard_priced": true,
         "ready": true,
         "saved_vs_latest_official_start": null,
@@ -8944,7 +8966,7 @@
         "home": "WPG",
         "issues": [],
         "kickoff": "2026-12-20T00:00:00+00:00",
-        "latest_scoreboard_observed_at": "2026-12-19T18:28:01.879916+00:00",
+        "latest_scoreboard_observed_at": "2026-12-19T22:09:27.985511+00:00",
         "latest_scoreboard_priced": true,
         "ready": true,
         "saved_vs_latest_official_start": null,
@@ -8958,7 +8980,7 @@
         "home": "VAN",
         "issues": [],
         "kickoff": "2026-12-20T03:00:00+00:00",
-        "latest_scoreboard_observed_at": "2026-12-19T18:28:01.879916+00:00",
+        "latest_scoreboard_observed_at": "2026-12-19T22:09:27.985511+00:00",
         "latest_scoreboard_priced": true,
         "ready": true,
         "saved_vs_latest_official_start": null,
@@ -8972,7 +8994,7 @@
         "home": "BOS",
         "issues": [],
         "kickoff": "2026-12-20T18:00:00+00:00",
-        "latest_scoreboard_observed_at": "2026-12-19T18:28:02.056324+00:00",
+        "latest_scoreboard_observed_at": "2026-12-19T22:09:28.089604+00:00",
         "latest_scoreboard_priced": true,
         "ready": true,
         "saved_vs_latest_official_start": null,
@@ -8994,16 +9016,44 @@
         "ready": false,
         "saved_vs_latest_official_start": null,
         "separate_followup_recorded": false
+      },
+      {
+        "away": "TBL",
+        "enrolled": true,
+        "enrollment_priced": true,
+        "game_id": "2026020578",
+        "home": "DET",
+        "issues": [],
+        "kickoff": "2026-12-20T22:00:00+00:00",
+        "latest_scoreboard_observed_at": "2026-12-19T22:09:28.089604+00:00",
+        "latest_scoreboard_priced": true,
+        "ready": true,
+        "saved_vs_latest_official_start": null,
+        "separate_followup_recorded": false
+      },
+      {
+        "away": "DAL",
+        "enrolled": true,
+        "enrollment_priced": true,
+        "game_id": "2026020580",
+        "home": "WPG",
+        "issues": [],
+        "kickoff": "2026-12-20T22:00:00+00:00",
+        "latest_scoreboard_observed_at": "2026-12-19T22:09:28.089604+00:00",
+        "latest_scoreboard_priced": true,
+        "ready": true,
+        "saved_vs_latest_official_start": null,
+        "separate_followup_recorded": false
       }
     ],
     "limitation": "Latest audited capture only; source changes after retrieval are unknown. This does not certify future collection or wagering readiness.",
-    "observed_games": 9,
-    "ready_games": 8,
+    "observed_games": 10,
+    "ready_games": 9,
     "status": "attention",
     "window_hours": 24
   },
   "report_version": "prospective-coverage-v1",
-  "saved": 491,
+  "saved": 493,
   "saved_collector_errors": [
     {
       "capture": "20261014T061239505192Z",
@@ -9134,6 +9184,11 @@
       "capture": "20261219T182800822487Z",
       "game_id": "2026020509",
       "reason": "NHL final start-time revision exceeds verification policy"
+    },
+    {
+      "capture": "20261219T220927286836Z",
+      "game_id": "2026020509",
+      "reason": "NHL final start-time revision exceeds verification policy"
     }
   ],
   "saved_exclusions": [
@@ -9191,6 +9246,11 @@
       "capture": "20261219T182800822487Z",
       "game_id": "2026020577",
       "reason": "Exact official/ESPN matchup and kickoff match required"
+    },
+    {
+      "capture": "20261219T220927286836Z",
+      "game_id": "2026020577",
+      "reason": "Exact official/ESPN matchup and kickoff match required"
     }
   ],
   "saved_failed_attempts": [
@@ -9200,10 +9260,10 @@
       "observed_at": "2026-11-30T01:25:32.984908+00:00"
     }
   ],
-  "settled": 480,
-  "settled_enrollment_priced": 480,
+  "settled": 482,
+  "settled_enrollment_priced": 482,
   "settled_ties_with_prices": 0,
   "sport": "NHL",
-  "started_schedule_games_enrolled": 483,
-  "started_schedule_games_in_scope": 485
+  "started_schedule_games_enrolled": 484,
+  "started_schedule_games_in_scope": 486
 }
