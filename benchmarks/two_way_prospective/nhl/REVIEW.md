@@ -81,8 +81,8 @@ Fixed five bins; the upper endpoint belongs to the next bin, except 100%. Wilson
 
 ## Collection evidence
 
-Latest saved manifest: benchmarks/two_way_prospective/nhl/captures/20261220T062035612871Z/manifest.json.
-Manifest completion field: True. Errors: [{"game_id": "2026020509", "reason": "NHL final start-time revision exceeds verification policy"}]. Exclusions: [{"game_id": "2026020577", "reason": "Exact official/ESPN matchup and kickoff match required"}].
+Latest saved manifest: benchmarks/two_way_prospective/nhl/captures/20261220T131951488871Z/manifest.json.
+Manifest completion field: True. Errors: [{"game_id": "2026020509", "reason": "NHL final start-time revision exceeds verification policy"}]. Exclusions: [].
 Optional availability errors: [].
 Newer saved collection failure: null.
 Manifest completion alone does not imply absence of per-game errors.
