@@ -1,8 +1,8 @@
 {
   "NO_BET": true,
   "actual_wagers": 0,
-  "as_of_evidence_at": "2026-12-20T00:58:17.726715+00:00",
-  "capture_count": 264,
+  "as_of_evidence_at": "2026-12-20T06:20:41.438595+00:00",
+  "capture_count": 265,
   "cohort_started_at": "2026-10-11T15:59:30.281973+00:00",
   "completion_note": "Only manifests without an explicit incomplete state are audited; legacy manifests are retained.",
   "decisive_market_paired": 7,
@@ -312,7 +312,7 @@
       "status": "enrolled"
     }
   ],
-  "input_digest": "b629ca3629fa7d3c9bbb384c49581dc042d32a03dcde780b8eef0f97af8e6f99",
+  "input_digest": "cc5fb737cf876b247a804de54b21214043ef281b633e1b5d6d40654bfeeb985d",
   "input_integrity": "verified",
   "largest_capture_intervals": [
     {
@@ -341,8 +341,8 @@
       "to": "2026-12-11T03:28:47.673646+00:00"
     }
   ],
-  "latest_attempted_capture": "20261220T005814822930Z",
-  "latest_capture": "20261220T005814822930Z",
+  "latest_attempted_capture": "20261220T062037322185Z",
+  "latest_capture": "20261220T062037322185Z",
   "latest_enrollment_decisions": [
     {
       "decision": "already_enrolled",
@@ -355,7 +355,7 @@
   ],
   "latest_official_daily_conflicts": [],
   "latest_official_schedule_complete": true,
-  "latest_official_schedule_observed_at": "2026-12-20T00:58:17.696042+00:00",
+  "latest_official_schedule_observed_at": "2026-12-20T06:20:41.376957+00:00",
   "limitation": "Coverage is limited to retained official schedule snapshots since each cohort began; it cannot prove that a source returned every game or recover uncaptured runs. Capture gaps are observed intervals, not proof of scheduler failure. Later archived pregame prices are evidence only: they never backfill saved forecasts or enrollment-time market metrics. New follow-up quotes must be recorded before start, remain separate, and are not added to existing scored comparisons. NO BET / actual wagers $0.",
   "market_gaps": [
     {
@@ -573,7 +573,7 @@
   "official_daily_conflicted_capture_count": 14,
   "pending": 3,
   "pregame_readiness": {
-    "as_of_evidence_at": "2026-12-20T00:58:17.726715+00:00",
+    "as_of_evidence_at": "2026-12-20T06:20:41.438595+00:00",
     "games": [],
     "limitation": "Latest audited capture only; source changes after retrieval are unknown. This does not certify future collection or wagering readiness.",
     "observed_games": 0,
@@ -1827,6 +1827,11 @@
     },
     {
       "capture": "20261220T005814822930Z",
+      "game_id": "849816",
+      "reason": "Final identity differs from saved forecast"
+    },
+    {
+      "capture": "20261220T062037322185Z",
       "game_id": "849816",
       "reason": "Final identity differs from saved forecast"
     }
