@@ -5,7 +5,7 @@
 | Cohort | Saved | Settled | Market-paired | Observed missing started games | Upcoming ready / observed | Report |
 |---|---:|---:|---:|---:|---|---|
 | NFL | 100 | 100 | 99 | 12 | 0 / 1 (attention) | [Audit](../nfl_prospective_v2/COVERAGE.md) |
-| NHL | 493 | 482 | 482 | 2 | 9 / 10 (attention) | [Audit](nhl/COVERAGE.md) |
+| NHL | 497 | 483 | 483 | 2 | 8 / 9 (attention) | [Audit](nhl/COVERAGE.md) |
 | MLB | 15 | 12 | 7 | 2 | 0 / 0 (no_upcoming_games_observed) | [Audit](mlb/COVERAGE.md) |
 
 Upcoming checks cover the next 24 hours as of each report's retained evidence timestamp; they do not certify live source availability or wagering readiness.
