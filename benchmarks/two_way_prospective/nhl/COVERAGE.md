@@ -2,15 +2,15 @@
 
 **NO BET — actual wagers $0.**
 
-Evidence through **2026-12-20T18:23:11.068144+00:00**; cohort began 2026-10-11T15:58:51.144676+00:00.
+Evidence through **2026-12-20T22:24:06.789318+00:00**; cohort began 2026-10-11T15:58:51.144676+00:00.
 
 | Coverage | Games |
 |---|---:|
-| Recorded / settled / pending | 498 / 489 / 9 |
-| Started games in retained official schedules / enrolled | 494 / 491 |
+| Recorded / settled / pending | 499 / 490 / 9 |
+| Started games in retained official schedules / enrolled | 496 / 493 |
 | Observed missing started games | 3 |
-| Enrollment-time priced forecasts | 498 / 498 |
-| Settled with enrollment prices / decisive market-paired | 489 / 489 |
+| Enrollment-time priced forecasts | 499 / 499 |
+| Settled with enrollment prices / decisive market-paired | 490 / 490 |
 | Separate later quotes recorded prospectively | 0 |
 
 ## Missing enrollment-time prices
@@ -23,17 +23,16 @@ Later archived pairs explain timing gaps; they are not retrospectively inserted 
 
 ## Next 24-hour pregame readiness
 
-As of retained evidence: 2026-12-20T18:23:11.068144+00:00. Ready: 7 / 7 observed games. Status: ready_as_of_snapshot.
+As of retained evidence: 2026-12-20T22:24:06.789318+00:00. Ready: 6 / 6 observed games. Status: ready_as_of_snapshot.
 
 | Game | Matchup | Enrollment priced | Separate follow-up | Latest pair | Issues |
 |---|---|---|---|---|---|
-| 2026020578 | TBL at DET | True | False | True | None |
 | 2026020579 | LAK at BUF | True | False | True | None |
-| 2026020580 | DAL at WPG | True | False | True | None |
 | 2026020581 | NSH at NJD | True | False | True | None |
 | 2026020582 | NYR at NYI | True | False | True | None |
 | 2026020583 | ANA at EDM | True | False | True | None |
 | 2026020584 | SEA at COL | True | False | True | None |
+| 2026020585 | WSH at TOR | True | False | True | None |
 
 Latest audited capture only; source changes after retrieval are unknown. This does not certify future collection or wagering readiness.
 
@@ -542,10 +541,11 @@ Latest audited capture only; source changes after retrieval are unknown. This do
 | 2026020582 | NYR at NYI | 2026-12-21T00:00:00+00:00 | enrolled | — |
 | 2026020583 | ANA at EDM | 2026-12-21T00:00:00+00:00 | enrolled | — |
 | 2026020584 | SEA at COL | 2026-12-21T01:00:00+00:00 | enrolled | — |
+| 2026020585 | WSH at TOR | 2026-12-21T19:00:00+00:00 | enrolled | — |
 
 ## Capture freshness
 
-Audited capture manifests: 268. Latest: `20261220T182310519271Z`.
+Audited capture manifests: 269. Latest: `20261220T222405831684Z`.
 
 | From (UTC) | To (UTC) | Hours between audited captures |
 |---|---|---:|
