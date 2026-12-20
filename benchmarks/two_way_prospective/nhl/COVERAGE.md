@@ -2,13 +2,13 @@
 
 **NO BET — actual wagers $0.**
 
-Evidence through **2026-12-20T13:19:53.065802+00:00**; cohort began 2026-10-11T15:58:51.144676+00:00.
+Evidence through **2026-12-20T18:23:11.068144+00:00**; cohort began 2026-10-11T15:58:51.144676+00:00.
 
 | Coverage | Games |
 |---|---:|
 | Recorded / settled / pending | 498 / 489 / 9 |
-| Started games in retained official schedules / enrolled | 493 / 490 |
-| Observed missing started games | 2 |
+| Started games in retained official schedules / enrolled | 494 / 491 |
+| Observed missing started games | 3 |
 | Enrollment-time priced forecasts | 498 / 498 |
 | Settled with enrollment prices / decisive market-paired | 489 / 489 |
 | Separate later quotes recorded prospectively | 0 |
@@ -23,11 +23,10 @@ Later archived pairs explain timing gaps; they are not retrospectively inserted 
 
 ## Next 24-hour pregame readiness
 
-As of retained evidence: 2026-12-20T13:19:53.065802+00:00. Ready: 8 / 8 observed games. Status: ready_as_of_snapshot.
+As of retained evidence: 2026-12-20T18:23:11.068144+00:00. Ready: 7 / 7 observed games. Status: ready_as_of_snapshot.
 
 | Game | Matchup | Enrollment priced | Separate follow-up | Latest pair | Issues |
 |---|---|---|---|---|---|
-| 2026020576 | PHI at BOS | True | False | True | None |
 | 2026020578 | TBL at DET | True | False | True | None |
 | 2026020579 | LAK at BUF | True | False | True | None |
 | 2026020580 | DAL at WPG | True | False | True | None |
@@ -535,7 +534,7 @@ Latest audited capture only; source changes after retrieval are unknown. This do
 | 2026020574 | DAL at WPG | 2026-12-20T00:00:00+00:00 | enrolled | — |
 | 2026020575 | SJS at VAN | 2026-12-20T03:00:00+00:00 | enrolled | — |
 | 2026020576 | PHI at BOS | 2026-12-20T18:00:00+00:00 | enrolled | — |
-| 2026020577 | OTT at CHI | 2026-12-20T13:00:00+00:00 | unverified or not normally scheduled | Exact official/ESPN matchup and kickoff match required |
+| 2026020577 | OTT at CHI | 2026-12-20T13:00:00+00:00 | missed despite pregame schedule observation | Exact official/ESPN matchup and kickoff match required |
 | 2026020578 | TBL at DET | 2026-12-20T22:00:00+00:00 | enrolled | — |
 | 2026020579 | LAK at BUF | 2026-12-20T23:00:00+00:00 | enrolled | — |
 | 2026020580 | DAL at WPG | 2026-12-20T22:00:00+00:00 | enrolled | — |
@@ -546,7 +545,7 @@ Latest audited capture only; source changes after retrieval are unknown. This do
 
 ## Capture freshness
 
-Audited capture manifests: 267. Latest: `20261220T131951488871Z`.
+Audited capture manifests: 268. Latest: `20261220T182310519271Z`.
 
 | From (UTC) | To (UTC) | Hours between audited captures |
 |---|---|---:|
