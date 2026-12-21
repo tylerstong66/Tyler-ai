@@ -2,15 +2,15 @@
 
 **NO BET — actual wagers $0.**
 
-Evidence through **2026-12-20T22:24:06.789318+00:00**; cohort began 2026-10-11T15:58:51.144676+00:00.
+Evidence through **2026-12-21T02:05:59.708045+00:00**; cohort began 2026-10-11T15:58:51.144676+00:00.
 
 | Coverage | Games |
 |---|---:|
-| Recorded / settled / pending | 499 / 490 / 9 |
-| Started games in retained official schedules / enrolled | 496 / 493 |
+| Recorded / settled / pending | 502 / 493 / 9 |
+| Started games in retained official schedules / enrolled | 501 / 498 |
 | Observed missing started games | 3 |
-| Enrollment-time priced forecasts | 499 / 499 |
-| Settled with enrollment prices / decisive market-paired | 490 / 490 |
+| Enrollment-time priced forecasts | 502 / 502 |
+| Settled with enrollment prices / decisive market-paired | 493 / 493 |
 | Separate later quotes recorded prospectively | 0 |
 
 ## Missing enrollment-time prices
@@ -23,16 +23,14 @@ Later archived pairs explain timing gaps; they are not retrospectively inserted 
 
 ## Next 24-hour pregame readiness
 
-As of retained evidence: 2026-12-20T22:24:06.789318+00:00. Ready: 6 / 6 observed games. Status: ready_as_of_snapshot.
+As of retained evidence: 2026-12-21T02:05:59.708045+00:00. Ready: 4 / 4 observed games. Status: ready_as_of_snapshot.
 
 | Game | Matchup | Enrollment priced | Separate follow-up | Latest pair | Issues |
 |---|---|---|---|---|---|
-| 2026020579 | LAK at BUF | True | False | True | None |
-| 2026020581 | NSH at NJD | True | False | True | None |
-| 2026020582 | NYR at NYI | True | False | True | None |
-| 2026020583 | ANA at EDM | True | False | True | None |
-| 2026020584 | SEA at COL | True | False | True | None |
 | 2026020585 | WSH at TOR | True | False | True | None |
+| 2026020586 | STL at FLA | True | False | True | None |
+| 2026020587 | CBJ at PHI | True | False | True | None |
+| 2026020588 | UTA at VAN | True | False | True | None |
 
 Latest audited capture only; source changes after retrieval are unknown. This does not certify future collection or wagering readiness.
 
@@ -542,10 +540,13 @@ Latest audited capture only; source changes after retrieval are unknown. This do
 | 2026020583 | ANA at EDM | 2026-12-21T00:00:00+00:00 | enrolled | — |
 | 2026020584 | SEA at COL | 2026-12-21T01:00:00+00:00 | enrolled | — |
 | 2026020585 | WSH at TOR | 2026-12-21T19:00:00+00:00 | enrolled | — |
+| 2026020586 | STL at FLA | 2026-12-22T00:00:00+00:00 | enrolled | — |
+| 2026020587 | CBJ at PHI | 2026-12-22T00:00:00+00:00 | enrolled | — |
+| 2026020588 | UTA at VAN | 2026-12-22T02:00:00+00:00 | enrolled | — |
 
 ## Capture freshness
 
-Audited capture manifests: 269. Latest: `20261220T222405831684Z`.
+Audited capture manifests: 270. Latest: `20261221T020558666689Z`.
 
 | From (UTC) | To (UTC) | Hours between audited captures |
 |---|---|---:|
