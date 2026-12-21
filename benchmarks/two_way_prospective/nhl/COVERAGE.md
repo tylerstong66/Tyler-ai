@@ -2,15 +2,15 @@
 
 **NO BET — actual wagers $0.**
 
-Evidence through **2026-12-21T02:05:59.708045+00:00**; cohort began 2026-10-11T15:58:51.144676+00:00.
+Evidence through **2026-12-21T08:55:05.496357+00:00**; cohort began 2026-10-11T15:58:51.144676+00:00.
 
 | Coverage | Games |
 |---|---:|
-| Recorded / settled / pending | 502 / 493 / 9 |
+| Recorded / settled / pending | 503 / 497 / 6 |
 | Started games in retained official schedules / enrolled | 501 / 498 |
 | Observed missing started games | 3 |
-| Enrollment-time priced forecasts | 502 / 502 |
-| Settled with enrollment prices / decisive market-paired | 493 / 493 |
+| Enrollment-time priced forecasts | 503 / 503 |
+| Settled with enrollment prices / decisive market-paired | 497 / 497 |
 | Separate later quotes recorded prospectively | 0 |
 
 ## Missing enrollment-time prices
@@ -23,7 +23,7 @@ Later archived pairs explain timing gaps; they are not retrospectively inserted 
 
 ## Next 24-hour pregame readiness
 
-As of retained evidence: 2026-12-21T02:05:59.708045+00:00. Ready: 4 / 4 observed games. Status: ready_as_of_snapshot.
+As of retained evidence: 2026-12-21T08:55:05.496357+00:00. Ready: 5 / 5 observed games. Status: ready_as_of_snapshot.
 
 | Game | Matchup | Enrollment priced | Separate follow-up | Latest pair | Issues |
 |---|---|---|---|---|---|
@@ -31,6 +31,7 @@ As of retained evidence: 2026-12-21T02:05:59.708045+00:00. Ready: 4 / 4 observed
 | 2026020586 | STL at FLA | True | False | True | None |
 | 2026020587 | CBJ at PHI | True | False | True | None |
 | 2026020588 | UTA at VAN | True | False | True | None |
+| 2026020589 | CAR at VGK | True | False | True | None |
 
 Latest audited capture only; source changes after retrieval are unknown. This does not certify future collection or wagering readiness.
 
@@ -543,10 +544,11 @@ Latest audited capture only; source changes after retrieval are unknown. This do
 | 2026020586 | STL at FLA | 2026-12-22T00:00:00+00:00 | enrolled | — |
 | 2026020587 | CBJ at PHI | 2026-12-22T00:00:00+00:00 | enrolled | — |
 | 2026020588 | UTA at VAN | 2026-12-22T02:00:00+00:00 | enrolled | — |
+| 2026020589 | CAR at VGK | 2026-12-22T03:00:00+00:00 | enrolled | — |
 
 ## Capture freshness
 
-Audited capture manifests: 270. Latest: `20261221T020558666689Z`.
+Audited capture manifests: 271. Latest: `20261221T085504600626Z`.
 
 | From (UTC) | To (UTC) | Hours between audited captures |
 |---|---|---:|
