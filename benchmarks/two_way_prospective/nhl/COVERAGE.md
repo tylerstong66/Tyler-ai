@@ -2,15 +2,15 @@
 
 **NO BET — actual wagers $0.**
 
-Evidence through **2026-12-22T01:26:07.061854+00:00**; cohort began 2026-10-11T15:58:51.144676+00:00.
+Evidence through **2026-12-22T08:54:48.177902+00:00**; cohort began 2026-10-11T15:58:51.144676+00:00.
 
 | Coverage | Games |
 |---|---:|
-| Recorded / settled / pending | 512 / 498 / 14 |
-| Started games in retained official schedules / enrolled | 504 / 501 |
+| Recorded / settled / pending | 514 / 502 / 12 |
+| Started games in retained official schedules / enrolled | 506 / 503 |
 | Observed missing started games | 3 |
-| Enrollment-time priced forecasts | 512 / 512 |
-| Settled with enrollment prices / decisive market-paired | 498 / 498 |
+| Enrollment-time priced forecasts | 514 / 514 |
+| Settled with enrollment prices / decisive market-paired | 502 / 502 |
 | Separate later quotes recorded prospectively | 0 |
 
 ## Missing enrollment-time prices
@@ -23,12 +23,10 @@ Later archived pairs explain timing gaps; they are not retrospectively inserted 
 
 ## Next 24-hour pregame readiness
 
-As of retained evidence: 2026-12-22T01:26:07.061854+00:00. Ready: 11 / 11 observed games. Status: ready_as_of_snapshot.
+As of retained evidence: 2026-12-22T08:54:48.177902+00:00. Ready: 11 / 11 observed games. Status: ready_as_of_snapshot.
 
 | Game | Matchup | Enrollment priced | Separate follow-up | Latest pair | Issues |
 |---|---|---|---|---|---|
-| 2026020588 | UTA at VAN | True | False | True | None |
-| 2026020589 | CAR at VGK | True | False | True | None |
 | 2026020590 | STL at TBL | True | False | True | None |
 | 2026020591 | BOS at NYI | True | False | True | None |
 | 2026020592 | NJD at NYR | True | False | True | None |
@@ -38,6 +36,8 @@ As of retained evidence: 2026-12-22T01:26:07.061854+00:00. Ready: 11 / 11 observ
 | 2026020596 | WPG at NSH | True | False | True | None |
 | 2026020597 | CGY at DAL | True | False | True | None |
 | 2026020598 | LAK at MIN | True | False | True | None |
+| 2026020599 | SJS at SEA | True | False | True | None |
+| 2026020600 | VGK at ANA | True | False | True | None |
 
 Latest audited capture only; source changes after retrieval are unknown. This does not certify future collection or wagering readiness.
 
@@ -560,10 +560,12 @@ Latest audited capture only; source changes after retrieval are unknown. This do
 | 2026020596 | WPG at NSH | 2026-12-23T01:00:00+00:00 | enrolled | — |
 | 2026020597 | CGY at DAL | 2026-12-23T01:00:00+00:00 | enrolled | — |
 | 2026020598 | LAK at MIN | 2026-12-23T01:00:00+00:00 | enrolled | — |
+| 2026020599 | SJS at SEA | 2026-12-23T02:40:00+00:00 | enrolled | — |
+| 2026020600 | VGK at ANA | 2026-12-23T02:30:00+00:00 | enrolled | — |
 
 ## Capture freshness
 
-Audited capture manifests: 273. Latest: `20261222T012604450858Z`.
+Audited capture manifests: 274. Latest: `20261222T085446111451Z`.
 
 | From (UTC) | To (UTC) | Hours between audited captures |
 |---|---|---:|

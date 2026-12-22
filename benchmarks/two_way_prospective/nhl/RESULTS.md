@@ -1,6 +1,6 @@
 # Tyler NHL prospective paper test
 
-Recorded: **512** · Settled: **498** · Pending: **14**
+Recorded: **514** · Settled: **502** · Pending: **12**
 
 **NO BET — actual wagers $0.**
 
@@ -8,9 +8,9 @@ Frozen team-Elo logistic model versus fixed Elo and timestamped market odds. No 
 
 | Model | Paired games | Brier | Log loss | Accuracy |
 |---|---:|---:|---:|---:|
-| model | 498 | 0.4850 | 0.6781 | 58.0% |
-| fixed_elo | 498 | 0.4829 | 0.6764 | 57.4% |
-| market | 498 | 0.4659 | 0.6581 | 59.8% |
+| model | 502 | 0.4860 | 0.6790 | 57.6% |
+| fixed_elo | 502 | 0.4855 | 0.6791 | 57.0% |
+| market | 502 | 0.4682 | 0.6604 | 59.6% |
 
 | Game | Start (Eastern) | Model pick | Win probability |
 |---|---|---|---:|
@@ -526,6 +526,8 @@ Frozen team-Elo logistic model versus fixed Elo and timestamped market odds. No 
 | WPG at NSH | Dec 22 08:00 PM | NSH | 53.7% |
 | CGY at DAL | Dec 22 08:00 PM | DAL | 58.6% |
 | LAK at MIN | Dec 22 08:00 PM | MIN | 58.3% |
+| VGK at ANA | Dec 22 09:30 PM | VGK | 50.1% |
+| SJS at SEA | Dec 22 09:40 PM | SJS | 50.3% |
 
 All eligible regular-season and playoff games are enrolled before start, including games without odds (unpriced games are excluded only from paired market metrics). First review after 100 settled games; enrollment continues. Unknown starters/lineups stay unknown. Delays or source conflicts can leave coverage gaps. These are experimental forecasts, not betting recommendations.
 
