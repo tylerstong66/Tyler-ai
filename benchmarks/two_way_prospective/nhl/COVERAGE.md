@@ -2,12 +2,12 @@
 
 **NO BET — actual wagers $0.**
 
-Evidence through **2026-12-22T21:58:06.457011+00:00**; cohort began 2026-10-11T15:58:51.144676+00:00.
+Evidence through **2026-12-23T02:21:01.660196+00:00**; cohort began 2026-10-11T15:58:51.144676+00:00.
 
 | Coverage | Games |
 |---|---:|
 | Recorded / settled / pending | 514 / 502 / 12 |
-| Started games in retained official schedules / enrolled | 506 / 503 |
+| Started games in retained official schedules / enrolled | 515 / 512 |
 | Observed missing started games | 3 |
 | Enrollment-time priced forecasts | 514 / 514 |
 | Settled with enrollment prices / decisive market-paired | 502 / 502 |
@@ -23,19 +23,10 @@ Later archived pairs explain timing gaps; they are not retrospectively inserted 
 
 ## Next 24-hour pregame readiness
 
-As of retained evidence: 2026-12-22T21:58:06.457011+00:00. Ready: 11 / 11 observed games. Status: ready_as_of_snapshot.
+As of retained evidence: 2026-12-23T02:21:01.660196+00:00. Ready: 2 / 2 observed games. Status: ready_as_of_snapshot.
 
 | Game | Matchup | Enrollment priced | Separate follow-up | Latest pair | Issues |
 |---|---|---|---|---|---|
-| 2026020590 | STL at TBL | True | False | True | None |
-| 2026020591 | BOS at NYI | True | False | True | None |
-| 2026020592 | NJD at NYR | True | False | True | None |
-| 2026020593 | BUF at PIT | True | False | True | None |
-| 2026020594 | MTL at CBJ | True | False | True | None |
-| 2026020595 | TOR at DET | True | False | True | None |
-| 2026020596 | WPG at NSH | True | False | True | None |
-| 2026020597 | CGY at DAL | True | False | True | None |
-| 2026020598 | LAK at MIN | True | False | True | None |
 | 2026020599 | SJS at SEA | True | False | True | None |
 | 2026020600 | VGK at ANA | True | False | True | None |
 
@@ -565,7 +556,7 @@ Latest audited capture only; source changes after retrieval are unknown. This do
 
 ## Capture freshness
 
-Audited capture manifests: 276. Latest: `20261222T215805717783Z`.
+Audited capture manifests: 277. Latest: `20261223T022058778528Z`.
 
 | From (UTC) | To (UTC) | Hours between audited captures |
 |---|---|---:|
