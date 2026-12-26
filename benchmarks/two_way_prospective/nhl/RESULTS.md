@@ -1,6 +1,6 @@
 # Tyler NHL prospective paper test
 
-Recorded: **514** · Settled: **513** · Pending: **1**
+Recorded: **525** · Settled: **513** · Pending: **12**
 
 **NO BET — actual wagers $0.**
 
@@ -528,6 +528,17 @@ Frozen team-Elo logistic model versus fixed Elo and timestamped market odds. No 
 | LAK at MIN | Dec 22 08:00 PM | MIN | 58.3% |
 | VGK at ANA | Dec 22 09:30 PM | VGK | 50.1% |
 | SJS at SEA | Dec 22 09:40 PM | SJS | 50.3% |
+| TBL at FLA | Dec 26 06:00 PM | FLA | 53.1% |
+| NYI at BOS | Dec 26 07:00 PM | BOS | 51.8% |
+| NJD at BUF | Dec 26 07:00 PM | NJD | 50.3% |
+| TOR at MTL | Dec 26 07:00 PM | MTL | 59.1% |
+| PIT at CAR | Dec 26 07:00 PM | CAR | 62.4% |
+| DET at NSH | Dec 26 07:00 PM | NSH | 56.2% |
+| WPG at MIN | Dec 26 07:00 PM | MIN | 54.4% |
+| CBJ at WSH | Dec 26 08:00 PM | WSH | 53.4% |
+| VAN at CGY | Dec 26 10:00 PM | CGY | 57.4% |
+| UTA at LAK | Dec 26 10:00 PM | UTA | 50.3% |
+| VGK at SJS | Dec 26 10:00 PM | SJS | 51.0% |
 
 All eligible regular-season and playoff games are enrolled before start, including games without odds (unpriced games are excluded only from paired market metrics). First review after 100 settled games; enrollment continues. Unknown starters/lineups stay unknown. Delays or source conflicts can leave coverage gaps. These are experimental forecasts, not betting recommendations.
 

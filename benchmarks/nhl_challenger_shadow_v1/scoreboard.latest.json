@@ -279,9 +279,9 @@
       "uncertainty_status": "available_descriptive"
     }
   },
-  "as_of_utc": "2026-12-25T22:55:57.139407+00:00",
+  "as_of_utc": "2026-12-26T03:01:13.950237+00:00",
   "candidate": "ridge_recipe",
-  "enrolled": 477,
+  "enrolled": 488,
   "first_100_enrolled": {
     "preserved_checkpoint": {
       "checkpoint_sha256": "28eb5d6562aa3072ef84202cb1b6fd279174a01e8d8fe267e123b07cff9fca0d",
@@ -296,9 +296,9 @@
     "status": "ready_for_human_review",
     "target": 100
   },
-  "input_digest": "5445d0e935b9658926ce8eeab438a0bcff6f7c3f8007781a33041d1accfbc9ce",
+  "input_digest": "678e1df9e809d9a5171c9ed429df5f120db59a1e15db10c938c1390bcd95c4ac",
   "limitation": "Research only; all results are descriptive. No candidate selection, model promotion, bets, odds backfills or claims of an edge.",
-  "newly_enrolled": 0,
+  "newly_enrolled": 11,
   "paired_challenger_minus_baseline": {
     "fixed_elo": {
       "blocks": 65,
@@ -385,7 +385,7 @@
       "uncertainty_status": "available_descriptive"
     }
   },
-  "pending": 1,
+  "pending": 12,
   "promotion_allowed": false,
   "recent_verified_game_casebook": {
     "NO_BET": true,
@@ -2269,10 +2269,10 @@
   "scored": 476,
   "selection_warning": "2025 retrospective model selection was not blind; only post-activation NHL shadow games are prospective.",
   "source_enrollment_coverage": {
-    "eligible_saved_primary_forecasts_since_activation": 477,
+    "eligible_saved_primary_forecasts_since_activation": 488,
     "missed_started_source_forecasts": [],
     "note": "Only hash-verified saved primary forecasts; no upstream schedule completeness claim or retrospective repair.",
-    "shadow_enrolled": 477,
+    "shadow_enrolled": 488,
     "unseen_official_schedule_not_measured": true
   },
   "source_report": "benchmarks/two_way_challenger_v1/nhl_report.json",
@@ -2280,13 +2280,245 @@
   "upcoming_pregame_comparisons": {
     "NO_BET": true,
     "actual_wagers": 0,
-    "games": [],
+    "games": [
+      {
+        "archived_forecast_recorded_at_utc": "2026-12-26T03:01:13.950237+00:00",
+        "away": "TBL",
+        "event_id": "401892994",
+        "game_id": "2026020601",
+        "home": "FLA",
+        "home_win_probabilities": {
+          "challenger": 0.5761759203761383,
+          "fixed_elo": 0.5948129098942515,
+          "original_model": 0.530887160871358,
+          "saved_market": 0.5324675324675325
+        },
+        "live_market_quote": false,
+        "result_eligible_to_score_now": false,
+        "saved_market_observed_at_utc": "2026-12-26T03:01:10.039718+00:00",
+        "saved_market_provider": "DraftKings",
+        "scheduled_start_utc": "2026-12-26T23:00:00+00:00",
+        "shadow_forecast_sha256": "e8819d993561d72f35e0d41db7108b28eb5bde4b66ff096c93f0bf91869e0123",
+        "source_forecast_sha256": "0dcf2b77f74053755a0c2eacd79e07d23131136b23d31b38fd1f68e95a156437",
+        "source_generated_at_utc": "2026-12-26T03:01:10.584261+00:00"
+      },
+      {
+        "archived_forecast_recorded_at_utc": "2026-12-26T03:01:13.950237+00:00",
+        "away": "NYI",
+        "event_id": "401892995",
+        "game_id": "2026020602",
+        "home": "BOS",
+        "home_win_probabilities": {
+          "challenger": 0.5567884306161243,
+          "fixed_elo": 0.5584988064977855,
+          "original_model": 0.5177933319529451,
+          "saved_market": 0.5324675324675325
+        },
+        "live_market_quote": false,
+        "result_eligible_to_score_now": false,
+        "saved_market_observed_at_utc": "2026-12-26T03:01:10.039718+00:00",
+        "saved_market_provider": "DraftKings",
+        "scheduled_start_utc": "2026-12-27T00:00:00+00:00",
+        "shadow_forecast_sha256": "956c5b6f7eceb00c7afb9305d002dd2ef485584556af5bad6ac985e62ed817a9",
+        "source_forecast_sha256": "8e8eeb18e764b3e95accb7123b5e4a243f2b4d058a57b19911de76c4114f111e",
+        "source_generated_at_utc": "2026-12-26T03:01:10.597218+00:00"
+      },
+      {
+        "archived_forecast_recorded_at_utc": "2026-12-26T03:01:13.950237+00:00",
+        "away": "NJD",
+        "event_id": "401892996",
+        "game_id": "2026020603",
+        "home": "BUF",
+        "home_win_probabilities": {
+          "challenger": 0.5256031995715682,
+          "fixed_elo": 0.4995648140367238,
+          "original_model": 0.4969152725762162,
+          "saved_market": 0.43650793650793646
+        },
+        "live_market_quote": false,
+        "result_eligible_to_score_now": false,
+        "saved_market_observed_at_utc": "2026-12-26T03:01:10.039718+00:00",
+        "saved_market_provider": "DraftKings",
+        "scheduled_start_utc": "2026-12-27T00:00:00+00:00",
+        "shadow_forecast_sha256": "379fec0cdc2ec80d14c8cdbca46461b6e5850b1a76212f0fac17d08161fd864c",
+        "source_forecast_sha256": "b1fa9d523cfdcd3b08a8e18cc97ac9b5bdf308645e93b164642696ebcb4310c1",
+        "source_generated_at_utc": "2026-12-26T03:01:10.609979+00:00"
+      },
+      {
+        "archived_forecast_recorded_at_utc": "2026-12-26T03:01:13.950237+00:00",
+        "away": "TOR",
+        "event_id": "401892997",
+        "game_id": "2026020604",
+        "home": "MTL",
+        "home_win_probabilities": {
+          "challenger": 0.6628834251895797,
+          "fixed_elo": 0.7464134522249442,
+          "original_model": 0.5912478133822182,
+          "saved_market": 0.6309403437815976
+        },
+        "live_market_quote": false,
+        "result_eligible_to_score_now": false,
+        "saved_market_observed_at_utc": "2026-12-26T03:01:10.039718+00:00",
+        "saved_market_provider": "DraftKings",
+        "scheduled_start_utc": "2026-12-27T00:00:00+00:00",
+        "shadow_forecast_sha256": "68fcd1d6f37ca0794cd32ad4685d9ace0893248632e5dc0be23b1c99d7d4c742",
+        "source_forecast_sha256": "eef6754f6386694ef08fa42730d8dfc1cdcad35b2b5693d204da64c9f5ff47a0",
+        "source_generated_at_utc": "2026-12-26T03:01:10.622620+00:00"
+      },
+      {
+        "archived_forecast_recorded_at_utc": "2026-12-26T03:01:13.950237+00:00",
+        "away": "PIT",
+        "event_id": "401892999",
+        "game_id": "2026020606",
+        "home": "CAR",
+        "home_win_probabilities": {
+          "challenger": 0.7071009290183365,
+          "fixed_elo": 0.8124961633352258,
+          "original_model": 0.623764818388153,
+          "saved_market": 0.7440690150970525
+        },
+        "live_market_quote": false,
+        "result_eligible_to_score_now": false,
+        "saved_market_observed_at_utc": "2026-12-26T03:01:10.039718+00:00",
+        "saved_market_provider": "DraftKings",
+        "scheduled_start_utc": "2026-12-27T00:00:00+00:00",
+        "shadow_forecast_sha256": "bfe874aaf5540603478bc59cd4c0e2c179f661c7383da5695700acdf823a1bbb",
+        "source_forecast_sha256": "d43858bae8d5957ed19fe7718d6afb1d571787516d528a08fb5a5ae778b36063",
+        "source_generated_at_utc": "2026-12-26T03:01:10.635327+00:00"
+      },
+      {
+        "archived_forecast_recorded_at_utc": "2026-12-26T03:01:13.950237+00:00",
+        "away": "DET",
+        "event_id": "401893000",
+        "game_id": "2026020607",
+        "home": "NSH",
+        "home_win_probabilities": {
+          "challenger": 0.6210406093091649,
+          "fixed_elo": 0.6761506468753314,
+          "original_model": 0.5616764944369876,
+          "saved_market": 0.5720596355604638
+        },
+        "live_market_quote": false,
+        "result_eligible_to_score_now": false,
+        "saved_market_observed_at_utc": "2026-12-26T03:01:10.039718+00:00",
+        "saved_market_provider": "DraftKings",
+        "scheduled_start_utc": "2026-12-27T00:00:00+00:00",
+        "shadow_forecast_sha256": "a178ca3812ca4786c29aed03adcdbc4f1efec7c2b7b7207e4355554fdfdef9f5",
+        "source_forecast_sha256": "df6cffaff4065d6797e894627a3d52b615f963dde4f5cb86e7d7488a825c6884",
+        "source_generated_at_utc": "2026-12-26T03:01:10.647749+00:00"
+      },
+      {
+        "archived_forecast_recorded_at_utc": "2026-12-26T03:01:13.950237+00:00",
+        "away": "WPG",
+        "event_id": "401893001",
+        "game_id": "2026020608",
+        "home": "MIN",
+        "home_win_probabilities": {
+          "challenger": 0.5960831761374853,
+          "fixed_elo": 0.6314879748320716,
+          "original_model": 0.5444532475951951,
+          "saved_market": 0.6369041816941223
+        },
+        "live_market_quote": false,
+        "result_eligible_to_score_now": false,
+        "saved_market_observed_at_utc": "2026-12-26T03:01:10.039718+00:00",
+        "saved_market_provider": "DraftKings",
+        "scheduled_start_utc": "2026-12-27T00:00:00+00:00",
+        "shadow_forecast_sha256": "b4710a15aa01bd58ec2b9de0464125f6eb732b7b48870ca81fab433313d5a225",
+        "source_forecast_sha256": "a25e3182fd3362e91307801fb526b7db869d7300e543eaf53f127a7a12821371",
+        "source_generated_at_utc": "2026-12-26T03:01:10.660123+00:00"
+      },
+      {
+        "archived_forecast_recorded_at_utc": "2026-12-26T03:01:13.950237+00:00",
+        "away": "CBJ",
+        "event_id": "401892998",
+        "game_id": "2026020605",
+        "home": "WSH",
+        "home_win_probabilities": {
+          "challenger": 0.5800599428680095,
+          "fixed_elo": 0.6020262711801665,
+          "original_model": 0.5335235199725382,
+          "saved_market": 0.6309403437815976
+        },
+        "live_market_quote": false,
+        "result_eligible_to_score_now": false,
+        "saved_market_observed_at_utc": "2026-12-26T03:01:10.039718+00:00",
+        "saved_market_provider": "DraftKings",
+        "scheduled_start_utc": "2026-12-27T01:00:00+00:00",
+        "shadow_forecast_sha256": "a959af69b6714d2763ae78f5af4cbe8c25f2c24e5f96967604ff57d7fb6062d9",
+        "source_forecast_sha256": "57f2f3a1a6f9237e30360ffe5cea2b518ee26986a49e05a8ef678dc921562d2c",
+        "source_generated_at_utc": "2026-12-26T03:01:10.672746+00:00"
+      },
+      {
+        "archived_forecast_recorded_at_utc": "2026-12-26T03:01:13.950237+00:00",
+        "away": "VAN",
+        "event_id": "401893002",
+        "game_id": "2026020609",
+        "home": "CGY",
+        "home_win_probabilities": {
+          "challenger": 0.6385705887150223,
+          "fixed_elo": 0.7063825830227108,
+          "original_model": 0.5739467737452073,
+          "saved_market": 0.6164383561643836
+        },
+        "live_market_quote": false,
+        "result_eligible_to_score_now": false,
+        "saved_market_observed_at_utc": "2026-12-26T03:01:10.039718+00:00",
+        "saved_market_provider": "DraftKings",
+        "scheduled_start_utc": "2026-12-27T03:00:00+00:00",
+        "shadow_forecast_sha256": "909fb6523d2a20fc5c616420bb39737be684f1b0f61c8b45f2baa78f78ce64b8",
+        "source_forecast_sha256": "2dacc59dcb04c88f5c61c448c3fe93943b595b5399a4584b8626fe0dc08040da",
+        "source_generated_at_utc": "2026-12-26T03:01:10.685192+00:00"
+      },
+      {
+        "archived_forecast_recorded_at_utc": "2026-12-26T03:01:13.950237+00:00",
+        "away": "UTA",
+        "event_id": "401893003",
+        "game_id": "2026020610",
+        "home": "LAK",
+        "home_win_probabilities": {
+          "challenger": 0.5256180791357751,
+          "fixed_elo": 0.4995929345080753,
+          "original_model": 0.4969251925167407,
+          "saved_market": 0.4826358742837298
+        },
+        "live_market_quote": false,
+        "result_eligible_to_score_now": false,
+        "saved_market_observed_at_utc": "2026-12-26T03:01:10.039718+00:00",
+        "saved_market_provider": "DraftKings",
+        "scheduled_start_utc": "2026-12-27T03:00:00+00:00",
+        "shadow_forecast_sha256": "ab13436b28edfdd67a2c60261e080341e907cdca5550308241dbe7c69742eeb9",
+        "source_forecast_sha256": "fa60ab8525895fb28dae3875a612479880c6d800b57f57dc001e763775244fcf",
+        "source_generated_at_utc": "2026-12-26T03:01:10.697557+00:00"
+      },
+      {
+        "archived_forecast_recorded_at_utc": "2026-12-26T03:01:13.950237+00:00",
+        "away": "VGK",
+        "event_id": "401893004",
+        "game_id": "2026020611",
+        "home": "SJS",
+        "home_win_probabilities": {
+          "challenger": 0.5453155289151519,
+          "fixed_elo": 0.5368467402785668,
+          "original_model": 0.5100897495972779,
+          "saved_market": 0.4003612281757977
+        },
+        "live_market_quote": false,
+        "result_eligible_to_score_now": false,
+        "saved_market_observed_at_utc": "2026-12-26T03:01:10.039718+00:00",
+        "saved_market_provider": "DraftKings",
+        "scheduled_start_utc": "2026-12-27T03:00:00+00:00",
+        "shadow_forecast_sha256": "eda2f6bc55ba7701021dc55603023db6538a8633130adfd7647b943702ac5d04",
+        "source_forecast_sha256": "f2f968e28639412f0a8f24be36b242962fd7d11cc7747fecf760f7431bda023a",
+        "source_generated_at_utc": "2026-12-26T03:01:10.709916+00:00"
+      }
+    ],
     "probability_convention": "probability of home team winning including overtime or shootout",
     "quote_warning": "Market probability is a saved pregame quote from the original forecast, NOT current odds or a verified closing line.",
     "scope": "earliest_future_frozen_nhl_challenger_games",
     "selection": "scheduled_start_utc ascending, then game_id; never based on result or model confidence",
-    "shown": 0,
-    "total_future_enrolled": 0
+    "shown": 11,
+    "total_future_enrolled": 11
   },
   "version": "nhl-forward-challenger-shadow-v1"
 }
