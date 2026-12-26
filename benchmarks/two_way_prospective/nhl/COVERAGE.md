@@ -2,14 +2,14 @@
 
 **NO BET — actual wagers $0.**
 
-Evidence through **2026-12-26T16:25:51.313117+00:00**; cohort began 2026-10-11T15:58:51.144676+00:00.
+Evidence through **2026-12-26T20:54:13.618419+00:00**; cohort began 2026-10-11T15:58:51.144676+00:00.
 
 | Coverage | Games |
 |---|---:|
-| Recorded / settled / pending | 525 / 513 / 12 |
+| Recorded / settled / pending | 526 / 513 / 13 |
 | Started games in retained official schedules / enrolled | 517 / 514 |
 | Observed missing started games | 3 |
-| Enrollment-time priced forecasts | 525 / 525 |
+| Enrollment-time priced forecasts | 526 / 526 |
 | Settled with enrollment prices / decisive market-paired | 513 / 513 |
 | Separate later quotes recorded prospectively | 0 |
 
@@ -23,7 +23,7 @@ Later archived pairs explain timing gaps; they are not retrospectively inserted 
 
 ## Next 24-hour pregame readiness
 
-As of retained evidence: 2026-12-26T16:25:51.313117+00:00. Ready: 11 / 11 observed games. Status: ready_as_of_snapshot.
+As of retained evidence: 2026-12-26T20:54:13.618419+00:00. Ready: 12 / 12 observed games. Status: ready_as_of_snapshot.
 
 | Game | Matchup | Enrollment priced | Separate follow-up | Latest pair | Issues |
 |---|---|---|---|---|---|
@@ -38,6 +38,7 @@ As of retained evidence: 2026-12-26T16:25:51.313117+00:00. Ready: 11 / 11 observ
 | 2026020609 | VAN at CGY | True | False | True | None |
 | 2026020610 | UTA at LAK | True | False | True | None |
 | 2026020611 | VGK at SJS | True | False | True | None |
+| 2026020612 | PHI at CHI | True | False | True | None |
 
 Latest audited capture only; source changes after retrieval are unknown. This does not certify future collection or wagering readiness.
 
@@ -573,10 +574,11 @@ Latest audited capture only; source changes after retrieval are unknown. This do
 | 2026020609 | VAN at CGY | 2026-12-27T03:00:00+00:00 | enrolled | — |
 | 2026020610 | UTA at LAK | 2026-12-27T03:00:00+00:00 | enrolled | — |
 | 2026020611 | VGK at SJS | 2026-12-27T03:00:00+00:00 | enrolled | — |
+| 2026020612 | PHI at CHI | 2026-12-27T20:00:00+00:00 | enrolled | — |
 
 ## Capture freshness
 
-Audited capture manifests: 291. Latest: `20261226T162549834205Z`.
+Audited capture manifests: 292. Latest: `20261226T205412069291Z`.
 
 | From (UTC) | To (UTC) | Hours between audited captures |
 |---|---|---:|

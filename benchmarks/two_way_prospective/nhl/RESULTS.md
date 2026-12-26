@@ -1,6 +1,6 @@
 # Tyler NHL prospective paper test
 
-Recorded: **525** · Settled: **513** · Pending: **12**
+Recorded: **526** · Settled: **513** · Pending: **13**
 
 **NO BET — actual wagers $0.**
 
@@ -539,6 +539,7 @@ Frozen team-Elo logistic model versus fixed Elo and timestamped market odds. No 
 | VAN at CGY | Dec 26 10:00 PM | CGY | 57.4% |
 | UTA at LAK | Dec 26 10:00 PM | UTA | 50.3% |
 | VGK at SJS | Dec 26 10:00 PM | SJS | 51.0% |
+| PHI at CHI | Dec 27 03:00 PM | PHI | 50.7% |
 
 All eligible regular-season and playoff games are enrolled before start, including games without odds (unpriced games are excluded only from paired market metrics). First review after 100 settled games; enrollment continues. Unknown starters/lineups stay unknown. Delays or source conflicts can leave coverage gaps. These are experimental forecasts, not betting recommendations.
 
