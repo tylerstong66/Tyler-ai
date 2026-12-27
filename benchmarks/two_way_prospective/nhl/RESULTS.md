@@ -1,6 +1,6 @@
 # Tyler NHL prospective paper test
 
-Recorded: **531** · Settled: **513** · Pending: **18**
+Recorded: **532** · Settled: **524** · Pending: **8**
 
 **NO BET — actual wagers $0.**
 
@@ -8,9 +8,9 @@ Frozen team-Elo logistic model versus fixed Elo and timestamped market odds. No 
 
 | Model | Paired games | Brier | Log loss | Accuracy |
 |---|---:|---:|---:|---:|
-| model | 513 | 0.4864 | 0.6795 | 57.5% |
-| fixed_elo | 513 | 0.4866 | 0.6803 | 57.1% |
-| market | 513 | 0.4705 | 0.6628 | 59.3% |
+| model | 524 | 0.4853 | 0.6784 | 57.8% |
+| fixed_elo | 524 | 0.4837 | 0.6772 | 57.4% |
+| market | 524 | 0.4700 | 0.6622 | 59.4% |
 
 | Game | Start (Eastern) | Model pick | Win probability |
 |---|---|---|---:|
@@ -545,6 +545,7 @@ Frozen team-Elo logistic model versus fixed Elo and timestamped market odds. No 
 | DAL at MTL | Dec 27 07:00 PM | DAL | 50.4% |
 | BOS at NJD | Dec 27 07:00 PM | NJD | 57.8% |
 | OTT at NYI | Dec 27 07:00 PM | OTT | 50.6% |
+| COL at ANA | Dec 27 08:00 PM | COL | 53.0% |
 
 All eligible regular-season and playoff games are enrolled before start, including games without odds (unpriced games are excluded only from paired market metrics). First review after 100 settled games; enrollment continues. Unknown starters/lineups stay unknown. Delays or source conflicts can leave coverage gaps. These are experimental forecasts, not betting recommendations.
 
