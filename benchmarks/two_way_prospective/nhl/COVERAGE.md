@@ -2,15 +2,15 @@
 
 **NO BET — actual wagers $0.**
 
-Evidence through **2026-12-27T20:40:08.394852+00:00**; cohort began 2026-10-11T15:58:51.144676+00:00.
+Evidence through **2026-12-28T01:06:03.799991+00:00**; cohort began 2026-10-11T15:58:51.144676+00:00.
 
 | Coverage | Games |
 |---|---:|
-| Recorded / settled / pending | 533 / 524 / 9 |
-| Started games in retained official schedules / enrolled | 529 / 526 |
+| Recorded / settled / pending | 537 / 526 / 11 |
+| Started games in retained official schedules / enrolled | 535 / 532 |
 | Observed missing started games | 3 |
-| Enrollment-time priced forecasts | 533 / 533 |
-| Settled with enrollment prices / decisive market-paired | 524 / 524 |
+| Enrollment-time priced forecasts | 537 / 537 |
+| Settled with enrollment prices / decisive market-paired | 526 / 526 |
 | Separate later quotes recorded prospectively | 0 |
 
 ## Missing enrollment-time prices
@@ -23,17 +23,16 @@ Later archived pairs explain timing gaps; they are not retrospectively inserted 
 
 ## Next 24-hour pregame readiness
 
-As of retained evidence: 2026-12-27T20:40:08.394852+00:00. Ready: 7 / 7 observed games. Status: ready_as_of_snapshot.
+As of retained evidence: 2026-12-28T01:06:03.799991+00:00. Ready: 5 / 6 observed games. Status: attention.
 
 | Game | Matchup | Enrollment priced | Separate follow-up | Latest pair | Issues |
 |---|---|---|---|---|---|
-| 2026020613 | EDM at CBJ | True | False | True | None |
-| 2026020614 | NYR at STL | True | False | True | None |
-| 2026020615 | DAL at MTL | True | False | True | None |
-| 2026020616 | BOS at NJD | True | False | True | None |
-| 2026020617 | OTT at NYI | True | False | True | None |
-| 2026020618 | COL at ANA | True | False | True | None |
 | 2026020619 | VGK at MIN | True | False | True | None |
+| 2026020620 | DET at BUF | True | False | True | None |
+| 2026020621 | NSH at FLA | True | False | True | None |
+| 2026020622 | EDM at WSH | True | False | True | None |
+| 2026020623 | TBL at CAR | True | False | True | None |
+| 2026020624 | SJS at WPG | False | False | False | forecast_not_enrolled, latest_scoreboard_event_missing_or_ambiguous |
 
 Latest audited capture only; source changes after retrieval are unknown. This does not certify future collection or wagering readiness.
 
@@ -577,10 +576,15 @@ Latest audited capture only; source changes after retrieval are unknown. This do
 | 2026020617 | OTT at NYI | 2026-12-28T00:00:00+00:00 | enrolled | — |
 | 2026020618 | COL at ANA | 2026-12-28T01:00:00+00:00 | enrolled | — |
 | 2026020619 | VGK at MIN | 2026-12-28T19:00:00+00:00 | enrolled | — |
+| 2026020620 | DET at BUF | 2026-12-29T00:00:00+00:00 | enrolled | — |
+| 2026020621 | NSH at FLA | 2026-12-29T00:00:00+00:00 | enrolled | — |
+| 2026020622 | EDM at WSH | 2026-12-29T00:00:00+00:00 | enrolled | — |
+| 2026020623 | TBL at CAR | 2026-12-29T00:00:00+00:00 | enrolled | — |
+| 2026020624 | SJS at WPG | 2026-12-29T00:00:00+00:00 | awaiting enrollment | Exact official/ESPN matchup and kickoff match required |
 
 ## Capture freshness
 
-Audited capture manifests: 296. Latest: `20261227T204006837161Z`.
+Audited capture manifests: 297. Latest: `20261228T010601135835Z`.
 
 | From (UTC) | To (UTC) | Hours between audited captures |
 |---|---|---:|
