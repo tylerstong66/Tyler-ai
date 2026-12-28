@@ -2,12 +2,12 @@
 
 **NO BET — actual wagers $0.**
 
-Evidence through **2026-12-28T08:07:26.378537+00:00**; cohort began 2026-10-11T15:58:51.144676+00:00.
+Evidence through **2026-12-28T19:01:24.947499+00:00**; cohort began 2026-10-11T15:58:51.144676+00:00.
 
 | Coverage | Games |
 |---|---:|
 | Recorded / settled / pending | 538 / 531 / 7 |
-| Started games in retained official schedules / enrolled | 535 / 532 |
+| Started games in retained official schedules / enrolled | 536 / 533 |
 | Observed missing started games | 3 |
 | Enrollment-time priced forecasts | 538 / 538 |
 | Settled with enrollment prices / decisive market-paired | 531 / 531 |
@@ -23,11 +23,10 @@ Later archived pairs explain timing gaps; they are not retrospectively inserted 
 
 ## Next 24-hour pregame readiness
 
-As of retained evidence: 2026-12-28T08:07:26.378537+00:00. Ready: 6 / 7 observed games. Status: attention.
+As of retained evidence: 2026-12-28T19:01:24.947499+00:00. Ready: 5 / 6 observed games. Status: attention.
 
 | Game | Matchup | Enrollment priced | Separate follow-up | Latest pair | Issues |
 |---|---|---|---|---|---|
-| 2026020619 | VGK at MIN | True | False | True | None |
 | 2026020620 | DET at BUF | True | False | True | None |
 | 2026020621 | NSH at FLA | True | False | True | None |
 | 2026020622 | EDM at WSH | True | False | True | None |
@@ -586,7 +585,7 @@ Latest audited capture only; source changes after retrieval are unknown. This do
 
 ## Capture freshness
 
-Audited capture manifests: 298. Latest: `20261228T080725572379Z`.
+Audited capture manifests: 299. Latest: `20261228T190123487000Z`.
 
 | From (UTC) | To (UTC) | Hours between audited captures |
 |---|---|---:|
