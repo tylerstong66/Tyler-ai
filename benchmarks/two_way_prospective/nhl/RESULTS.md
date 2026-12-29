@@ -1,6 +1,6 @@
 # Tyler NHL prospective paper test
 
-Recorded: **538** · Settled: **531** · Pending: **7**
+Recorded: **547** · Settled: **532** · Pending: **15**
 
 **NO BET — actual wagers $0.**
 
@@ -8,9 +8,9 @@ Frozen team-Elo logistic model versus fixed Elo and timestamped market odds. No 
 
 | Model | Paired games | Brier | Log loss | Accuracy |
 |---|---:|---:|---:|---:|
-| model | 531 | 0.4862 | 0.6792 | 57.3% |
-| fixed_elo | 531 | 0.4859 | 0.6794 | 56.9% |
-| market | 531 | 0.4721 | 0.6644 | 58.9% |
+| model | 532 | 0.4861 | 0.6791 | 57.3% |
+| fixed_elo | 532 | 0.4855 | 0.6790 | 57.0% |
+| market | 532 | 0.4719 | 0.6642 | 59.0% |
 
 | Game | Start (Eastern) | Model pick | Win probability |
 |---|---|---|---:|
@@ -552,6 +552,15 @@ Frozen team-Elo logistic model versus fixed Elo and timestamped market odds. No 
 | EDM at WSH | Dec 28 07:00 PM | EDM | 50.2% |
 | TBL at CAR | Dec 28 07:00 PM | CAR | 60.5% |
 | LAK at VAN | Dec 28 09:30 PM | LAK | 55.5% |
+| CBJ at MTL | Dec 29 07:00 PM | MTL | 53.4% |
+| DAL at OTT | Dec 29 07:00 PM | OTT | 51.7% |
+| NSH at TBL | Dec 29 07:00 PM | TBL | 51.7% |
+| DET at NYR | Dec 29 07:00 PM | NYR | 56.0% |
+| CAR at PIT | Dec 29 07:00 PM | CAR | 58.4% |
+| VGK at CHI | Dec 29 08:00 PM | VGK | 51.6% |
+| SJS at CGY | Dec 29 08:00 PM | SJS | 51.2% |
+| STL at COL | Dec 29 09:00 PM | COL | 53.8% |
+| NJD at UTA | Dec 29 09:00 PM | NJD | 51.5% |
 
 All eligible regular-season and playoff games are enrolled before start, including games without odds (unpriced games are excluded only from paired market metrics). First review after 100 settled games; enrollment continues. Unknown starters/lineups stay unknown. Delays or source conflicts can leave coverage gaps. These are experimental forecasts, not betting recommendations.
 
