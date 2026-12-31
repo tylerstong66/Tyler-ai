@@ -2,15 +2,15 @@
 
 **NO BET — actual wagers $0.**
 
-Evidence through **2026-12-31T02:42:58.092880+00:00**; cohort began 2026-10-11T15:58:51.144676+00:00.
+Evidence through **2026-12-31T10:56:08.017649+00:00**; cohort began 2026-10-11T15:58:51.144676+00:00.
 
 | Coverage | Games |
 |---|---:|
-| Recorded / settled / pending | 561 / 549 / 12 |
-| Started games in retained official schedules / enrolled | 557 / 553 |
+| Recorded / settled / pending | 561 / 553 / 8 |
+| Started games in retained official schedules / enrolled | 558 / 554 |
 | Observed missing started games | 4 |
 | Enrollment-time priced forecasts | 561 / 561 |
-| Settled with enrollment prices / decisive market-paired | 549 / 549 |
+| Settled with enrollment prices / decisive market-paired | 553 / 553 |
 | Separate later quotes recorded prospectively | 0 |
 
 ## Missing enrollment-time prices
@@ -23,11 +23,10 @@ Later archived pairs explain timing gaps; they are not retrospectively inserted 
 
 ## Next 24-hour pregame readiness
 
-As of retained evidence: 2026-12-31T02:42:58.092880+00:00. Ready: 8 / 9 observed games. Status: attention.
+As of retained evidence: 2026-12-31T10:56:08.017649+00:00. Ready: 7 / 8 observed games. Status: attention.
 
 | Game | Matchup | Enrollment priced | Separate follow-up | Latest pair | Issues |
 |---|---|---|---|---|---|
-| 2026020641 | TOR at LAK | True | False | True | None |
 | 2026020642 | PIT at OTT | True | False | True | None |
 | 2026020643 | CAR at DET | True | False | True | None |
 | 2026020644 | MTL at TBL | True | False | True | None |
@@ -612,7 +611,7 @@ Latest audited capture only; source changes after retrieval are unknown. This do
 
 ## Capture freshness
 
-Audited capture manifests: 307. Latest: `20261231T024256826744Z`.
+Audited capture manifests: 308. Latest: `20261231T105606550363Z`.
 
 | From (UTC) | To (UTC) | Hours between audited captures |
 |---|---|---:|
