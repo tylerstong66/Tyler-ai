@@ -2,15 +2,15 @@
 
 **NO BET — actual wagers $0.**
 
-Evidence through **2026-12-30T22:05:49.866660+00:00**; cohort began 2026-10-11T15:58:51.144676+00:00.
+Evidence through **2026-12-31T02:42:58.092880+00:00**; cohort began 2026-10-11T15:58:51.144676+00:00.
 
 | Coverage | Games |
 |---|---:|
-| Recorded / settled / pending | 559 / 548 / 11 |
-| Started games in retained official schedules / enrolled | 554 / 550 |
+| Recorded / settled / pending | 561 / 549 / 12 |
+| Started games in retained official schedules / enrolled | 557 / 553 |
 | Observed missing started games | 4 |
-| Enrollment-time priced forecasts | 559 / 559 |
-| Settled with enrollment prices / decisive market-paired | 548 / 548 |
+| Enrollment-time priced forecasts | 561 / 561 |
+| Settled with enrollment prices / decisive market-paired | 549 / 549 |
 | Separate later quotes recorded prospectively | 0 |
 
 ## Missing enrollment-time prices
@@ -23,19 +23,19 @@ Later archived pairs explain timing gaps; they are not retrospectively inserted 
 
 ## Next 24-hour pregame readiness
 
-As of retained evidence: 2026-12-30T22:05:49.866660+00:00. Ready: 9 / 9 observed games. Status: ready_as_of_snapshot.
+As of retained evidence: 2026-12-31T02:42:58.092880+00:00. Ready: 8 / 9 observed games. Status: attention.
 
 | Game | Matchup | Enrollment priced | Separate follow-up | Latest pair | Issues |
 |---|---|---|---|---|---|
-| 2026020638 | BUF at FLA | True | False | True | None |
-| 2026020639 | EDM at BOS | True | False | True | None |
-| 2026020640 | SEA at VAN | True | False | True | None |
 | 2026020641 | TOR at LAK | True | False | True | None |
 | 2026020642 | PIT at OTT | True | False | True | None |
 | 2026020643 | CAR at DET | True | False | True | None |
 | 2026020644 | MTL at TBL | True | False | True | None |
 | 2026020645 | WSH at CBJ | True | False | True | None |
 | 2026020646 | STL at VGK | True | False | True | None |
+| 2026020647 | COL at UTA | False | False | False | forecast_not_enrolled, latest_scoreboard_event_missing_or_ambiguous |
+| 2026020648 | WPG at CGY | True | False | True | None |
+| 2026020649 | NYR at DAL | True | False | True | None |
 
 Latest audited capture only; source changes after retrieval are unknown. This does not certify future collection or wagering readiness.
 
@@ -606,10 +606,13 @@ Latest audited capture only; source changes after retrieval are unknown. This do
 | 2026020644 | MTL at TBL | 2026-12-31T19:00:00+00:00 | enrolled | — |
 | 2026020645 | WSH at CBJ | 2026-12-31T19:00:00+00:00 | enrolled | — |
 | 2026020646 | STL at VGK | 2026-12-31T20:00:00+00:00 | enrolled | — |
+| 2026020647 | COL at UTA | 2026-12-31T23:00:00+00:00 | awaiting enrollment | Official/ESPN venue disagreement |
+| 2026020648 | WPG at CGY | 2027-01-01T01:00:00+00:00 | enrolled | — |
+| 2026020649 | NYR at DAL | 2027-01-01T02:00:00+00:00 | enrolled | — |
 
 ## Capture freshness
 
-Audited capture manifests: 306. Latest: `20261230T220547443916Z`.
+Audited capture manifests: 307. Latest: `20261231T024256826744Z`.
 
 | From (UTC) | To (UTC) | Hours between audited captures |
 |---|---|---:|
