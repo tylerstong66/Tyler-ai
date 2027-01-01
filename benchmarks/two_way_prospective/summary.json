@@ -1,7 +1,9 @@
 {
   "NO_BET": true,
   "actual_wagers": 0,
-  "errors": [],
+  "errors": [
+    "MLB: 400 Client Error: Bad Request for url: https://statsapi.mlb.com/api/v1/schedule?sportId=1&startDate=2027-03-01&endDate=2026-12-31&hydrate=linescore"
+  ],
   "leagues": [
     {
       "NO_BET": true,
@@ -9,57 +11,28 @@
       "availability_effect_enabled": false,
       "enrollment_cap": null,
       "first_review_milestone": 100,
-      "paired_games": 553,
+      "paired_games": 558,
       "paired_metrics": {
         "fixed_elo": {
-          "brier": 0.484787502911743,
-          "correct": 0.5732368896925859,
-          "log_loss": 0.6783088601893524
+          "brier": 0.4839968481374048,
+          "correct": 0.5716845878136201,
+          "log_loss": 0.6774272740466575
         },
         "market": {
-          "brier": 0.4696687801629622,
-          "correct": 0.593128390596745,
-          "log_loss": 0.6619282966250192
+          "brier": 0.4693075633979919,
+          "correct": 0.5931899641577061,
+          "log_loss": 0.6615370476827714
         },
         "model": {
-          "brier": 0.485834209685755,
-          "correct": 0.5732368896925859,
-          "log_loss": 0.6788771743634715
+          "brier": 0.48547861146811017,
+          "correct": 0.5734767025089605,
+          "log_loss": 0.678516594521321
         }
       },
       "pending": 8,
-      "recorded": 561,
-      "settled": 553,
+      "recorded": 566,
+      "settled": 558,
       "sport": "NHL"
-    },
-    {
-      "NO_BET": true,
-      "actual_wagers": 0,
-      "availability_effect_enabled": false,
-      "enrollment_cap": null,
-      "first_review_milestone": 100,
-      "paired_games": 7,
-      "paired_metrics": {
-        "fixed_elo": {
-          "brier": 0.4806053358250774,
-          "correct": 0.7142857142857143,
-          "log_loss": 0.6739147418500108
-        },
-        "market": {
-          "brier": 0.557514402578179,
-          "correct": 0.42857142857142855,
-          "log_loss": 0.7514831060465657
-        },
-        "model": {
-          "brier": 0.49617803596038085,
-          "correct": 0.42857142857142855,
-          "log_loss": 0.6893505232897194
-        }
-      },
-      "pending": 3,
-      "recorded": 15,
-      "settled": 12,
-      "sport": "MLB"
     }
   ]
 }

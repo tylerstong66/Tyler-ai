@@ -2,11 +2,11 @@
 
 **NO BET — actual wagers $0.**
 
-Recorded: **561** · Settled: **553** · Pending: **8**
+Recorded: **566** · Settled: **558** · Pending: **8**
 
 100-settlement milestone: **ready_for_human_review**. This flag requests human review; it does not authorize model promotion or wagering.
 
-Latest result verified: 2026-12-31T10:56:08.060038+00:00 (UTC).
+Latest result verified: 2027-01-01T00:35:51.283488+00:00 (UTC).
 
 Brier is the sum over outcomes (range 0–2); lower Brier and log loss are better.
 Accuracy uses the highest-probability outcome. Two-way ties at 50% select home; NFL three-way ties in probability use home, away, tie order.
@@ -24,16 +24,16 @@ First 100 by recorded_at in UTC, then game_id; never by outcome, price or settle
 
 | Model | Games | Blocks | Brier | Log loss | Accuracy | 95% Brier CI | 95% Log loss CI | 95% Accuracy CI |
 |---|---:|---:|---:|---:|---:|---|---|---|
-| model | 553 | 76 | 0.4858 | 0.6789 | 57.3% | 0.4776 to 0.4939 | 0.6705 to 0.6870 | 53.0% to 61.6% |
-| fixed_elo | 553 | 76 | 0.4848 | 0.6783 | 57.3% | 0.4630 to 0.5070 | 0.6550 to 0.7019 | 52.8% to 61.8% |
+| model | 558 | 77 | 0.4855 | 0.6785 | 57.3% | 0.4771 to 0.4937 | 0.6701 to 0.6869 | 53.0% to 61.4% |
+| fixed_elo | 558 | 77 | 0.4840 | 0.6774 | 57.2% | 0.4622 to 0.5066 | 0.6540 to 0.7017 | 52.6% to 61.6% |
 
 ## Same-game comparisons with saved market odds — decisive games only
 
 | Model | Games | Blocks | Brier | Log loss | Accuracy | 95% Brier CI | 95% Log loss CI | 95% Accuracy CI |
 |---|---:|---:|---:|---:|---:|---|---|---|
-| model | 553 | 76 | 0.4858 | 0.6789 | 57.3% | 0.4776 to 0.4939 | 0.6705 to 0.6870 | 53.0% to 61.6% |
-| fixed_elo | 553 | 76 | 0.4848 | 0.6783 | 57.3% | 0.4630 to 0.5070 | 0.6550 to 0.7019 | 52.8% to 61.8% |
-| market | 553 | 76 | 0.4697 | 0.6619 | 59.3% | 0.4540 to 0.4856 | 0.6457 to 0.6785 | 55.4% to 63.1% |
+| model | 558 | 77 | 0.4855 | 0.6785 | 57.3% | 0.4771 to 0.4937 | 0.6701 to 0.6869 | 53.0% to 61.4% |
+| fixed_elo | 558 | 77 | 0.4840 | 0.6774 | 57.2% | 0.4622 to 0.5066 | 0.6540 to 0.7017 | 52.6% to 61.6% |
+| market | 558 | 77 | 0.4693 | 0.6615 | 59.3% | 0.4538 to 0.4860 | 0.6452 to 0.6788 | 55.5% to 63.1% |
 
 NFL ties are included in three-outcome scores and excluded from all decisive and market-paired metrics. Unpriced games remain in the all-game model evaluation.
 
@@ -43,8 +43,8 @@ Model minus baseline on the same games. Negative Brier/log loss favors the model
 
 | Baseline | Games | Blocks | Brier difference | 95% CI | Log loss difference | 95% CI | Accuracy difference | 95% CI |
 |---|---:|---:|---:|---|---:|---|---:|---|
-| fixed_elo | 553 | 76 | 0.0010 | -0.0135 to 0.0146 | 0.0006 | -0.0148 to 0.0157 | 0.0 pp | -1.1 pp to 1.1 pp |
-| market | 553 | 76 | 0.0162 | 0.0065 to 0.0254 | 0.0169 | 0.0066 to 0.0267 | -2.0 pp | -5.3 pp to 1.5 pp |
+| fixed_elo | 558 | 77 | 0.0015 | -0.0128 to 0.0155 | 0.0011 | -0.0147 to 0.0163 | 0.2 pp | -1.0 pp to 1.3 pp |
+| market | 558 | 77 | 0.0162 | 0.0062 to 0.0254 | 0.0170 | 0.0064 to 0.0268 | -2.0 pp | -5.2 pp to 1.3 pp |
 
 ## Forecast probability concentration — same priced decisive games
 
@@ -52,9 +52,9 @@ Home-win spread is descriptive only. Forecasts nearer 50% are not inherently bet
 
 | Source | Games | Minimum | Maximum | Mean distance from 50% | Share at 40–60% |
 |---|---:|---:|---:|---:|---:|
-| model | 553 | 39.1% | 65.3% | 4.0% | 95.7% |
-| fixed_elo | 553 | 22.7% | 86.1% | 11.1% | 50.8% |
-| market | 553 | 25.9% | 78.2% | 8.5% | 65.8% |
+| model | 558 | 39.1% | 65.3% | 4.0% | 95.5% |
+| fixed_elo | 558 | 22.7% | 86.1% | 11.1% | 50.9% |
+| market | 558 | 25.9% | 78.2% | 8.5% | 65.8% |
 
 ## Calibration
 
@@ -64,25 +64,25 @@ Fixed five bins; the upper endpoint belongs to the next bin, except 100%. Wilson
 | Model / outcome | Probability bin | Games | Mean probability | Observed rate | Wilson 95% observed-rate interval |
 |---|---|---:|---:|---:|---|
 | model | 0%–20% | 0 | Unavailable | Unavailable | Unavailable |
-| model | 20%–40% | 2 | 39.1% | 50.0% | 9.5% to 90.5% |
-| model | 40%–60% | 529 | 52.0% | 51.8% | 47.5% to 56.0% |
+| model | 20%–40% | 3 | 39.4% | 33.3% | 6.1% to 79.2% |
+| model | 40%–60% | 533 | 52.0% | 51.6% | 47.4% to 55.8% |
 | model | 60%–80% | 22 | 61.9% | 77.3% | 56.6% to 89.9% |
 | model | 80%–100% | 0 | Unavailable | Unavailable | Unavailable |
 | fixed_elo | 0%–20% | 0 | Unavailable | Unavailable | Unavailable |
-| fixed_elo | 20%–40% | 42 | 34.2% | 26.2% | 15.3% to 41.1% |
-| fixed_elo | 40%–60% | 281 | 51.3% | 50.9% | 45.1% to 56.7% |
-| fixed_elo | 60%–80% | 221 | 67.3% | 59.3% | 52.7% to 65.5% |
+| fixed_elo | 20%–40% | 43 | 34.0% | 25.6% | 14.9% to 40.2% |
+| fixed_elo | 40%–60% | 284 | 51.4% | 50.4% | 44.6% to 56.1% |
+| fixed_elo | 60%–80% | 222 | 67.3% | 59.5% | 52.9% to 65.7% |
 | fixed_elo | 80%–100% | 9 | 82.8% | 77.8% | 45.3% to 93.7% |
 | market (paired only) | 0%–20% | 0 | Unavailable | Unavailable | Unavailable |
-| market (paired only) | 20%–40% | 44 | 35.2% | 36.4% | 23.8% to 51.1% |
-| market (paired only) | 40%–60% | 364 | 51.0% | 47.3% | 42.2% to 52.4% |
-| market (paired only) | 60%–80% | 145 | 65.8% | 71.7% | 63.9% to 78.4% |
+| market (paired only) | 20%–40% | 45 | 35.0% | 35.6% | 23.2% to 50.2% |
+| market (paired only) | 40%–60% | 367 | 51.1% | 46.9% | 41.8% to 52.0% |
+| market (paired only) | 60%–80% | 146 | 65.8% | 71.9% | 64.1% to 78.6% |
 | market (paired only) | 80%–100% | 0 | Unavailable | Unavailable | Unavailable |
 
 ## Collection evidence
 
-Latest saved manifest: benchmarks/two_way_prospective/nhl/captures/20261231T184607282611Z/manifest.json.
-Manifest completion field: True. Errors: [{"game_id": "2026020509", "reason": "NHL final start-time revision exceeds verification policy"}]. Exclusions: [{"game_id": "2026020647", "reason": "Official/ESPN venue disagreement"}].
+Latest saved manifest: benchmarks/two_way_prospective/nhl/captures/20270101T003549801893Z/manifest.json.
+Manifest completion field: True. Errors: [{"game_id": "2026020509", "reason": "NHL final start-time revision exceeds verification policy"}]. Exclusions: [].
 Optional availability errors: [].
 Newer saved collection failure: null.
 Manifest completion alone does not imply absence of per-game errors.
