@@ -2,15 +2,15 @@
 
 **NO BET — actual wagers $0.**
 
-Evidence through **2027-01-01T17:25:38.461912+00:00**; cohort began 2026-10-11T15:58:51.144676+00:00.
+Evidence through **2027-01-01T23:38:36.025331+00:00**; cohort began 2026-10-11T15:58:51.144676+00:00.
 
 | Coverage | Games |
 |---|---:|
-| Recorded / settled / pending | 566 / 560 / 6 |
-| Started games in retained official schedules / enrolled | 566 / 561 |
+| Recorded / settled / pending | 568 / 564 / 4 |
+| Started games in retained official schedules / enrolled | 571 / 566 |
 | Observed missing started games | 5 |
-| Enrollment-time priced forecasts | 566 / 566 |
-| Settled with enrollment prices / decisive market-paired | 560 / 560 |
+| Enrollment-time priced forecasts | 568 / 568 |
+| Settled with enrollment prices / decisive market-paired | 564 / 564 |
 | Separate later quotes recorded prospectively | 0 |
 
 ## Missing enrollment-time prices
@@ -23,15 +23,12 @@ Later archived pairs explain timing gaps; they are not retrospectively inserted 
 
 ## Next 24-hour pregame readiness
 
-As of retained evidence: 2027-01-01T17:25:38.461912+00:00. Ready: 5 / 5 observed games. Status: ready_as_of_snapshot.
+As of retained evidence: 2027-01-01T23:38:36.025331+00:00. Ready: 2 / 2 observed games. Status: ready_as_of_snapshot.
 
 | Game | Matchup | Enrollment priced | Separate follow-up | Latest pair | Issues |
 |---|---|---|---|---|---|
-| 2026020650 | FLA at NSH | True | False | True | None |
-| 2026020651 | BOS at CHI | True | False | True | None |
-| 2026020652 | NJD at ANA | True | False | True | None |
-| 2026020653 | PHI at SJS | True | False | True | None |
-| 2026020654 | MIN at PIT | True | False | True | None |
+| 2026020655 | EDM at DET | True | False | True | None |
+| 2026020656 | MTL at FLA | True | False | True | None |
 
 Latest audited capture only; source changes after retrieval are unknown. This does not certify future collection or wagering readiness.
 
@@ -610,10 +607,12 @@ Latest audited capture only; source changes after retrieval are unknown. This do
 | 2026020652 | NJD at ANA | 2027-01-01T21:00:00+00:00 | enrolled | — |
 | 2026020653 | PHI at SJS | 2027-01-01T21:00:00+00:00 | enrolled | — |
 | 2026020654 | MIN at PIT | 2027-01-01T23:00:00+00:00 | enrolled | — |
+| 2026020655 | EDM at DET | 2027-01-02T20:30:00+00:00 | enrolled | — |
+| 2026020656 | MTL at FLA | 2027-01-02T18:00:00+00:00 | enrolled | — |
 
 ## Capture freshness
 
-Audited capture manifests: 312. Latest: `20270101T172537196544Z`.
+Audited capture manifests: 313. Latest: `20270101T233834166606Z`.
 
 | From (UTC) | To (UTC) | Hours between audited captures |
 |---|---|---:|
