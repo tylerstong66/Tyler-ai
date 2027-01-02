@@ -2,7 +2,7 @@
 
 **NO BET — actual wagers $0.**
 
-Evidence through **2027-01-02T06:17:25.118277+00:00**; cohort began 2026-10-11T15:58:51.144676+00:00.
+Evidence through **2027-01-02T14:28:46.347456+00:00**; cohort began 2026-10-11T15:58:51.144676+00:00.
 
 | Coverage | Games |
 |---|---:|
@@ -23,7 +23,7 @@ Later archived pairs explain timing gaps; they are not retrospectively inserted 
 
 ## Next 24-hour pregame readiness
 
-As of retained evidence: 2027-01-02T06:17:25.118277+00:00. Ready: 14 / 14 observed games. Status: ready_as_of_snapshot.
+As of retained evidence: 2027-01-02T14:28:46.347456+00:00. Ready: 14 / 14 observed games. Status: ready_as_of_snapshot.
 
 | Game | Matchup | Enrollment priced | Separate follow-up | Latest pair | Issues |
 |---|---|---|---|---|---|
@@ -636,7 +636,7 @@ Latest audited capture only; source changes after retrieval are unknown. This do
 
 ## Capture freshness
 
-Audited capture manifests: 314. Latest: `20270102T061721058115Z`.
+Audited capture manifests: 315. Latest: `20270102T142844900828Z`.
 
 | From (UTC) | To (UTC) | Hours between audited captures |
 |---|---|---:|

@@ -83,7 +83,7 @@ Fixed five bins; the upper endpoint belongs to the next bin, except 100%. Wilson
 Latest saved manifest: benchmarks/two_way_prospective/mlb/captures/20261231T184609229548Z/manifest.json.
 Manifest completion field: True. Errors: [{"game_id": "849816", "reason": "Final identity differs from saved forecast"}]. Exclusions: [].
 Optional availability errors: [].
-Newer saved collection failure: {"collection_completed": false, "error": "400 Client Error: Bad Request for url: https://statsapi.mlb.com/api/v1/schedule?sportId=1&startDate=2027-03-01&endDate=2027-01-02&hydrate=linescore", "observed_at": "2027-01-02T06:17:25.570633+00:00"}.
+Newer saved collection failure: {"collection_completed": false, "error": "400 Client Error: Bad Request for url: https://statsapi.mlb.com/api/v1/schedule?sportId=1&startDate=2027-03-01&endDate=2027-01-02&hydrate=linescore", "observed_at": "2027-01-02T14:28:46.662968+00:00"}.
 Manifest completion alone does not imply absence of per-game errors.
 
 Experimental descriptive results. NFL uncertainty uses season/week blocks; NHL/MLB use Eastern game-date blocks. Blocks can still be dependent. Intervals require at least five blocks and are unavailable below that; five blocks or 100 settled games does not establish a betting edge. Repeated monitoring intervals are not sequential significance tests. No model promotion, forecast changes, wagers, or profits are inferred.
