@@ -1,6 +1,6 @@
 # Tyler NHL prospective paper test
 
-Recorded: **568** · Settled: **564** · Pending: **4**
+Recorded: **580** · Settled: **565** · Pending: **15**
 
 **NO BET — actual wagers $0.**
 
@@ -8,9 +8,9 @@ Frozen team-Elo logistic model versus fixed Elo and timestamped market odds. No 
 
 | Model | Paired games | Brier | Log loss | Accuracy |
 |---|---:|---:|---:|---:|
-| model | 564 | 0.4861 | 0.6792 | 56.9% |
-| fixed_elo | 564 | 0.4856 | 0.6790 | 56.7% |
-| market | 564 | 0.4709 | 0.6631 | 58.9% |
+| model | 565 | 0.4861 | 0.6791 | 57.0% |
+| fixed_elo | 565 | 0.4854 | 0.6789 | 56.8% |
+| market | 565 | 0.4705 | 0.6628 | 58.9% |
 
 | Game | Start (Eastern) | Model pick | Win probability |
 |---|---|---|---:|
@@ -582,6 +582,18 @@ Frozen team-Elo logistic model versus fixed Elo and timestamped market odds. No 
 | MIN at PIT | Jan 01 06:00 PM | MIN | 52.4% |
 | MTL at FLA | Jan 02 01:00 PM | FLA | 53.8% |
 | EDM at DET | Jan 02 03:30 PM | EDM | 56.7% |
+| BUF at TBL | Jan 02 07:00 PM | BUF | 50.4% |
+| OTT at WSH | Jan 02 07:00 PM | WSH | 53.4% |
+| NSH at CAR | Jan 02 07:00 PM | CAR | 60.5% |
+| BOS at CBJ | Jan 02 07:00 PM | CBJ | 52.5% |
+| STL at MIN | Jan 02 07:00 PM | MIN | 52.7% |
+| CGY at WPG | Jan 02 07:00 PM | WPG | 54.5% |
+| TOR at SJS | Jan 02 07:00 PM | SJS | 58.4% |
+| CHI at DAL | Jan 02 08:00 PM | DAL | 57.9% |
+| NJD at LAK | Jan 02 09:00 PM | NJD | 51.8% |
+| VAN at UTA | Jan 02 10:00 PM | UTA | 62.2% |
+| COL at VGK | Jan 02 10:00 PM | COL | 51.1% |
+| NYI at SEA | Jan 02 10:00 PM | NYI | 51.4% |
 
 All eligible regular-season and playoff games are enrolled before start, including games without odds (unpriced games are excluded only from paired market metrics). First review after 100 settled games; enrollment continues. Unknown starters/lineups stay unknown. Delays or source conflicts can leave coverage gaps. These are experimental forecasts, not betting recommendations.
 

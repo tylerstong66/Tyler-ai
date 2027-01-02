@@ -2,7 +2,7 @@
   "NO_BET": true,
   "actual_wagers": 0,
   "errors": [
-    "MLB: 400 Client Error: Bad Request for url: https://statsapi.mlb.com/api/v1/schedule?sportId=1&startDate=2027-03-01&endDate=2027-01-01&hydrate=linescore"
+    "MLB: 400 Client Error: Bad Request for url: https://statsapi.mlb.com/api/v1/schedule?sportId=1&startDate=2027-03-01&endDate=2027-01-02&hydrate=linescore"
   ],
   "leagues": [
     {
@@ -11,27 +11,27 @@
       "availability_effect_enabled": false,
       "enrollment_cap": null,
       "first_review_milestone": 100,
-      "paired_games": 564,
+      "paired_games": 565,
       "paired_metrics": {
         "fixed_elo": {
-          "brier": 0.4855874251178732,
-          "correct": 0.5673758865248227,
-          "log_loss": 0.6790405018163896
+          "brier": 0.4854173589678304,
+          "correct": 0.5681415929203539,
+          "log_loss": 0.6788690167052488
         },
         "market": {
-          "brier": 0.4708841435041676,
-          "correct": 0.5886524822695035,
-          "log_loss": 0.6631338177046122
+          "brier": 0.47053286193990546,
+          "correct": 0.5893805309734513,
+          "log_loss": 0.6627752515905392
         },
         "model": {
-          "brier": 0.4861298553429843,
-          "correct": 0.5691489361702128,
-          "log_loss": 0.6791699020982132
+          "brier": 0.48607244569959374,
+          "correct": 0.5699115044247788,
+          "log_loss": 0.6791126212750038
         }
       },
-      "pending": 4,
-      "recorded": 568,
-      "settled": 564,
+      "pending": 15,
+      "recorded": 580,
+      "settled": 565,
       "sport": "NHL"
     }
   ]
